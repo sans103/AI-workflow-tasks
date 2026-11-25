@@ -1,0 +1,1112 @@
+<!DOCTYPE html>
+<html lang="en" data-guarantee-days="30">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wealth GPS lifetime license | Rockwell Trading checkout</title>
+<!--
+=====================================================================
+DEV NOTES FOR THE HIGHLEVEL BUILD (Luca, Talia)
+Chain #4 licence checkout, VARIANT. Control: go2.rockwelltrading.com/lm-webinar-chain-checkout
+Built entirely from standard HighLevel funnel elements. The order form is HighLevel's NATIVE
+TWO STEP ORDER FORM: no custom code drives the form. The JS in this file only simulates the
+native behaviour for the preview.
+
+SECTION BY SECTION
+1. Header: section (black) > row, 2 columns > image (white logo) + text (phone, email).
+2. Trust band, desktop: section (#14191D) > row > columns of icon + text.
+   Custom CSS (optional): marquee animation with a pause button (WCAG 2.2.2).
+   Native fallback: the same items as a static centred row. Looks fine.
+   Sticky checkout bar (phone only): custom CSS + small script. A fixed white bar with one red
+   button "Continue checkout $2,497 once" (shows the chosen plan) that scrolls back to the form,
+   keeping whatever was typed. It shows only after the form has scrolled out of view and hides
+   while the form or the final call to action is on screen. Native fallback: leave it out; the
+   final call to action at the bottom already links back to the form.
+   "Rated and reviewed on" logo marquee (under the order form): custom CSS animation with a
+   44 px pause button. Native fallback: a static image row of the five review site logos.
+3. Hero: section (black, background image pwrX-banner-1.jpg) > row, 2 columns.
+   Left column: headline, text, "Two ways to pay" plan preview (two columns of text inside a
+   row, no interaction), product image. Right column: native two step order form.
+   Phone: hide the product image on mobile. Columns stack copy first, form second.
+   Custom CSS (optional): image edge fade and the light grey form background on phones.
+   Native fallback: the image sits on its own dark background (#0C1115), and the whole hero
+   section stays dark on phones with the white form card on top. Both look fine.
+4. Order form = native two step order form:
+   Step 1 "Your details": full name, email, phone (native contact fields), step 1 button
+   "Continue to plan and payment".
+   CRO benefit: step 1 captures the contact before payment, so abandoned checkout follow up
+   (email and SMS in HighLevel) starts from step 1.
+   Step 2 "Plan and payment": native product list (Wealth GPS Lifetime $2,497, preselected;
+   Wealth GPS 3 x $997), coupon field, order summary, Stripe card element (single line with
+   ZIP), PayPal option, Complete order button. Visitors return to step 1 with the native
+   step tab. Style the step headers as the progress header shown here.
+   "Best price" label: add to the product description if the product list allows it.
+5. Trust band, phone: section (dark) > 2 rows of 2 columns, icon + text. Native.
+6. What is included: section (#0C1115, background gradient) > heading, text, image
+   (Frame-40.jpg), then rows of columns (icon + heading + text) for the six tiles. Native.
+7. Guarantees: section (white) > row, 2 columns (two guarantee cards: icon, heading, text)
+   + column with Markus image and caption. Native.
+8. Reviews: section (black) > rows of 3 columns, each column a card (stars image or icon row,
+   quote text, name). Desktop 3 x 2 grid; phone shows the first 3 (hide the rest on mobile).
+   Quotes are short enough to show in full, so no Read more is needed. Disclaimer text below.
+9. FAQ: section (light) > native FAQ element.
+10. Final call to action: section (black, background image) > heading, text, button
+    (anchor to the order form), image row of media logos.
+11. Footer: section (black) > logo, links, disclaimer text, copyright.
+
+FORM PLACEMENT NOTES
+- The "Next: choose your plan and pay" box and the "Secure checkout powered by Stripe" line
+  under the step 1 button: if HighLevel will not allow content inside the native order form,
+  place them as a text element directly below the form.
+- VERIFY IN BUILDER: does clicking the step 2 tab in the native form validate step 1 and move
+  forward (as the preview does)? If not, the step 1 button is the only way forward, which is fine.
+
+STILL OPEN FOR THE BUILD
+- Guarantee period: written as 30 days everywhere. If Debbie confirms 90 days (brand document),
+  update the trust band, the line under Complete order and the guarantee section.
+- Refund policy URL needed for the refund line (none exists on the control).
+- Upload images to the HighLevel media library rather than hotlinking WordPress files.
+
+IMAGES (all from Rockwell's live sites, never stretched)
+- Device mockup: www.rockwelltrading.com/wp-content/uploads/2024/09/Frame-40.jpg (1080x608)
+- Red glow background: www.rockwelltrading.com/wp-content/uploads/pwrX-banner-1.jpg (1920x1096)
+- Markus portrait: assets.cdn.filesafe.space/.../f2758ab7-2c36-4251-8308-ee12cc7f55a9.webp (960x784)
+- White logo: assets.cdn.filesafe.space/.../66a1ab15b228431ccf5622fd.png; media logos from the control.
+
+OPEN FOR DEBBIE (approval needed before launch)
+- Product name: "Wealth GPS" on page vs "PowerX Optimizer lifetime" in the brand document.
+- Guarantee length: 30 days (live checkout) vs 90 days (brand document).
+- BBB A+ rating line (digest says confirm with Debbie).
+- Trustpilot: "4.7 on Trustpilot" (live profile 4.7 from 316 reviews, seen 13 Nov 2026; count left out at the CRO lead's request). Rules file prefers the rating with its date, so Debbie to approve.
+- "Head coach" role wording for the six live group sessions.
+- FAQ lines carried over from control: "within 5 minutes", "(most brokers allow this)",
+  "If you have the tech skills to see this page right now...".
+- Markus portrait (blazer over black shirt, from /wealthgps) until the approved headshot arrives.
+- Device mockup shows a market heatmap with ticker names (market data, not picks).
+- Partnership Guarantee wording: page uses the brand document line ("we work with you until you
+  make your software investment back"); the live checkout adds a 12 month term and "follow the
+  system" condition. Confirm exact terms.
+- Refund terms: live checkout says "30 day, no questions asked"; page says "ask for a refund within
+  30 days". Confirm, and send the refund policy URL.
+- Feature tile names carried from the live checkout (Financial Command Center, Freedom Number
+  Calculator, AI Strategy Selector, Trading Log and Performance Analysis). Brand document calls the
+  dashboard "Wealth Cockpit".
+- "Trusted by 8,598 traders" (approved number, listed at the CRO lead's request).
+- "Verified reviews from Google" and permission to quote the six named Google reviews.
+- "You will not be charged until you complete your order."
+- "No annual renewals", "lifetime access" (what lifetime covers), the paper trading FAQ line and
+  "We'll show you how to set it up" (IRA answer).
+- "Rated and reviewed on" logos (Sitejabber, BBB, Trustpilot, Google, ShopperApproved) and the
+  "As featured in" media logos, all carried from the live checkout.
+=====================================================================
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Roboto:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* Register: brand led checkout. Rockwell homepage language: black and white section rhythm,
+   red glow, headings with one red emphasis word, grey cards on black, yellow stars only.
+   Red #C8363E on buttons; #E53F44 (live funnel red) for emphasis words on dark for contrast. */
+:root{
+  --red:#C8363E; --red-hover:#B02E35; --red-on-dark:#E53F44;
+  --ink:#111111; --text:#343434; --muted:#666666;
+  --line:#E0E0E0; --field:#8A8A8A;
+  --page:#F5F5F7; --white:#FFFFFF;
+  --night:#0C1115; --night-2:#14191D; --card-dark:#1F252A; --line-dark:rgba(255,255,255,.10);
+  --text-dark:#D9DDE0; --muted-dark:#A3AAB0;
+  --star:#F5B301; --ok:#1F7A3E; --err:#B42318;
+  --r-field:6px; --r-card:12px; --r-tile:16px; --r-btn:8px;
+  --ease-out:cubic-bezier(0.23,1,0.32,1);
+  --font-head:"Roboto",system-ui,sans-serif;
+  --font-body:"Open Sans",system-ui,sans-serif;
+  --glow:url("https://www.rockwelltrading.com/wp-content/uploads/pwrX-banner-1.jpg");
+}
+*{box-sizing:border-box}
+[hidden]{display:none !important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--text);font:400 16px/24px var(--font-body)}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--font-head);color:var(--ink);margin:0;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+a{color:var(--ink);text-underline-offset:2px}
+a:hover{color:var(--ink);text-decoration-thickness:2px}
+button{font:inherit;cursor:pointer}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 20px}
+.icon{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.icon-sm{width:16px;height:16px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.on-dark :focus-visible{outline-color:#fff}
+.on-dark .form-card :focus-visible{outline-color:var(--ink)}
+.site-header :focus-visible,.band-desk :focus-visible{outline-color:#fff}
+@media (max-width:1023px){.hero-form-col :focus-visible{outline-color:var(--ink)}}
+.desk-only{display:none}
+.nowrap{white-space:nowrap}
+.em{color:var(--red)}
+.on-dark .em{color:var(--red-on-dark)}
+
+/* ---------- Header (black, like the homepage) ---------- */
+.site-header{background:#000;border-bottom:1px solid var(--line-dark)}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.logo img{height:22px;width:auto}
+.help{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--muted-dark)}
+.help a{color:#fff;text-decoration:none;font-weight:600;display:inline-flex;align-items:center;gap:8px;min-height:44px}
+.help a:hover{color:#fff;text-decoration:underline}
+.help .email,.help .label,.help .sep{display:none}
+.help .sep{width:1px;height:16px;background:var(--line-dark)}
+.help .email-ic{justify-content:center;min-width:44px}
+.help a{white-space:nowrap}
+@media (max-width:1023px){.help{gap:2px}.site-header .logo img{width:160px;height:auto}}
+
+/* ---------- Trust band ---------- */
+.band-trust{background:var(--night-2);border-bottom:1px solid var(--line-dark);position:relative;color:#fff}
+.band-trust ul{display:flex;align-items:center;margin:0;padding:0;list-style:none}
+.band-trust li{display:inline-flex;align-items:center;gap:12px;padding:14px 24px;font:500 16px/24px var(--font-head);white-space:nowrap}
+.ic-circle{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;flex:none;background:rgba(229,63,68,.14);border:1px solid rgba(229,63,68,.32);color:#fff}
+.ic-circle .icon{width:18px;height:18px}
+.band-phone{overflow-x:auto;scrollbar-width:none;scroll-snap-type:x proximity}
+.band-phone::-webkit-scrollbar{display:none}
+.band-phone ul{width:max-content;padding:4px 4px}
+.band-phone li{scroll-snap-align:start;padding:12px 16px}
+.band-desk{overflow:hidden;padding-right:72px}
+.marquee-track{display:flex;width:max-content;animation:marquee 56s linear infinite}
+.band-desk.is-paused .marquee-track{animation-play-state:paused}
+.band-desk::after{content:"";position:absolute;right:0;top:0;bottom:0;width:128px;background:linear-gradient(90deg,rgba(20,25,29,0) 0,var(--night-2) 64px)}
+.mq-toggle{z-index:1;position:absolute;right:16px;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.28);background:transparent;display:grid;place-items:center;color:#fff}
+.mq-toggle:hover{border-color:#fff}
+.mq-toggle .i-play{display:none}
+.mq-toggle[aria-pressed="true"] .i-play{display:block}
+.mq-toggle[aria-pressed="true"] .i-pause{display:none}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ---------- Hero with order form ---------- */
+.hero{position:relative}
+.hero-row{display:flex;flex-direction:column}
+.hero-copy-col{background:#000 var(--glow) left center/cover no-repeat;position:relative;color:#fff;padding:24px 20px}
+.hero-copy{position:relative;display:flex;flex-direction:column;gap:12px}
+.hero h1{color:#fff;font-size:32px;line-height:38px;font-weight:700;letter-spacing:-0.02em}
+.hero .sub{color:var(--text-dark)}
+.price-line{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 8px;color:var(--text-dark)}
+.price-line strong{font-family:var(--font-head);font-size:24px;line-height:30px;color:#fff;font-weight:700}
+.hero-shot{mix-blend-mode:lighten;margin-top:16px;width:100%;max-width:620px;height:auto;aspect-ratio:1080/608;object-fit:contain;
+  -webkit-mask-image:radial-gradient(closest-side,#000 70%,transparent 100%);mask-image:radial-gradient(closest-side,#000 70%,transparent 100%)}
+.hero-form-col{background:var(--page);padding:20px}
+
+.form-card{background:var(--white);border:1px solid var(--line);border-radius:var(--r-tile);padding:20px 16px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+
+/* progress */
+.progress{margin-bottom:16px}
+.progress-head{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;line-height:20px;color:var(--muted);margin-bottom:8px}
+.progress-head b{color:var(--ink);font-weight:600}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0;padding:0;list-style:none}
+.steps li{display:flex;flex-direction:column;gap:8px;font-size:14px;line-height:20px;color:var(--muted)}
+.steps .bar{height:4px;border-radius:2px;background:var(--line);transition:background-color 200ms var(--ease-out)}
+.steps .lbl{display:flex;align-items:center;gap:6px;white-space:nowrap}
+.steps .num{width:20px;height:20px;border-radius:50%;border:1.5px solid #BDBDBD;display:inline-grid;place-items:center;font:600 14px/1 var(--font-head);color:var(--muted);flex:none}
+.steps .num svg{width:12px;height:12px;stroke-width:2.5;display:none}
+.steps li.is-current .bar,.steps li.is-done .bar{background:var(--ink)}
+.steps li.is-current,.steps li.is-done{color:var(--ink)}
+.steps li.is-current{font-weight:600}
+.steps li.is-current .num{border-color:var(--ink);background:#fff;color:var(--ink)}
+.steps li.is-done .num{border-color:var(--ink);background:var(--ink);color:#fff}
+.steps li.is-done .num span{display:none}
+.steps li.is-done .num svg{display:block}
+
+.step{display:none}
+.step.is-active{display:block;animation:stepIn 220ms var(--ease-out)}
+@keyframes stepIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.step-title{font-size:20px;line-height:26px;font-weight:700;margin-bottom:16px}
+.step-title:focus{outline:none}
+
+.plans{display:flex;flex-direction:column;gap:12px;border:0;margin:0;padding:0}
+.plan{position:relative;display:flex;gap:12px;align-items:flex-start;border:1px solid var(--field);border-radius:var(--r-card);padding:14px;cursor:pointer;background:#fff;transition:border-color 160ms var(--ease-out),box-shadow 160ms var(--ease-out)}
+.plan:hover{border-color:var(--ink)}
+.plan input{position:absolute;opacity:0;pointer-events:none}
+.plan .radio{width:20px;height:20px;border-radius:50%;border:1.5px solid var(--field);flex:none;margin-top:2px;display:grid;place-items:center;background:#fff}
+.plan .radio::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--ink);opacity:0;transform:scale(.6);transition:transform 160ms var(--ease-out),opacity 160ms var(--ease-out)}
+.plan:has(input:checked){border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.plan:has(input:checked) .radio{border-color:var(--ink)}
+.plan:has(input:checked) .radio::after{transform:scale(1);opacity:1}
+.plan:has(input:focus-visible){outline:2px solid var(--ink);outline-offset:2px}
+.plan-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.plan-row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.plan-name{display:inline-flex;align-items:center;flex-wrap:wrap;gap:8px;font-family:var(--font-head);font-weight:500;font-size:16px;line-height:24px;color:var(--ink)}
+.plan-price{font-family:var(--font-head);font-weight:700;font-size:20px;line-height:26px;color:var(--ink);white-space:nowrap}
+.plan-note{font-size:14px;line-height:20px;color:var(--muted)}
+.badge{display:inline-flex;align-items:center;font:600 14px/20px var(--font-body);color:var(--ink);background:#EFEFEF;border-radius:4px;padding:0 8px}
+
+.included-mini{margin-top:20px;border-top:1px solid var(--line);padding-top:16px}
+.included-mini p{font-size:14px;line-height:20px;color:var(--muted);margin-bottom:8px}
+.included-mini ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.included-mini li{display:flex;gap:8px;font-size:14px;line-height:20px;color:var(--text)}
+.included-mini li .icon{width:16px;height:16px;margin-top:2px;color:var(--ink);stroke-width:2}
+
+.fields{display:flex;flex-direction:column;gap:16px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label,.field .label{font-size:14px;line-height:20px;font-weight:600;color:var(--ink)}
+.input,.select{width:100%;height:48px;border:1px solid var(--field);border-radius:var(--r-field);background:#fff;padding:0 14px;font:400 16px/24px var(--font-body);color:var(--ink);transition:border-color 160ms var(--ease-out),box-shadow 160ms var(--ease-out);-webkit-appearance:none;appearance:none}
+.input::placeholder{color:#6E6E6E}
+.input:hover,.select:hover{border-color:#5C5C5C}
+.input:focus,.select:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px rgba(17,17,17,.14)}
+.select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23343434' stroke-width='1.5'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='m19.5 8.25-7.5 7.5-7.5-7.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;background-size:16px;padding-right:40px}
+.field.has-error .input,.field.has-error .select{border-color:var(--err);box-shadow:none}
+.err{display:none;font-size:14px;line-height:20px;color:var(--err);align-items:center;gap:6px}
+.field.has-error .err{display:flex}
+.hint{font-size:14px;line-height:20px;color:var(--muted)}
+.row-2{display:grid;grid-template-columns:3fr 2fr;gap:12px}
+
+.summary{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--page);border:1px solid var(--line);border-radius:var(--r-field);padding:0 12px;min-height:44px;margin-bottom:16px;font-size:14px;line-height:20px}
+.summary b{color:var(--ink);font-weight:600}
+.link-btn{background:none;border:0;padding:0;color:var(--ink);text-decoration:underline;text-underline-offset:2px;font-size:14px;line-height:20px;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+.link-btn:hover{text-decoration-thickness:2px}
+
+.stripe-el{display:flex;align-items:center;gap:8px;height:48px;border:1px solid var(--field);border-radius:var(--r-field);background:#fff;padding:0 12px;transition:border-color 160ms var(--ease-out),box-shadow 160ms var(--ease-out)}
+.stripe-el:hover{border-color:#5C5C5C}
+.stripe-el:focus-within{border-color:var(--ink);box-shadow:0 0 0 3px rgba(17,17,17,.14)}
+.stripe-el .icon{color:var(--muted)}
+.stripe-el input{border:0;outline:none;background:transparent;font:400 16px/24px var(--font-body);color:var(--ink);min-width:0;padding:0;height:46px}
+.stripe-el input::placeholder{color:#6E6E6E}
+.stripe-el .cc-num{flex:1}
+.stripe-el .cc-exp{width:72px;flex:none}
+.stripe-el .cc-cvc{width:44px;flex:none}
+.field.has-error .stripe-el{border-color:var(--err)}
+
+.coupon{margin-top:-8px}
+.coupon-row{display:none;grid-template-columns:1fr auto;gap:8px;margin-top:4px}
+.coupon.is-open .coupon-row{display:grid}
+.coupon.is-open .coupon-toggle{display:none}
+.coupon-msg{font-size:14px;line-height:20px;color:var(--muted);margin-top:6px}
+
+.total{border-top:1px solid var(--line);margin-top:16px;padding-top:12px;display:flex;flex-direction:column;gap:4px}
+.total-row{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.total-row .k{color:var(--ink);font-weight:600}
+.total-row .v{font-family:var(--font-head);font-size:24px;line-height:30px;font-weight:700;color:var(--ink)}
+.total .note{font-size:14px;line-height:20px;color:var(--muted)}
+
+.actions{display:flex;gap:12px;margin-top:20px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 20px;border-radius:var(--r-btn);border:1px solid transparent;font:500 16px/24px var(--font-head);text-decoration:none;transition:background-color 160ms var(--ease-out),transform 120ms var(--ease-out),border-color 160ms var(--ease-out)}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:var(--red);color:#fff;flex:1}
+.btn-primary:hover{background:var(--red-hover);color:#fff;text-decoration:none}
+.btn-back{background:#fff;color:var(--ink);border-color:var(--field);padding:0 16px;min-width:52px}
+.btn-back:hover{border-color:var(--ink)}
+.btn-paypal{width:100%;background:#FFC439;color:#003087;min-height:48px}
+.btn-paypal:hover{background:#F2BA36}
+.pp-word{font:italic 700 20px/1 Verdana,Arial,sans-serif;letter-spacing:-0.02em}
+.pp-word .a{color:#003087}.pp-word .b{color:#009CDE}
+.or{display:flex;align-items:center;gap:12px;margin:16px 0 12px;font-size:14px;line-height:20px;color:var(--muted)}
+.or::before,.or::after{content:"";flex:1;height:1px;background:var(--line)}
+.secure{display:flex;flex-direction:column;align-items:center;gap:4px;margin-top:12px;font-size:14px;line-height:20px;color:var(--muted);text-align:center}
+.secure > span{display:inline-flex;align-items:center;gap:6px}
+
+.done{display:none;text-align:center;padding:24px 8px}
+.done .icon{width:48px;height:48px;color:var(--ok);margin:0 auto 12px}
+.done h3{font-size:20px;line-height:26px;margin-bottom:8px}
+.form-card.is-done .progress,.form-card.is-done .step{display:none}
+.form-card.is-done .done{display:block}
+
+/* ---------- Sections (shared) ---------- */
+.band{padding:64px 0}
+.sec-head{display:flex;flex-direction:column;gap:12px;margin-bottom:32px;max-width:720px}
+.sec-head h2{font-size:28px;line-height:34px;font-weight:700;letter-spacing:-0.02em}
+.sec-head p{color:var(--muted)}
+.dark{background:var(--night);color:var(--text-dark)}
+.dark h2,.dark h3{color:#fff}
+.dark .sec-head p{color:var(--muted-dark)}
+
+/* What is included: dark product showcase */
+.showcase{position:relative;overflow:hidden;background:radial-gradient(700px 420px at 50% 0%,rgba(200,54,62,.20),rgba(12,17,21,0) 100%),var(--night)}
+.show-img{width:calc(100% + 40px);margin-left:-20px !important;height:auto;aspect-ratio:1080/608;object-fit:contain;margin:0 auto 32px;max-width:880px;
+  -webkit-mask-image:radial-gradient(closest-side,#000 70%,transparent 100%);mask-image:radial-gradient(closest-side,#000 70%,transparent 100%)}
+.tiles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:12px}
+.tile{background:linear-gradient(180deg,#1C2227 0%,#161B1F 100%);border:1px solid var(--line-dark);border-radius:var(--r-tile);padding:16px;display:flex;flex-direction:row;align-items:center;gap:16px}
+.tile .ic-tile{flex:none;width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:rgba(229,63,68,.14);border:1px solid rgba(229,63,68,.30);color:#fff}
+.tile .ic-tile .icon{width:24px;height:24px}
+.tile h3{font-size:16px;line-height:22px;font-weight:500;color:#fff}
+.tile p{font-size:14px;line-height:20px;color:var(--muted-dark);margin-top:4px}
+.tile.wide{grid-column:1 / -1;flex-direction:row;align-items:flex-start}
+.tile .tag{display:inline-block;font:700 14px/20px var(--font-head);color:#FF6B70;margin-bottom:2px}
+.lifetime-note{display:flex;align-items:center;gap:10px;margin-top:24px;font-size:14px;line-height:20px;color:var(--text-dark)}
+
+/* Guarantee: light, badge style */
+.guarantee{background:var(--white)}
+.g-grid{display:flex;flex-direction:column;gap:32px}
+.g-cards{display:grid;gap:16px}
+.g-card{border:1px solid var(--line);border-radius:var(--r-tile);padding:24px 20px;background:linear-gradient(180deg,#FFFFFF 0%,#F5F5F7 100%);display:flex;flex-direction:column;gap:16px}
+.seal{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 30% 25%,#2A3137,#0C1115 70%);color:#fff;box-shadow:0 0 0 4px #fff,0 0 0 5px var(--line)}
+.seal .icon{width:30px;height:30px}
+.g-card h3{font-size:20px;line-height:26px;font-weight:700}
+.founder{display:flex;align-items:flex-end;gap:16px;background:radial-gradient(ellipse 90% 80% at 30% 100%,rgba(200,54,62,.18),rgba(255,255,255,0) 70%),var(--page);border-radius:var(--r-tile);border:1px solid var(--line);overflow:hidden;padding:20px 20px 0}
+.founder img{width:150px;height:auto;aspect-ratio:960/784;object-fit:contain;flex:none}
+.founder p{font-size:14px;line-height:20px;color:var(--muted);padding-bottom:20px}
+.founder b{display:block;font:700 16px/22px var(--font-head);color:var(--ink)}
+
+/* Reviews: black section, grey cards, yellow stars */
+.reviews{background:#000}
+.reviews .sec-head{margin-bottom:24px}
+.carousel{position:relative}
+.track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:2px 20px 4px;margin:0 -20px;scroll-padding:0 20px}
+.track::-webkit-scrollbar{display:none}
+.review{flex:0 0 84%;scroll-snap-align:start;background:var(--card-dark);border:1px solid var(--line-dark);border-radius:var(--r-tile);padding:24px 20px;display:flex;flex-direction:column;gap:14px}
+.rev-top{display:flex;align-items:center;justify-content:space-between}
+.g-mark{width:24px;height:24px;flex:none}
+.g-src{display:inline-flex;align-items:center;gap:8px}
+.g-logo{width:20px;height:20px;flex:none}
+.review .stars{display:flex;gap:4px}
+.review .stars svg{width:18px;height:18px;fill:var(--star)}
+.review blockquote{margin:0;color:var(--text-dark)}
+.review blockquote.clamp{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.review .link-btn{color:#fff}
+.review .more{align-self:flex-start;min-height:44px}
+.review footer{margin-top:auto;display:flex;align-items:center;gap:12px;padding-top:14px;border-top:1px solid var(--line-dark)}
+.avatar{width:40px;height:40px;border-radius:50%;background:#2E353B;color:#fff;display:grid;place-items:center;font:700 14px/1 var(--font-head);flex:none}
+.who{display:flex;flex-direction:column;font-size:14px;line-height:20px}
+.who b{font-weight:600;color:#fff}
+.who span{color:var(--muted-dark)}
+.car-nav{display:flex;align-items:center;justify-content:space-between;margin-top:20px}
+.car-count{font-size:14px;color:var(--muted-dark)}
+.car-btns{display:flex;gap:8px}
+.car-btn{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:transparent;display:grid;place-items:center;color:#fff}
+.car-btn:hover{border-color:#fff}
+.car-btn:disabled{opacity:.35;cursor:default}
+.t-disclaimer{margin-top:28px;font-size:14px;line-height:20px;color:var(--muted-dark);font-style:italic;max-width:800px}
+
+/* FAQ */
+.faq{background:var(--page)}
+.faq-list{display:flex;flex-direction:column;gap:8px;max-width:800px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:var(--r-card)}
+.faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 20px;min-height:60px;cursor:pointer;font:500 16px/24px var(--font-head);color:var(--ink)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .pm{width:32px;height:32px;border-radius:50%;background:var(--page);display:grid;place-items:center;flex:none}
+.faq summary .icon{transition:transform 200ms var(--ease-out)}
+.faq details[open] summary .icon{transform:rotate(45deg)}
+.faq details[open] summary{border-bottom:1px solid var(--line)}
+.faq .answer{padding:16px 20px 20px;display:flex;flex-direction:column;gap:10px}
+
+/* Final CTA: red glow, big type */
+.final{background:#000 var(--glow) center/cover no-repeat;color:var(--text-dark)}
+.final h2{color:#fff;font-size:32px;line-height:38px;letter-spacing:-0.02em;margin-bottom:12px}
+.final a:not(.btn){color:#fff}
+.cta-row{display:flex;flex-direction:column;gap:24px;align-items:flex-start}
+.final .btn-primary{flex:none;min-width:240px}
+.featured{margin-top:48px;padding-top:28px;border-top:1px solid var(--line-dark)}
+.featured p{font-size:14px;line-height:20px;color:var(--muted-dark);margin-bottom:16px}
+.logos{display:flex;align-items:center;flex-wrap:wrap;gap:20px 28px;opacity:.75}
+.logos img{height:20px;width:auto}
+.logos img.tall{height:28px}
+
+/* Footer: black, like the homepage */
+.site-footer{background:#000;border-top:1px solid var(--line-dark);padding:32px 0 40px;font-size:14px;line-height:20px;color:var(--muted-dark)}
+.foot-top{display:flex;flex-direction:column;gap:12px;margin-bottom:16px}
+.foot-top img{height:20px;width:auto;align-self:flex-start}
+.foot-links{display:flex;flex-wrap:wrap;gap:0 20px}
+.foot-links a{color:#fff;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.foot-links a:hover{color:#fff;text-decoration:underline}
+.copy{margin-top:16px;padding-top:16px;border-top:1px solid var(--line-dark)}
+
+/* ---------- Desktop ---------- */
+@media (min-width:1024px){
+  .wrap{padding:0 40px}
+  .desk-only{display:block}
+  .phone-only{display:none}
+  .site-header .wrap{height:72px}
+  .logo img{height:26px}
+  .help .email,.help .label{display:inline-flex}
+  .help .sep{display:inline-block}
+  .help .email-ic{display:none}
+  .hero{background:#000 var(--glow) left center/cover no-repeat}
+  .hero-row{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 448px;gap:56px;align-items:start;max-width:1200px;margin:0 auto;padding:48px 40px 64px}
+  .hero-copy-col{background:none;padding:24px 0 0}
+  .hero-copy{max-width:600px;gap:16px}
+  .hero h1{font-size:40px;line-height:46px}
+  .hero .sub{font-size:20px;line-height:30px;max-width:540px}
+  .hero-form-col{background:none;padding:0}
+  .form-card{padding:24px 28px 20px;border-color:#D6D6D6;box-shadow:0 2px 4px rgba(0,0,0,.06)}
+  .included-mini{display:none}
+  .band{padding:96px 0}
+  .sec-head{margin-bottom:40px}
+  .sec-head h2{font-size:40px;line-height:46px}
+  .show-head{text-align:center;margin-left:auto;margin-right:auto;align-items:center}
+  .show-img{margin:0 auto 48px !important;width:100%}
+  .tiles{grid-template-columns:repeat(4,1fr);gap:16px}
+  .tile{padding:24px}
+  .tile.wide{grid-column:span 2}
+  .lifetime-note{justify-content:center}
+  .g-grid{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:48px;align-items:center}
+  .g-cards{grid-template-columns:1fr}
+  .g-card{padding:32px 28px;flex-direction:row;align-items:flex-start;gap:20px}
+  .g-card .seal{flex:none}
+  .founder{flex-direction:column;align-items:flex-start;padding:28px 28px 0}
+  .founder img{width:100%;max-width:330px;margin:auto auto 0}
+  .founder p{padding-bottom:0}
+  .track{margin:0;padding:2px 0 4px;scroll-padding:0}
+  .review{flex:0 0 calc((100% - 32px) / 3);padding:28px 24px}
+  .faq .wrap{display:grid;grid-template-columns:380px 1fr;gap:56px}
+  .cta-row{flex-direction:row;align-items:center;justify-content:space-between}
+  .final h2{font-size:40px;line-height:46px}
+  .logos{gap:24px 48px}
+  .foot-top{flex-direction:row;justify-content:space-between;align-items:center}
+}
+@media (min-width:640px) and (max-width:1023px){
+  .review{flex-basis:46%}
+  .hero-form-col .form-card{max-width:560px;margin:0 auto}
+  .tiles{grid-template-columns:repeat(3,1fr)}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .marquee-track{animation:none;width:auto}
+  .band-desk ul[aria-hidden="true"]{display:none}
+  .band-desk ul{flex-wrap:wrap;justify-content:center}
+  .mq-toggle,.band-desk::after{display:none}
+  .band-desk{padding-right:0}
+  .step.is-active{animation:none}
+  *{transition-duration:0ms !important}
+}
+/* native two step form header */
+.steps.two{grid-template-columns:1fr 1fr}
+.steps li{font-size:14px;line-height:20px;color:var(--muted)}
+.step-tab{width:100%;display:flex;flex-direction:column;gap:8px;background:none;border:0;padding:0;margin:0;text-align:left;color:inherit;font:inherit;min-height:44px;border-radius:4px;cursor:pointer}
+.step-tab:hover .lbl-text{text-decoration:underline;text-underline-offset:2px}
+/* order summary (native) */
+.order-sum{border:1px solid var(--line);border-radius:var(--r-field);background:var(--page);padding:12px 14px;margin-top:16px;display:flex;flex-direction:column;gap:6px;font-size:14px;line-height:20px}
+.order-sum .row{display:flex;justify-content:space-between;gap:12px}
+.order-sum .row b{color:var(--ink);font-weight:600}
+.order-sum .tot{border-top:1px solid var(--line);padding-top:8px;margin-top:2px;align-items:baseline}
+.order-sum .tot .v{font:700 20px/26px var(--font-head);color:var(--ink)}
+.order-sum .note{color:var(--muted)}
+.coupon-line{display:grid;grid-template-columns:1fr auto;gap:8px;margin-top:16px}
+.stripe-el .cc-zip{width:56px;flex:none}
+.coupon-line .btn{min-height:48px}
+@media (max-width:480px){
+  .stripe-el{gap:6px;padding:0 10px}
+  .stripe-el > .icon{display:none}
+  .stripe-el .cc-exp{width:62px}
+  .stripe-el .cc-cvc{width:40px}
+  .stripe-el{flex-wrap:wrap;height:auto;row-gap:0}
+  .stripe-el .cc-num{flex:1 1 0}
+  .stripe-el .cc-zip{flex:0 0 calc(100% + 20px);width:auto;margin:0 -10px;padding:0 10px;box-shadow:inset 0 1px 0 var(--line)}
+}
+.step1-note{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:12px;font-size:14px;line-height:20px;color:var(--muted)}
+.next-up{display:flex;align-items:flex-start;gap:10px;margin-top:16px;padding:12px 14px;background:var(--page);border:1px solid var(--line);border-radius:8px;font-size:14px;line-height:20px;color:var(--text)}
+.next-up p{margin:0}
+.next-up strong{color:var(--ink)}
+.next-up .n-num{flex:none;width:24px;height:24px;border:1.5px solid var(--ink);border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font:600 14px/1 var(--font-head);color:var(--ink)}
+/* hero plan preview (page content, not interactive) */
+.preview-title{font:500 14px/20px var(--font-head);color:var(--muted-dark);margin-top:4px}
+.plan-preview{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:4px}
+.pp-card{border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);border-radius:var(--r-card);padding:10px 12px;display:flex;flex-direction:column;gap:2px}
+.pp-card .t{font:500 14px/20px var(--font-head);color:var(--text-dark);display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.pp-card .p{font:700 20px/26px var(--font-head);color:#fff}
+.pp-card .n{font-size:14px;line-height:20px;color:var(--muted-dark)}
+.pp-card .badge{background:#fff;color:var(--ink)}
+/* phone: compact plan boxes (title row, then price and note on one line) */
+@media (max-width:1023px){
+  .preview-title{display:none}
+  .plan-preview{margin-top:8px}
+  .pp-card{flex-direction:row;flex-wrap:wrap;align-items:baseline;column-gap:6px;row-gap:0;padding:8px 12px}
+  .pp-card .t{width:100%;font-size:14px;line-height:20px}
+  .pp-card .t .badge{font-size:12px;line-height:16px;padding:1px 6px}
+  .pp-card .p{font-size:18px;line-height:24px}
+  .pp-card .n{font-size:14px;line-height:20px}
+}
+.endorse{margin-top:16px;display:flex;flex-direction:column;gap:8px}
+.endorse-t{margin:0;font-size:14px;line-height:20px;color:var(--muted);text-align:center}
+.endorse-mq{position:relative;padding-right:52px}
+.endorse-view{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 20px,#000 calc(100% - 20px),transparent);mask-image:linear-gradient(90deg,transparent,#000 20px,#000 calc(100% - 20px),transparent)}
+.endorse-track{display:flex;width:max-content;animation:marquee 28s linear infinite}
+.endorse-mq.is-paused .endorse-track{animation-play-state:paused}
+.endorse ul{list-style:none;margin:0;padding:0 4px;display:flex;gap:8px}
+.endorse li{flex:none;width:120px;height:64px;background:#fff;border:1px solid var(--line);border-radius:8px;display:flex;align-items:center;justify-content:center;padding:6px 10px}
+.endorse img{max-height:44px;max-width:100%;width:auto;height:auto;object-fit:contain}
+.endorse-toggle{position:absolute;right:0;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;display:grid;place-items:center;color:var(--ink)}
+.endorse-toggle .i-play{display:none}
+.endorse-toggle[aria-pressed="true"] .i-play{display:block}
+.endorse-toggle[aria-pressed="true"] .i-pause{display:none}
+@media (min-width:1024px){.on-dark .endorse-t{color:var(--muted-dark)}.on-dark .endorse li{border-color:transparent}.on-dark .endorse-toggle{background:transparent;border-color:rgba(255,255,255,.28);color:#fff}}
+.endorse-toggle{border-color:#8A8A8A}
+@media (prefers-reduced-motion:reduce){.endorse-track{animation:none}.endorse-track ul[aria-hidden="true"],.endorse-toggle{display:none}.endorse-mq{padding-right:0}.endorse-view{overflow:visible;-webkit-mask-image:none;mask-image:none}.endorse-track{width:auto;justify-content:center}.endorse ul{flex-wrap:wrap;justify-content:center}}
+/* sticky checkout bar (phone only) */
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;border-top:1px solid var(--line);padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));box-shadow:0 -2px 4px rgba(0,0,0,.06)}
+.sticky-cta .btn{width:100%;min-height:48px;justify-content:center;gap:8px}
+.sticky-cta .sc-price{font-weight:400;opacity:.9;margin-left:6px}
+@media (min-width:1024px){.sticky-cta{display:none !important}}
+@media (prefers-reduced-motion:no-preference){.sticky-cta:not([hidden]){animation:sc-in .2s ease-out}}
+@keyframes sc-in{from{transform:translateY(100%)}to{transform:none}}
+/* phone trust band: 2 x 2 grid (native rows/columns) */
+.band-phone{overflow:visible}
+.band-phone ul{width:auto;display:grid;grid-template-columns:1fr 1fr;gap:4px 8px;padding:12px 16px}
+.band-phone li{white-space:normal;padding:8px 0;font-size:14px;line-height:20px;gap:10px;align-items:center}
+/* static review grid */
+.rev-grid{display:grid;gap:16px}
+.rev-grid .review{flex:none}
+@media (min-width:1024px){
+  .pp-card{padding:14px 16px}
+  .pp-card .p{font-size:24px;line-height:30px}
+  .plan-preview{max-width:520px;gap:12px}
+  .rev-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:1023px){ .rev-grid .review.more-desk{display:none} }
+/* phones: the step tabs carry the progress, so hide the "Step 1 of 2 / Next" row */
+@media (max-width:1023px){.progress-head{display:none}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+<symbol id="i-google" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></symbol>
+
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12.75 6 6 9-13.5"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M9 12.75 11.25 15 15 9.75m-3-7.036A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285Z"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><path d="M16.5 10.5V6.75a4.5 4.5 0 1 0-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 0 0 2.25-2.25v-6.75a2.25 2.25 0 0 0-2.25-2.25H6.75a2.25 2.25 0 0 0-2.25 2.25v6.75a2.25 2.25 0 0 0 2.25 2.25Z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10.868 2.884c-.321-.772-1.415-.772-1.736 0l-1.83 4.401-4.753.381c-.833.067-1.171 1.107-.536 1.651l3.62 3.102-1.106 4.637c-.194.813.691 1.456 1.405 1.02L10 15.591l4.069 2.485c.713.436 1.598-.207 1.404-1.02l-1.106-4.637 3.62-3.102c.635-.544.297-1.584-.536-1.65l-4.752-.382-1.831-4.401Z" clip-rule="evenodd"/></symbol>
+    <symbol id="i-star-o" viewBox="0 0 24 24"><path d="M11.48 3.499a.562.562 0 0 1 1.04 0l2.125 5.111a.563.563 0 0 0 .475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 0 0-.182.557l1.285 5.385a.562.562 0 0 1-.84.61l-4.725-2.885a.562.562 0 0 0-.586 0L6.982 20.54a.562.562 0 0 1-.84-.61l1.285-5.386a.562.562 0 0 0-.182-.557l-4.204-3.602a.562.562 0 0 1 .321-.988l5.518-.442a.563.563 0 0 0 .475-.345L11.48 3.5Z"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M15.75 19.5 8.25 12l7.5-7.5"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m8.25 4.5 7.5 7.5-7.5 7.5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4.5v15m7.5-7.5h-15"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M15.75 5.25v13.5m-7.5-13.5v13.5"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.347a1.125 1.125 0 0 1 0 1.972l-11.54 6.347a1.125 1.125 0 0 1-1.667-.986V5.653Z"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><path d="M2.25 8.25h19.5M2.25 9h19.5m-16.5 5.25h6m-6 2.25h3m-3.75 3h15a2.25 2.25 0 0 0 2.25-2.25V6.75A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25v10.5A2.25 2.25 0 0 0 4.5 19.5Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M18 18.72a9.094 9.094 0 0 0 3.741-.479 3 3 0 0 0-4.682-2.72m.94 3.198.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0 1 12 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 0 1 6 18.719m12 0a5.971 5.971 0 0 0-.941-3.197m0 0A5.995 5.995 0 0 0 12 12.75a5.995 5.995 0 0 0-5.058 2.772m0 0a3 3 0 0 0-4.681 2.72 8.986 8.986 0 0 0 3.74.477m.94-3.197a5.971 5.971 0 0 0-.94 3.197M15 6.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm6 3a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Zm-13.5 0a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z"/></symbol>
+    <symbol id="i-calc" viewBox="0 0 24 24"><path d="M15.75 15.75V18m-7.5-6.75h.008v.008H8.25v-.008Zm0 2.25h.008v.008H8.25V13.5Zm0 2.25h.008v.008H8.25v-.008Zm0 2.25h.008v.008H8.25V18Zm2.498-6.75h.007v.008h-.007v-.008Zm0 2.25h.007v.008h-.007V13.5Zm0 2.25h.007v.008h-.007v-.008Zm0 2.25h.007v.008h-.007V18Zm2.504-6.75h.008v.008h-.008v-.008Zm0 2.25h.008v.008h-.008V13.5Zm0 2.25h.008v.008h-.008v-.008Zm0 2.25h.008v.008h-.008V18Zm2.498-6.75h.008v.008h-.008v-.008Zm0 2.25h.008v.008h-.008V13.5ZM8.25 6h7.5v2.25h-7.5V6ZM12 2.25c-1.892 0-3.758.11-5.593.322C5.307 2.7 4.5 3.65 4.5 4.757V19.5a2.25 2.25 0 0 0 2.25 2.25h10.5a2.25 2.25 0 0 0 2.25-2.25V4.757c0-1.108-.806-2.057-1.907-2.185A48.507 48.507 0 0 0 12 2.25Z"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 0 1 3 19.875v-6.75ZM9.750 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V8.625ZM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V4.125Z"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><path d="M3.75 6A2.25 2.25 0 0 1 6 3.75h2.25A2.25 2.25 0 0 1 10.5 6v2.25a2.25 2.25 0 0 1-2.25 2.25H6a2.25 2.25 0 0 1-2.25-2.25V6ZM3.75 15.75A2.25 2.25 0 0 1 6 13.5h2.25a2.25 2.25 0 0 1 2.25 2.25V18a2.25 2.25 0 0 1-2.25 2.25H6A2.25 2.25 0 0 1 3.75 18v-2.25ZM13.5 6a2.25 2.25 0 0 1 2.25-2.25H18A2.25 2.25 0 0 1 20.25 6v2.25A2.25 2.25 0 0 1 18 10.5h-2.25a2.25 2.25 0 0 1-2.25-2.25V6ZM13.5 15.75a2.25 2.25 0 0 1 2.25-2.25H18a2.25 2.25 0 0 1 2.25 2.25V18A2.25 2.25 0 0 1 18 20.25h-2.25A2.25 2.25 0 0 1 13.5 18v-2.25Z"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M9.813 15.904 9 18.75l-.813-2.846a4.5 4.5 0 0 0-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 0 0 3.090-3.090L9 5.25l.813 2.846a4.5 4.5 0 0 0 3.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 0 0-3.09 3.09ZM18.259 8.715 18 9.75l-.259-1.035a3.375 3.375 0 0 0-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 0 0 2.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 0 0 2.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 0 0-2.456 2.456ZM16.894 20.567 16.5 21.75l-.394-1.183a2.25 2.25 0 0 0-1.423-1.423L13.5 18.75l1.183-.394a2.25 2.25 0 0 0 1.423-1.423l.394-1.183.394 1.183a2.25 2.25 0 0 0 1.423 1.423l1.183.394-1.183.394a2.25 2.25 0 0 0-1.423 1.423Z"/></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24"><path d="m15.75 10.5 4.72-4.72a.75.75 0 0 1 1.28.53v11.38a.75.75 0 0 1-1.28.53l-4.72-4.72M4.5 18.75h9a2.25 2.25 0 0 0 2.25-2.25v-9a2.25 2.25 0 0 0-2.25-2.25h-9A2.25 2.25 0 0 0 2.25 7.5v9a2.25 2.25 0 0 0 2.25 2.25Z"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M10.5 6h9.75M10.5 6a1.5 1.5 0 1 1-3 0m3 0a1.5 1.5 0 1 0-3 0M3.75 6H7.5m3 12h9.75m-9.75 0a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m-3.75 0H7.5m9-6h3.75m-3.75 0a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m-9.75 0h9.75"/></symbol>
+    <symbol id="i-cycle" viewBox="0 0 24 24"><path d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0 3.181 3.183a8.25 8.25 0 0 0 13.803-3.7M4.031 9.865a8.25 8.25 0 0 1 13.803-3.7l3.181 3.182m0-4.991v4.99"/></symbol>
+    <symbol id="i-check-circle" viewBox="0 0 24 24"><path d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></symbol>
+    <symbol id="i-bank" viewBox="0 0 24 24"><path d="M12 21v-8.25M15.75 21v-8.25M8.25 21v-8.25M3 9l9-6 9 6m-1.5 12V10.332A48.36 48.36 0 0 0 12 9.75c-2.551 0-5.056.2-7.5.582V21M3 21h18M12 6.75h.008v.008H12V6.75Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 9v3.75m9-.75a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9 3.75h.008v.008H12v-.008Z"/></symbol>
+    <symbol id="i-badge" viewBox="0 0 24 24"><path d="M9 12.75 11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 0 1-1.043 3.296 3.745 3.745 0 0 1-3.296 1.043A3.745 3.745 0 0 1 12 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 0 1-3.296-1.043 3.745 3.745 0 0 1-1.043-3.296A3.745 3.745 0 0 1 3 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 0 1 1.043-3.296 3.746 3.746 0 0 1 3.296-1.043A3.746 3.746 0 0 1 12 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 0 1 3.296 1.043 3.746 3.746 0 0 1 1.043 3.296A3.745 3.745 0 0 1 21 12Z"/></symbol>
+  </defs>
+</svg>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="Rockwell Trading">
+      <img src="https://assets.cdn.filesafe.space/SltIjhgxa1aHG4ALqojs/media/66a1ab15b228431ccf5622fd.png" alt="Rockwell Trading" width="183" height="22">
+    </a>
+    <div class="help">
+      <span class="label">Questions?</span>
+      <a class="email-ic" href="mailto:support@rockwelltrading.com" aria-label="Email support@rockwelltrading.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a>
+      <a href="tel:+15123371885"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-phone"/></svg>(512) 337-1885</a>
+      <span class="sep" aria-hidden="true"></span>
+      <a class="email" href="mailto:support@rockwelltrading.com"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-mail"/></svg>support@rockwelltrading.com</a>
+    </div>
+  </div>
+</header>
+
+<!-- Trust band, DESKTOP copy (hide on mobile): animated, with pause/play button -->
+<div class="band-trust band-desk desk-only" role="region" aria-label="Trust points">
+  <div class="marquee-track">
+    <ul>
+      <li><span class="ic-circle"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg></span>Trusted by 8,598 traders</li>
+      <li><span class="ic-circle"><svg class="icon" aria-hidden="true"><use href="#i-star-o"/></svg></span>4.7 on Trustpilot</li>
+      <li><span class="ic-circle"><svg class="icon" aria-hidden="true"><use href="#i-bank"/></svg></span>BBB A+ rating</li>
+      <li><span class="ic-circle"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span><span><span class="js-gdays">30</span> day money back guarantee</span></li>
+      <li><span class="ic-circle"><svg class="icon" aria-hidden="true"><use href="#i-cycle"/></svg></span>Partnership Guarantee</li>
+      <li><span class="ic-circle"><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg></span>Secure checkout with Stripe</li>
+      <li><span class="ic-circle"><svg class="icon" aria-hidden="true"><use href="#i-check-circle"/></svg></span>Lifetime access, no annual renewals</li>
+    </ul>
+    <ul aria-hidden="true">
+      <li><span class="ic-circle"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg></span>Trusted by 8,598 traders</li>
+      <li><span class="ic-circle"><svg class="icon" aria-hidden="true"><use href="#i-star-o"/></svg></span>4.7 on Trustpilot</li>
+      <li><span class="ic-circle"><svg class="icon" aria-hidden="true"><use href="#i-bank"/></svg></span>BBB A+ rating</li>
+      <li><span class="ic-circle"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span><span><span class="js-gdays">30</span> day money back guarantee</span></li>
+      <li><span class="ic-circle"><svg class="icon" aria-hidden="true"><use href="#i-cycle"/></svg></span>Partnership Guarantee</li>
+      <li><span class="ic-circle"><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg></span>Secure checkout with Stripe</li>
+      <li><span class="ic-circle"><svg class="icon" aria-hidden="true"><use href="#i-check-circle"/></svg></span>Lifetime access, no annual renewals</li>
+    </ul>
+  </div>
+  <button type="button" class="mq-toggle" aria-pressed="false" aria-label="Pause moving trust points">
+    <svg class="icon i-pause" aria-hidden="true"><use href="#i-pause"/></svg>
+    <svg class="icon i-play" aria-hidden="true"><use href="#i-play"/></svg>
+  </button>
+</div>
+
+<!-- HERO: 2 column row. Left: copy and product image. Right: order form -->
+<section class="hero on-dark" aria-labelledby="hero-title">
+  <div class="hero-row">
+    <div class="hero-copy-col">
+      <div class="hero-copy">
+        <h1 id="hero-title">Get lifetime access to <span class="em">Wealth GPS</span></h1>
+        <p class="sub">Get PowerX Optimizer, the software behind Wealth GPS, and Rocky, the <span class="nowrap">AI Co-Pilot</span>, for life.</p>
+        <p class="preview-title" id="pp-title">Two ways to pay</p>
+        <div class="plan-preview" role="group" aria-labelledby="pp-title">
+          <div class="pp-card"><span class="t">Pay once <span class="badge">Best price</span></span><span class="p">$2,497</span><span class="n">Lifetime access</span></div>
+          <div class="pp-card"><span class="t">3 monthly payments</span><span class="p">3 x $997</span><span class="n">Lifetime access, $2,991 total</span></div>
+        </div>
+        <img class="hero-shot desk-only" src="https://www.rockwelltrading.com/wp-content/uploads/2024/09/Frame-40.jpg" alt="PowerX Optimizer software on desktop, laptop, tablet and phone" width="1080" height="608">
+      </div>
+    </div>
+
+    <div class="hero-form-col">
+      <form class="form-card" id="order" novalidate aria-label="Order form">
+        <p class="sr-only" id="form-status" aria-live="polite"></p>
+        <div class="progress">
+          <div class="progress-head"><b id="step-count">Step 1 of 2</b><span id="step-next">Next: plan and payment</span></div>
+          <ol class="steps two" id="steps" aria-label="Checkout steps">
+            <li class="is-current"><button type="button" class="step-tab" data-tab="1" aria-current="step"><span class="bar"></span><span class="lbl"><span class="num"><span>1</span><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span><span class="lbl-text">Your details</span></span></button></li>
+            <li><button type="button" class="step-tab" data-tab="2"><span class="bar"></span><span class="lbl"><span class="num"><span>2</span><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span><span class="lbl-text">Plan and payment</span></span></button></li>
+          </ol>
+        </div>
+
+        <!-- Native step 1: contact fields -->
+        <section class="step is-active" data-step="1" aria-labelledby="s1-title">
+          <h2 class="step-title sr-only" id="s1-title" tabindex="-1">Your details</h2>
+          <div class="fields">
+            <div class="field">
+              <label for="f-name">Full name</label>
+              <input class="input" id="f-name" name="name" type="text" autocomplete="name" required>
+              <span class="err" id="e-name"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-alert"/></svg>Please enter your full name.</span>
+            </div>
+            <div class="field">
+              <label for="f-email">Email</label>
+              <input class="input" id="f-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" required aria-describedby="h-email" data-hint="h-email">
+              <span class="hint" id="h-email">Your login details go to this address.</span>
+              <span class="err" id="e-email"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-alert"/></svg>Please enter a valid email address.</span>
+            </div>
+            <div class="field">
+              <label for="f-phone">Phone</label>
+              <input class="input" id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required>
+              <span class="err" id="e-phone"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-alert"/></svg>Please enter your phone number.</span>
+            </div>
+          </div>
+          <div class="actions">
+            <button type="button" class="btn btn-primary" data-next>Continue to plan and payment<svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+          </div>
+          <div class="next-up"><span class="n-num" aria-hidden="true">2</span><p><strong>Next: choose your plan and pay.</strong> You will not be charged until you complete your order.</p></div>
+          <p class="step1-note"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-lock"/></svg>Secure checkout powered by Stripe</p>
+        </section>
+
+        <!-- Native step 2: products, coupon, summary, payment -->
+        <section class="step" data-step="2" aria-labelledby="s2-title">
+          <h2 class="step-title" id="s2-title" tabindex="-1">Choose your plan</h2>
+          <fieldset class="plans">
+            <legend class="sr-only">Plan</legend>
+            <label class="plan">
+              <input type="radio" name="plan" value="once" checked>
+              <span class="radio" aria-hidden="true"></span>
+              <span class="plan-body">
+                <span class="plan-row"><span class="plan-name">Wealth GPS Lifetime <span class="badge">Best price</span></span><span class="plan-price">$2,497</span></span>
+                <span class="plan-note">One payment. Lifetime access.</span>
+              </span>
+            </label>
+            <label class="plan">
+              <input type="radio" name="plan" value="split">
+              <span class="radio" aria-hidden="true"></span>
+              <span class="plan-body">
+                <span class="plan-row"><span class="plan-name">Wealth GPS Lifetime, 3 payments</span><span class="plan-price">$997</span></span>
+                <span class="plan-note">$997 today, then 2 monthly payments of $997 ($2,991 total).</span>
+              </span>
+            </label>
+          </fieldset>
+
+          <div class="coupon-line">
+            <input class="input" type="text" aria-label="Coupon code" placeholder="Coupon code" autocapitalize="characters">
+            <button type="button" class="btn btn-back coupon-apply">Apply</button>
+          </div>
+          <!-- PROTOTYPE PLACEHOLDER: HighLevel shows its own coupon response -->
+          <p class="coupon-msg" hidden aria-live="polite">Your code will be checked when you complete your order.</p>
+
+          <div class="order-sum" aria-live="polite">
+            <div class="row"><span>Item</span><span>Amount</span></div>
+            <div class="row"><b class="js-item">Wealth GPS Lifetime</b><b class="js-amt">$2,497.00</b></div>
+            <div class="row tot"><b>Due today</b><span class="v js-due">$2,497.00</span></div>
+            <p class="note js-total-note">One payment. No annual renewals.</p>
+          </div>
+
+          <div class="fields" style="margin-top:16px">
+            <div class="field" data-field="card">
+              <span class="label" id="card-label">Card details</span>
+              <!-- Stripe card element (single line, includes ZIP), rendered by Stripe in the native form -->
+              <div class="stripe-el" role="group" aria-labelledby="card-label">
+                <svg class="icon" aria-hidden="true"><use href="#i-card"/></svg>
+                <input class="cc-num" id="f-card" type="text" inputmode="numeric" autocomplete="cc-number" placeholder="Card number" aria-label="Card number">
+                <input class="cc-exp" id="f-exp" type="text" inputmode="numeric" autocomplete="cc-exp" placeholder="MM / YY" aria-label="Expiry date">
+                <input class="cc-cvc" id="f-cvc" type="text" inputmode="numeric" autocomplete="cc-csc" placeholder="CVC" aria-label="Security code">
+                <input class="cc-zip" id="f-zip" type="text" autocomplete="postal-code" placeholder="ZIP" aria-label="ZIP or postal code">
+              </div>
+              <span class="err" id="e-card"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-alert"/></svg>Please enter your card details and ZIP or postal code.</span>
+            </div>
+          </div>
+
+          <div class="actions">
+            <button type="button" class="btn btn-primary" data-complete><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg>Complete order</button>
+          </div>
+          <div class="secure">
+            <span><svg class="icon icon-sm" aria-hidden="true"><use href="#i-lock"/></svg>Secure checkout powered by Stripe</span>
+            <span><svg class="icon icon-sm" aria-hidden="true"><use href="#i-shield"/></svg><span><span class="js-gdays">30</span> day money back guarantee</span></span>
+          </div>
+          <div class="or" aria-hidden="true">OR</div>
+          <button type="button" class="btn btn-paypal" data-paypal aria-label="Pay with PayPal"><span class="pp-word"><span class="a">Pay</span><span class="b">Pal</span></span></button>
+        </section>
+
+        <div class="done" role="status">
+          <svg class="icon" aria-hidden="true"><use href="#i-check-circle"/></svg>
+          <h3>Order preview complete</h3>
+          <p>This is a design preview, so no payment was taken. On the live page, the thank you page and login email follow from here.</p>
+          <div class="actions" style="justify-content:center"><button type="button" class="btn btn-back" data-restart>Start the preview again</button></div>
+        </div>
+      </form>
+      <div class="endorse" role="group" aria-label="Rated and reviewed on">
+        <p class="endorse-t">Rated and reviewed on</p>
+        <div class="endorse-mq">
+          <div class="endorse-view"><div class="endorse-track">
+            <ul><li><img src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_640/u_https://storage.googleapis.com/msgsndr/SltIjhgxa1aHG4ALqojs/media/693a98e4acebf76496266ff8.png" alt="Sitejabber" width="520" height="97" loading="lazy"></li><li><img src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_640/u_https://storage.googleapis.com/msgsndr/SltIjhgxa1aHG4ALqojs/media/693a98e4517c3a0af84c663b.png" alt="BBB A+ rating" width="483" height="329" loading="lazy"></li><li><img src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_640/u_https://storage.googleapis.com/msgsndr/SltIjhgxa1aHG4ALqojs/media/661e84e9d03e911fc6967148.png" alt="Trustpilot" width="336" height="177" loading="lazy"></li><li><img src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_640/u_https://storage.googleapis.com/msgsndr/SltIjhgxa1aHG4ALqojs/media/661e80476a855b04d6867e60.png" alt="Google Reviews" width="336" height="177" loading="lazy"></li><li><img src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_640/u_https://storage.googleapis.com/msgsndr/SltIjhgxa1aHG4ALqojs/media/693a98e4ed957f4c8ef5f9af.png" alt="ShopperApproved" width="483" height="104" loading="lazy"></li></ul>
+            <ul aria-hidden="true"><li><img src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_640/u_https://storage.googleapis.com/msgsndr/SltIjhgxa1aHG4ALqojs/media/693a98e4acebf76496266ff8.png" alt="" width="520" height="97" loading="lazy"></li><li><img src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_640/u_https://storage.googleapis.com/msgsndr/SltIjhgxa1aHG4ALqojs/media/693a98e4517c3a0af84c663b.png" alt="" width="483" height="329" loading="lazy"></li><li><img src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_640/u_https://storage.googleapis.com/msgsndr/SltIjhgxa1aHG4ALqojs/media/661e84e9d03e911fc6967148.png" alt="" width="336" height="177" loading="lazy"></li><li><img src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_640/u_https://storage.googleapis.com/msgsndr/SltIjhgxa1aHG4ALqojs/media/661e80476a855b04d6867e60.png" alt="" width="336" height="177" loading="lazy"></li><li><img src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_640/u_https://storage.googleapis.com/msgsndr/SltIjhgxa1aHG4ALqojs/media/693a98e4ed957f4c8ef5f9af.png" alt="" width="483" height="104" loading="lazy"></li></ul></div>
+          </div>
+          <button type="button" class="endorse-toggle" aria-pressed="false" aria-label="Pause moving review logos">
+            <svg class="icon i-pause" aria-hidden="true"><use href="#i-pause"/></svg>
+            <svg class="icon i-play" aria-hidden="true"><use href="#i-play"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Trust band, PHONE copy (hide on desktop): 2 x 2 grid, native rows and columns -->
+<div class="band-trust band-phone phone-only" role="region" aria-label="Trust points">
+  <ul>
+    <li><span class="ic-circle"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg></span>Trusted by 8,598 traders</li>
+    <li><span class="ic-circle"><svg class="icon" aria-hidden="true"><use href="#i-star-o"/></svg></span>4.7 on Trustpilot</li>
+    <li><span class="ic-circle"><svg class="icon" aria-hidden="true"><use href="#i-bank"/></svg></span>BBB A+ rating</li>
+    <li><span class="ic-circle"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span><span><span class="js-gdays">30</span> day money back guarantee</span></li>
+  </ul>
+</div>
+
+<!-- WHAT IS INCLUDED: dark product showcase -->
+<section class="showcase band dark on-dark" id="included" aria-labelledby="inc-title">
+  <div class="wrap">
+    <div class="sec-head show-head">
+      <h2 id="inc-title">Everything in your <span class="em">lifetime license</span></h2>
+      <p>Included with both plans.</p>
+    </div>
+    <img class="show-img" src="https://www.rockwelltrading.com/wp-content/uploads/2024/09/Frame-40.jpg" alt="PowerX Optimizer dashboard with market heatmap, charts and trading panels on four devices" width="1080" height="608">
+    <ul class="tiles">
+      <li class="tile"><span class="ic-tile"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg></span><div><h3>Financial Command Center</h3></div></li>
+      <li class="tile"><span class="ic-tile"><svg class="icon" aria-hidden="true"><use href="#i-calc"/></svg></span><div><h3>Freedom Number Calculator</h3></div></li>
+      <li class="tile"><span class="ic-tile"><svg class="icon" aria-hidden="true"><use href="#i-sliders"/></svg></span><div><h3>AI Strategy Selector</h3></div></li>
+      <li class="tile"><span class="ic-tile"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg></span><div><h3>Trading Log and Performance Analysis</h3></div></li>
+      <li class="tile wide"><span class="ic-tile"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"/></svg></span><div><h3>Rocky, the AI Co-Pilot</h3><p>Full lifetime access.</p></div></li>
+      <li class="tile wide"><span class="ic-tile"><svg class="icon" aria-hidden="true"><use href="#i-video"/></svg></span><div><span class="tag">Bonus</span><h3>Six live group sessions with a head coach</h3><p>Get comfortable with the software and get your questions answered in real time.</p></div></li>
+    </ul>
+    <p class="lifetime-note"><span class="ic-circle"><svg class="icon" aria-hidden="true"><use href="#i-check-circle"/></svg></span>Both plans include lifetime access. No annual renewals.</p>
+  </div>
+</section>
+
+<!-- GUARANTEES: light, badge style -->
+<section class="guarantee band" id="guarantee" aria-labelledby="g-title">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="g-title">Two guarantees with <span class="em">your license</span></h2></div>
+    <div class="g-grid">
+      <div class="g-cards">
+        <div class="g-card">
+          <span class="seal"><svg class="icon" aria-hidden="true"><use href="#i-badge"/></svg></span>
+          <div><h3><span class="js-gdays">30</span> day money back guarantee</h3><p>If it is not the right fit, ask for a refund within <span class="js-gdays">30</span> days.</p></div>
+        </div>
+        <div class="g-card">
+          <span class="seal"><svg class="icon" aria-hidden="true"><use href="#i-cycle"/></svg></span>
+          <div><h3>Partnership Guarantee</h3><p>We work with you until you make your software investment back.</p></div>
+        </div>
+      </div>
+      <figure class="founder" style="margin:0">
+        <figcaption><p><b>Markus Heitkoetter</b>Founder of Rockwell Trading, in business since 2005.</p></figcaption>
+        <img src="https://assets.cdn.filesafe.space/SltIjhgxa1aHG4ALqojs/media/f2758ab7-2c36-4251-8308-ee12cc7f55a9.webp" alt="Markus Heitkoetter, founder of Rockwell Trading" width="960" height="784">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS: black section, grey cards, yellow stars -->
+<section class="reviews band on-dark dark" aria-labelledby="rev-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="rev-title">Read the <span class="em">reviews</span></h2>
+      <p class="g-src"><svg class="g-logo" aria-hidden="true"><use href="#i-google"/></svg>Verified reviews from Google</p>
+    </div>
+    <div class="rev-grid">
+        <article class="review">
+          <div class="rev-top"><div class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#i-star"/></svg></div><svg class="g-mark" role="img" aria-label="Google review"><use href="#i-google"/></svg></div>
+          <blockquote>Love the Rockwell trading platform and especially the Power X Optimizer. I have been going here for years and love the great information. I especially love that once you pay you get access for life and belive me it is well worth it. I get so busy that I keep kicking myself for not using all they have to offer.. Platform intergarations with most Brokerages and they add more all time. Plus they have more lessons that explain everything which I review from time to time. Keep up the GREAT WORK....</blockquote>
+          <footer><span class="avatar" aria-hidden="true">BC</span><span class="who"><b>Brice Christians</b><span>Google review</span></span></footer>
+        </article>
+        <article class="review">
+          <div class="rev-top"><div class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#i-star"/></svg></div><svg class="g-mark" role="img" aria-label="Google review"><use href="#i-google"/></svg></div>
+          <blockquote>I never used ai before.after the webinar I gave Rocky a try and was amazed on the information I could retrieve and the speed was phenomenal.</blockquote>
+          <footer><span class="avatar" aria-hidden="true">BN</span><span class="who"><b>Bill Newhart</b><span>Google review</span></span></footer>
+        </article>
+        <article class="review">
+          <div class="rev-top"><div class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#i-star"/></svg></div><svg class="g-mark" role="img" aria-label="Google review"><use href="#i-google"/></svg></div>
+          <blockquote>Just a few months using PXO and it is by far the best trading software I have seen out there. This weekend training was outstanding! So much covered and so amazing and practical. Hats off to Markus and team!</blockquote>
+          <footer><span class="avatar" aria-hidden="true">JA</span><span class="who"><b>José Arráiz</b><span>Google review</span></span></footer>
+        </article>
+        <article class="review more-desk">
+          <div class="rev-top"><div class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#i-star"/></svg></div><svg class="g-mark" role="img" aria-label="Google review"><use href="#i-google"/></svg></div>
+          <blockquote>Well designed software that helps in everyday trading from trading material, strategy, spots to trading logs. PXO nailed it! And special thanks to Markus and PXO team, well done!</blockquote>
+          <footer><span class="avatar" aria-hidden="true">AL</span><span class="who"><b>Alvin Law</b><span>Google review</span></span></footer>
+        </article>
+        <article class="review more-desk">
+          <div class="rev-top"><div class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#i-star"/></svg></div><svg class="g-mark" role="img" aria-label="Google review"><use href="#i-google"/></svg></div>
+          <blockquote>PXO software is the most intuitive tool for trading. I learned more ways what the software has to offer during the two day webinar.</blockquote>
+          <footer><span class="avatar" aria-hidden="true">TE</span><span class="who"><b>Tim Evans</b><span>Google review</span></span></footer>
+        </article>
+        <article class="review more-desk">
+          <div class="rev-top"><div class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#i-star"/></svg></div><svg class="g-mark" role="img" aria-label="Google review"><use href="#i-google"/></svg></div>
+          <blockquote>Rockwell Trading is very helpful in the stock world. I personally need to spend more time with the program to understand it better but it has been a joy thus far!</blockquote>
+          <footer><span class="avatar" aria-hidden="true">JS</span><span class="who"><b>Jennifer Sawyer</b><span>Google review</span></span></footer>
+        </article>
+    </div>
+    <p class="t-disclaimer">Trading involves substantial risk and is not suitable for every investor. Past performance is not indicative of future results. These testimonials represent individual experiences and do not guarantee similar outcomes. Results shown are not typical. Your results may vary based on market conditions, capital, dedication, and proper execution of strategies taught.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq band" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="faq-title">Questions before <span class="em">you buy</span></h2>
+      <p>Still unsure? Call <a href="tel:+15123371885">(512) 337-1885</a> or email <a href="mailto:support@rockwelltrading.com">support@rockwelltrading.com</a>.</p>
+    </div>
+    <div class="faq-list">
+      <details>
+        <summary>Is this really lifetime access?<span class="pm" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+        <div class="answer"><p>Yes. Pay once ($2,497, or 3 payments of $997) and you have access for life. No hidden fees and no annual renewals.</p></div>
+      </details>
+      <details>
+        <summary>When do I get access?<span class="pm" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+        <div class="answer"><p>Right after checkout. Your login details arrive by email within 5 minutes.</p></div>
+      </details>
+      <details>
+        <summary>What if I'm not tech savvy?<span class="pm" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+        <div class="answer"><p>The software is designed for people who are not technical. Rocky, the AI Co-Pilot, can walk you through it step by step, and your six live group sessions with a head coach help you get set up correctly.</p><p>If you have the tech skills to see this page right now, you have the tech skills to use Wealth GPS.</p></div>
+      </details>
+      <details>
+        <summary>What if this doesn't work for me?<span class="pm" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+        <div class="answer"><p>Your license is covered by a money back guarantee and by the Partnership Guarantee, so you have time to explore the software and put it to use. <a href="#guarantee">See both guarantees</a>.</p></div>
+      </details>
+      <details>
+        <summary>Can I use this in my IRA or retirement account?<span class="pm" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+        <div class="answer"><p>Yes, with your broker's approval for options trading (most brokers allow this). We'll show you how to set it up.</p></div>
+      </details>
+      <details>
+        <summary>How much money do I need to start?<span class="pm" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+        <div class="answer"><p>There is no minimum account size. You can start learning with a paper trading account, which uses practice money, before you decide to put any real money to work.</p></div>
+      </details>
+      <details>
+        <summary>What if I have more questions?<span class="pm" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+        <div class="answer"><p>Email <a href="mailto:support@rockwelltrading.com">support@rockwelltrading.com</a> or call <a href="tel:+15123371885">(512) 337-1885</a>. We're here to help.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA: red glow -->
+<section class="final band on-dark" aria-labelledby="final-title">
+  <div class="wrap">
+    <div class="cta-row">
+      <div>
+        <h2 id="final-title">Lifetime access, <span class="em">no renewals</span></h2>
+        <p>$2,497 once, or 3 payments of $997. No annual renewals.</p>
+      </div>
+      <a href="#order" class="btn btn-primary" data-to-form>Continue to checkout</a>
+    </div>
+    <div class="featured">
+      <p>As featured in</p>
+      <div class="logos">
+        <img src="https://assets.cdn.filesafe.space/SltIjhgxa1aHG4ALqojs/media/693a8b04db409e4c2c7c7616.png" alt="Yahoo Finance" width="55" height="20">
+        <img src="https://assets.cdn.filesafe.space/SltIjhgxa1aHG4ALqojs/media/693a8b04db409eb13d7c7613.png" alt="Benzinga" width="147" height="20" style="height:16px">
+        <img src="https://assets.cdn.filesafe.space/SltIjhgxa1aHG4ALqojs/media/693a8b04e03e9d7889cf6bd8.png" alt="CBS" width="72" height="20">
+        <img class="tall" src="https://assets.cdn.filesafe.space/SltIjhgxa1aHG4ALqojs/media/693a8b04eac0a8371bf24bf1.png" alt="NBC" width="29" height="28">
+        <img src="https://assets.cdn.filesafe.space/SltIjhgxa1aHG4ALqojs/media/693a8b06acebf7b23224dd81.png" alt="FOX" width="49" height="20">
+        <img class="tall" src="https://storage.googleapis.com/msgsndr/SltIjhgxa1aHG4ALqojs/media/693a8c4fe03e9d30a2cf8e95.png" alt="Inc. 5000" width="47" height="28">
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer on-dark">
+  <div class="wrap">
+    <div class="foot-top">
+      <img src="https://assets.cdn.filesafe.space/SltIjhgxa1aHG4ALqojs/media/66a1ab15b228431ccf5622fd.png" alt="Rockwell Trading" width="167" height="20">
+      <nav class="foot-links" aria-label="Footer">
+        <a href="#">Reviews</a><a href="#">Terms of Use</a><a href="#">Privacy Policy</a><a href="#">Contact Us</a>
+      </nav>
+    </div>
+    <p>Rockwell Trading Services LLC is not a registered investment advisor. Opinions, information, and educational content on this website and related media channels are for educational purposes only and should not be relied upon as investment advice. Past performance is not indicative of future results. Trading stocks and options carries significant risk of loss and may not be suitable for all investors. Individual results depend on skill, experience, and market conditions. Traders must conduct their own research, understand all risks involved, and seek qualified professional advice before engaging in any financial transaction. Rockwell Trading does not provide personalized investment recommendations or guarantees regarding trading outcomes.</p>
+    <p class="copy">Copyright © 2026 Rockwell Trading Services LLC, USA. All rights reserved.<br>Phone: 512-337-1885, 1012 Windmill Rd, Dripping Springs, TX 78620</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // Guarantee period: the ONE place to change 30 to 90.
+  const GUARANTEE_DAYS = 30;
+  document.documentElement.dataset.guaranteeDays = GUARANTEE_DAYS;
+  document.querySelectorAll('.js-gdays').forEach(e => e.textContent = GUARANTEE_DAYS);
+
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // marquee pause/play (desktop)
+  const mq = document.querySelector('.band-desk'), mqBtn = document.querySelector('.mq-toggle');
+  mqBtn.addEventListener('click', () => {
+    const paused = mqBtn.getAttribute('aria-pressed') !== 'true';
+    mqBtn.setAttribute('aria-pressed', String(paused));
+    mqBtn.setAttribute('aria-label', paused ? 'Play moving trust points' : 'Pause moving trust points');
+    mq.classList.toggle('is-paused', paused);
+  });
+
+  // review logo marquee pause/play
+  const lmq = document.querySelector('.endorse-mq'), lmqBtn = document.querySelector('.endorse-toggle');
+  lmqBtn.addEventListener('click', () => {
+    const paused = lmqBtn.getAttribute('aria-pressed') !== 'true';
+    lmqBtn.setAttribute('aria-pressed', String(paused));
+    lmqBtn.setAttribute('aria-label', paused ? 'Play moving review logos' : 'Pause moving review logos');
+    lmq.classList.toggle('is-paused', paused);
+  });
+
+  const form = document.getElementById('order');
+  const status = document.getElementById('form-status');
+  const steps = [...form.querySelectorAll('.step')];
+  const markers = [...document.querySelectorAll('#steps li')];
+  const tabs = [...document.querySelectorAll('#steps .step-tab')];
+  const count = document.getElementById('step-count');
+  const nextLbl = document.getElementById('step-next');
+  const $ = id => document.getElementById(id);
+  const plans = {
+    once:{item:'Wealth GPS Lifetime',amt:'$2,497.00',due:'$2,497.00',note:'One payment. No annual renewals.'},
+    split:{item:'Wealth GPS Lifetime, 3 payments',amt:'$997.00',due:'$997.00',note:'Then 2 monthly payments of $997. $2,991 in total.'}
+  };
+  let current = 1;
+
+  // Preview of the native two step form behaviour
+  function show(n, focus){
+    current = n;
+    steps.forEach(s => s.classList.toggle('is-active', +s.dataset.step === n));
+    markers.forEach((m,i) => {
+      m.classList.toggle('is-current', i+1 === n);
+      m.classList.toggle('is-done', i+1 < n);
+      if(i+1 === n) tabs[i].setAttribute('aria-current','step'); else tabs[i].removeAttribute('aria-current');
+    });
+    count.textContent = 'Step ' + n + ' of 2';
+    nextLbl.textContent = n === 1 ? 'Next: plan and payment' : 'Last step';
+    status.textContent = '';
+    const top = form.getBoundingClientRect().top;
+    if(top < 0) window.scrollBy({top: top - 12, behavior: reduce ? 'auto' : 'smooth'});
+    if(focus){ const h = form.querySelector('.step.is-active .step-title'); h && h.focus({preventScroll:true}); }
+  }
+
+  function setPlan(){
+    const p = plans[form.querySelector('input[name=plan]:checked').value];
+    form.querySelector('.js-item').textContent = p.item;
+    form.querySelector('.js-amt').textContent = p.amt;
+    form.querySelector('.js-due').textContent = p.due;
+    form.querySelector('.js-total-note').textContent = p.note;
+  }
+  form.querySelectorAll('input[name=plan]').forEach(r => r.addEventListener('change', setPlan));
+
+  // mark(): error state, aria-invalid, and the error id in aria-describedby only while invalid
+  function mark(field, inputs, ok){
+    field.classList.toggle('has-error', !ok);
+    inputs.forEach(i => i.setAttribute('aria-invalid', String(!ok)));
+    const err = field.querySelector('.err');
+    const targets = [...inputs]; const grp = field.querySelector('.stripe-el'); if(grp) targets.push(grp);
+    targets.forEach(t => {
+      const ids = (t.dataset.hint || '').split(' ').filter(Boolean);
+      if(!ok && err) ids.push(err.id);
+      if(ids.length) t.setAttribute('aria-describedby', ids.join(' ')); else t.removeAttribute('aria-describedby');
+    });
+    return ok;
+  }
+  const fieldsMsg = n => n === 1 ? '1 field needs attention.' : n + ' fields need attention.';
+  function validate(n){
+    const bad = [];
+    if(n === 1){
+      const name = $('f-name'), email = $('f-email'), phone = $('f-phone');
+      if(!mark(name.closest('.field'), [name], name.value.trim().length >= 2)) bad.push(name);
+      if(!mark(email.closest('.field'), [email], /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.value.trim()))) bad.push(email);
+      if(!mark(phone.closest('.field'), [phone], phone.value.replace(/\D/g,'').length >= 7)) bad.push(phone);
+    }
+    if(n === 2){
+      const num = $('f-card'), exp = $('f-exp'), cvc = $('f-cvc'), zip = $('f-zip');
+      const ok = num.value.replace(/\D/g,'').length >= 12 && exp.value.replace(/\D/g,'').length >= 4 && cvc.value.replace(/\D/g,'').length >= 3 && zip.value.trim().length >= 3;
+      if(!mark(form.querySelector('[data-field=card]'), [num, exp, cvc, zip], ok)) bad.push(num);
+    }
+    status.textContent = bad.length ? fieldsMsg(bad.length) : '';
+    if(bad.length) bad[0].focus();
+    return !bad.length;
+  }
+  form.querySelectorAll('input').forEach(i => i.addEventListener('input', () => {
+    const f = i.closest('.field'); if(f && f.classList.contains('has-error')){ mark(f, [...f.querySelectorAll('input')], true); }
+  }));
+
+  function finish(){ form.classList.add('is-done'); status.textContent = ''; const top = form.getBoundingClientRect().top; if(top < 0) window.scrollBy({top: top - 12}); }
+
+  form.addEventListener('click', e => {
+    const t = e.target.closest('button'); if(!t) return;
+    if(t.hasAttribute('data-next') && validate(1)) show(2, true);
+    if(t.dataset.tab === '1') show(1, true);
+    if(t.dataset.tab === '2' && current !== 2 && validate(1)) show(2, true);
+    if(t.hasAttribute('data-complete') && validate(2)) finish();
+    if(t.hasAttribute('data-paypal')) finish();
+    if(t.hasAttribute('data-restart')) { form.classList.remove('is-done'); show(1, true); }
+    if(t.classList.contains('coupon-apply')) { form.querySelector('.coupon-msg').hidden = false; }
+  });
+  form.addEventListener('keydown', e => {
+    if(e.key === 'Enter' && e.target.matches('input') && e.target.type !== 'radio') { e.preventDefault(); const b = form.querySelector('.step.is-active [data-next], .step.is-active [data-complete]'); b && b.click(); }
+  });
+
+  $('f-card').addEventListener('input', e => { const d = e.target.value.replace(/\D/g,'').slice(0,16); e.target.value = d.replace(/(.{4})/g,'$1 ').trim(); });
+  $('f-exp').addEventListener('input', e => { const d = e.target.value.replace(/\D/g,'').slice(0,4); e.target.value = d.length > 2 ? d.slice(0,2) + '/' + d.slice(2) : d; });
+
+  document.querySelectorAll('[data-to-form]').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault(); form.classList.remove('is-done'); show(1, false);
+    form.scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block:'start'});
+    setTimeout(() => $('f-name').focus({preventScroll:true}), reduce ? 0 : 500);
+  }));
+
+  setPlan();
+})();
+</script>
+<!-- Sticky checkout bar, PHONE only: appears once the form is out of view, hides near the form and the final call to action -->
+<div class="sticky-cta" id="sticky-cta" hidden>
+  <button type="button" class="btn btn-primary" data-sticky>
+    <span>Continue checkout <span class="sc-price" id="sc-price">$2,497 once</span></span>
+    <svg class="icon" aria-hidden="true" style="transform:rotate(-90deg)"><use href="#i-right"/></svg>
+  </button>
+</div>
+<script>
+(function(){
+  const bar = document.getElementById('sticky-cta');
+  const form = document.getElementById('order');
+  const final = document.querySelector('section.final');
+  const price = document.getElementById('sc-price');
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const phone = window.matchMedia('(max-width:1023px)');
+  let formVisible = true, finalVisible = false;
+  function update(){
+    const past = form.getBoundingClientRect().bottom < 0;
+    const beyondFinal = final.getBoundingClientRect().top < 0;
+    bar.hidden = !(phone.matches && past && !beyondFinal && !formVisible && !finalVisible);
+  }
+  const io = new IntersectionObserver(es => { es.forEach(e => { if (e.target === form) formVisible = e.isIntersecting; else finalVisible = e.isIntersecting; }); update(); });
+  io.observe(form); io.observe(final);
+  window.addEventListener('scroll', update, {passive:true});
+  phone.addEventListener('change', update);
+  document.querySelectorAll('input[name="plan"]').forEach(r => r.addEventListener('change', () => {
+    price.textContent = r.value === 'split' ? '3 x $997' : '$2,497 once';
+  }));
+  bar.querySelector('[data-sticky]').addEventListener('click', () => {
+    form.scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'start'});
+    const first = form.querySelector('.step.is-active .step-title');
+    setTimeout(() => first && first.focus({preventScroll:true}), reduce ? 0 : 500);
+  });
+})();
+</script>
+</body>
+</html>
