@@ -338,6 +338,11 @@ section{position:relative}
 .form input,.form select{background:#FFFFFF}
 .form .opt.sel{background:rgba(33,97,255,.08)}
 .form .opt:hover{border-color:#2161FF}
+/* Radio circle on each answer: shows it is a pick one choice */
+.form .opt{padding-left:58px}
+.form .opt::before{content:"";position:absolute;left:20px;top:50%;width:22px;height:22px;margin-top:-11px;box-sizing:border-box;border-radius:50%;border:2px solid rgba(7,9,13,.45);background:#FFFFFF;transition:border-color .15s var(--ease-out),border-width .15s var(--ease-out)}
+.form .opt:hover::before{border-color:#2161FF}
+.form .opt.sel::before{border:7px solid #2161FF}
 .form .field input:focus,.form .field select:focus{border-color:#2161FF;box-shadow:0 0 0 3px rgba(33,97,255,.25)}
 .form .slotb:hover{background:rgba(33,97,255,.08)}
 .form .slotb.sel{color:#FFFFFF}
@@ -770,11 +775,11 @@ section{position:relative}
 
       <div class="step on" data-step="q1">
         <h3>What would help most right now?</h3>
-        <div class="opts" role="group" aria-label="What would help most">
-          <button class="opt" data-a="coordination" type="button">One team running my whole health picture<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
-          <button class="opt" data-a="deeper-doctor" type="button">A doctor who goes further than "you're fine"<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
-          <button class="opt" data-a="performance" type="button">Training and performance with medical oversight<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
-          <button class="opt" data-a="for-someone" type="button">I'm looking into this for my partner or family<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
+        <div class="opts" role="radiogroup" aria-label="What would help most">
+          <button class="opt" role="radio" aria-checked="false" data-a="coordination" type="button">One team running my whole health picture<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
+          <button class="opt" role="radio" aria-checked="false" data-a="deeper-doctor" type="button">A doctor who goes further than "you're fine"<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
+          <button class="opt" role="radio" aria-checked="false" data-a="performance" type="button">Training and performance with medical oversight<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
+          <button class="opt" role="radio" aria-checked="false" data-a="for-someone" type="button">I'm looking into this for my partner or family<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
         </div>
       </div>
 
@@ -782,10 +787,10 @@ section{position:relative}
         <h3>Membership is an annual investment</h3>
         <div class="pricebox"><b>$6,970</b><span>a year. $7,970 from 1 Jan 2027.</span></div>
         <p class="help">If John and the team are the right fit, is this an investment you're ready to make?</p>
-        <div class="opts" role="group" aria-label="Ready to invest">
-          <button class="opt" data-a="yes" type="button">Yes, if it's the right fit<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
-          <button class="opt" data-a="yes-partner" type="button">Yes, and I'll decide with my partner<small>You can invite them to the call</small><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
-          <button class="opt" data-a="not-now" type="button">Not right now<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
+        <div class="opts" role="radiogroup" aria-label="Ready to invest">
+          <button class="opt" role="radio" aria-checked="false" data-a="yes" type="button">Yes, if it's the right fit<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
+          <button class="opt" role="radio" aria-checked="false" data-a="yes-partner" type="button">Yes, and I'll decide with my partner<small>You can invite them to the call</small><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
+          <button class="opt" role="radio" aria-checked="false" data-a="not-now" type="button">Not right now<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
         </div>
       </div>
 
@@ -1039,7 +1044,7 @@ section{position:relative}
   document.getElementById('back').addEventListener('click',function(){var p=hist.pop();if(p)go(p,false);});
   form.querySelectorAll('[data-step="q1"] .opt').forEach(function(b){b.addEventListener('click',function(){answers.goal=b.dataset.a;mark(b);setTimeout(function(){go('q2');},160);});});
   form.querySelectorAll('[data-step="q2"] .opt').forEach(function(b){b.addEventListener('click',function(){answers.ready=b.dataset.a;mark(b);track('price_answer',{answer:b.dataset.a});setTimeout(function(){go('q3');},160);});});
-  function mark(b){b.parentNode.querySelectorAll('.opt').forEach(function(o){o.classList.remove('sel');});b.classList.add('sel');}
+  function mark(b){b.parentNode.querySelectorAll('.opt').forEach(function(o){o.classList.remove('sel');o.setAttribute('aria-checked','false');});b.classList.add('sel');b.setAttribute('aria-checked','true');}
   form.querySelectorAll('[data-goto]').forEach(function(b){b.addEventListener('click',function(){go(b.dataset.goto);});});
 
   var contact=document.getElementById('contact');
