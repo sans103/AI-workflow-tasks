@@ -157,6 +157,7 @@ section{position:relative}
 .leader h3{font-size:22px;letter-spacing:-.02em}
 .leader .role{font-size:14px;color:var(--blue-soft);font-weight:700;margin-top:4px}
 .leader p{font-size:16px;color:var(--muted);margin-top:8px}
+.disc-line{margin-top:32px}
 .disc{display:grid;grid-template-columns:repeat(4,1fr);margin-top:24px;gap:1px;background:var(--line);border-top:1px solid var(--line)}
 .disc > div{padding:28px 24px 0;background:var(--ink)}
 .disc > div:first-child{padding-left:0}
@@ -233,7 +234,9 @@ section{position:relative}
 .statement p span{color:var(--blue-soft)}
 
 /* price */
-.price{display:grid;grid-template-columns:1.05fr .95fr;gap:24px;margin-top:48px}
+.price{display:grid;grid-template-columns:1fr;gap:24px;margin-top:48px}
+#price .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+#price .price{margin-top:0}
 .price-card{border:1px solid rgba(127,163,255,.5);border-radius:var(--r-l);padding:40px;background:linear-gradient(180deg,rgba(33,97,255,.16),rgba(13,17,23,.4) 50%)}
 .amt{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
 .amt b{font-size:clamp(56px,6.4vw,88px);letter-spacing:-.04em;line-height:1}
@@ -358,6 +361,8 @@ section{position:relative}
 .faq summary .ic{transition:transform .2s var(--ease-out);color:var(--blue-soft)}
 .faq details[open] summary .ic{transform:rotate(180deg)}
 .faq details p{padding:0 0 24px;font-size:18px;color:var(--muted);max-width:62ch}
+.faq details .btn{margin:-8px 0 24px}
+.faq details .copied{margin-left:12px}
 
 /* john */
 .john{display:grid;grid-template-columns:320px 1fr;gap:64px;align-items:center}
@@ -398,6 +403,8 @@ section{position:relative}
   .steps li{padding:0 0 32px 40px}
   .steps li::before{top:4px}
   .price,.counter,.split,.fit{grid-template-columns:1fr}
+  #price .wrap{grid-template-columns:1fr;gap:0}
+  #price .price{margin-top:48px}
   .mosaic{grid-template-columns:1fr 1fr}
   .ath.tall{grid-column:1/-1;grid-row:auto;min-height:420px}
   .quote-card.wide{grid-column:1/-1}
@@ -502,23 +509,6 @@ section{position:relative}
   </div>
 </section>
 
-<!-- 3. RECOGNITION -->
-<section class="sec" aria-labelledby="heard-h">
-  <div class="wrap">
-    <p class="kicker">What we hear on almost every call</p>
-    <h2 id="heard-h" class="h2" style="margin-top:12px;max-width:16ch">You don't need it all figured out.</h2>
-    <div class="heard-grid">
-      <p class="q big q1 rv">I need somebody to put all the parts and pieces together.</p>
-      <p class="q dimq q2 rv">Track everything and tell me everything, but I don't know what to do with it.</p>
-      <p class="q dimq q3 rv">I never understood why my doctor doesn't take any of my Whoop data.</p>
-      <p class="q q4 rv">I'll spend 10 hours in a rabbit hole comparing them and never do any of it.</p>
-      <p class="q dimq q5 rv">The guy always just looks at me and says, you're fine.</p>
-      <p class="q q6 rv">I'm the quarterback of this thing, which is like I'm not qualified to be the quarterback.</p>
-    </div>
-    <p class="heard-foot">Lines from recorded calls with people who later spoke to John. Shared without names.</p>
-  </div>
-</section>
-
 <!-- 4. THE SCENE: chaos to coordinated -->
 <section class="scene" id="scene" aria-labelledby="scene-h">
   <div class="wrap">
@@ -547,36 +537,8 @@ section{position:relative}
         <div class="tile"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M4 13m0 2a2 2 0 0 1 2 -2h1a2 2 0 0 1 2 2v3a2 2 0 0 1 -2 2h-1a2 2 0 0 1 -2 -2z" /> <path d="M15 13m0 2a2 2 0 0 1 2 -2h1a2 2 0 0 1 2 2v3a2 2 0 0 1 -2 2h-1a2 2 0 0 1 -2 -2z" /> <path d="M4 15v-3a8 8 0 0 1 16 0v3" /> </svg><b>Podcasts</b><span class="msg"><span class="pain">Everyone says they have the secret.</span><span class="fix">Questions go to a doctor who knows your story.</span></span><span class="tick"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l5 5l10 -10" /> </svg></span></div>
       </div>
     </div>
-    <p class="scene-foot">Keep the people who are working. <b>We coordinate with them.</b></p>
+    <p class="scene-foot">Keep the people who are working. <b>We coordinate with them</b>, so there is no homework for you.</p>
     <div style="text-align:center;margin-top:24px"><a class="btn" href="#form" data-cta="scene">Book a conversation with John <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></a></div>
-  </div>
-</section>
-
-<!-- 5. YOU vs TEAM -->
-<section class="sec" aria-labelledby="split-h">
-  <div class="wrap">
-    <h2 id="split-h" class="h2" style="max-width:18ch">You stay in charge of where you're going. We run the ship.</h2>
-    <div class="split">
-      <div>
-        <h3>You decide</h3>
-        <ul>
-          <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" /> <path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0z" /> </svg> Where you're headed: the next race, the next decade, the trail with your grandkids</li>
-          <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" /> <path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0z" /> </svg> What matters most to you, and what doesn't</li>
-          <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" /> <path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0z" /> </svg> How deep you want to go into the numbers</li>
-          <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" /> <path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0z" /> </svg> When to push and when to hold</li>
-        </ul>
-      </div>
-      <div>
-        <h3>Your team handles</h3>
-        <ul>
-          <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l5 5l10 -10" /> </svg> Reading the data and telling you what actually matters</li>
-          <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l5 5l10 -10" /> </svg> Ordering the right tests when they make sense</li>
-          <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l5 5l10 -10" /> </svg> One plan across your doctor, dietitian, coach and genetic counseling</li>
-          <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l5 5l10 -10" /> </svg> Keeping every specialist on the same page</li>
-        </ul>
-      </div>
-    </div>
-    <p class="split-note">No homework. No more being the project manager of your own health.</p>
   </div>
 </section>
 
@@ -597,12 +559,7 @@ section{position:relative}
         <div><h3>Dr. Dani Urcuyo</h3><p class="role">Clinical Lead</p><p>Cleveland Clinic trained and a CrossFit Games finalist who knows what it takes to perform and recover.</p></div>
       </article>
     </div>
-    <div class="disc">
-      <div class="rv"><h3>Physicians</h3><p>Board certified. On demand physician access, and timely virtual visits when you need them.</p></div>
-      <div class="rv"><h3>Dietitians</h3><p>Fueling built from your labs and your training load, not a generic meal plan.</p></div>
-      <div class="rv"><h3>Strength coaches</h3><p>Programming that fits your goals and your recovery, coordinated with your doctor.</p></div>
-      <div class="rv"><h3>Genetic counseling</h3><p>Genetics turned into plain next steps for your plan, explained by a person.</p></div>
-    </div>
+    <p class="lede disc-line">Alongside them: dietitians, strength coaches and genetic counseling, all working from your physician's plan.</p>
   </div>
 </section>
 
@@ -639,44 +596,8 @@ section{position:relative}
   </div>
 </section>
 
-<!-- 9. COUNT YOUR STACK -->
-<section class="sec" aria-labelledby="count-h">
-  <div class="wrap">
-    <h2 id="count-h" class="h2" style="max-width:18ch">Count your stack</h2>
-    <p class="lede" style="margin-top:16px">Tap everything you already pay for, and see how many people work on your health without a shared plan.</p>
-    <div class="counter">
-      <div class="counter-l">
-        <p style="font-size:16px;font-weight:700">I currently use</p>
-        <div class="chips" id="chips">
-          <button class="chip" aria-pressed="true"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l5 5l10 -10" /> </svg> Primary care doctor</button>
-          <button class="chip" aria-pressed="true"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l5 5l10 -10" /> </svg> Lab testing service</button>
-          <button class="chip" aria-pressed="true"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l5 5l10 -10" /> </svg> Wearable</button>
-          <button class="chip" aria-pressed="true"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l5 5l10 -10" /> </svg> Personal trainer</button>
-          <button class="chip" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l5 5l10 -10" /> </svg> Nutritionist</button>
-          <button class="chip" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l5 5l10 -10" /> </svg> Hormone clinic</button>
-          <button class="chip" aria-pressed="true"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l5 5l10 -10" /> </svg> Specialists</button>
-          <button class="chip" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l5 5l10 -10" /> </svg> Supplements</button>
-        </div>
-        <div class="spend">
-          <label for="spend">Roughly what all of it costs you a year (optional)</label>
-          <div class="money"><span>$</span><input id="spend" inputmode="numeric" autocomplete="off" placeholder="e.g. 9,000" aria-describedby="spend-n"></div>
-          <p id="spend-n" class="sr">Used only on this page to compare. Not saved or sent.</p>
-        </div>
-      </div>
-      <div class="counter-r" aria-live="polite">
-        <div class="tally">
-          <div><div class="n" id="nprov">5</div><div class="l">separate providers and tools</div></div>
-          <div class="rebel"><div class="n">1</div><div class="l">team, on one plan</div></div>
-        </div>
-        <p class="verdict" id="verdict">5 providers, and none of them share a plan. Rebel brings one team to the center and coordinates with the people worth keeping.<small>Membership is $6,970 a year. Labs and specialty tests are billed separately at cost.</small></p>
-        <a class="btn" href="#form" data-cta="counter">Talk it through with John <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></a>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- 10. PROOF -->
-<section class="sec" style="padding-top:32px" aria-labelledby="proof-h">
+<section class="sec" aria-labelledby="proof-h">
   <div class="wrap">
     <div class="proof-head">
       <div><h2 id="proof-h" class="served">Trusted by people who can't afford guesswork</h2><p class="lede" style="margin-top:12px">1,000 Members Served. 5-Star Reviews. <span class="stars" aria-label="5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"> <path d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" /> </svg><svg viewBox="0 0 24 24" aria-hidden="true"> <path d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" /> </svg><svg viewBox="0 0 24 24" aria-hidden="true"> <path d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" /> </svg><svg viewBox="0 0 24 24" aria-hidden="true"> <path d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" /> </svg><svg viewBox="0 0 24 24" aria-hidden="true"> <path d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" /> </svg></span></p></div>
@@ -688,11 +609,6 @@ section{position:relative}
       <blockquote class="quote-card wide rv" style="margin:0"><p>"The communication, information, and somebody, a professional in each aspect, to decipher the data points and make a comprehensive executable plan is worth every penny."</p><footer><b>Steve Brudner</b>, Rebel member</footer></blockquote>
     </div>
   </div>
-</section>
-
-<!-- 11. STATEMENT -->
-<section class="statement" aria-label="Our promise">
-  <div class="wrap"><p class="rv">We don't sell supplements. We don't sell products. <span>Our only job is your health.</span></p></div>
 </section>
 
 <!-- 12. PRICE -->
@@ -713,11 +629,6 @@ section{position:relative}
         <p class="price-note"><b>Price update:</b> the annual membership is $6,970 through 31 December and $7,970 from 1 January 2027.</p>
         <a class="btn" href="#form" data-cta="price">Book a conversation with John <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></a>
         <p class="fine-print">Membership is not insurance. Labs and specialty tests are cash pay and billed separately.</p>
-      </div>
-      <div class="side">
-        <div><h3>Am I signing up for life?</h3><p>No. Membership is annual. The first year builds the foundation: your baseline, your team and your plan. Then you decide.</p></div>
-        <div><h3>Deciding with your partner?</h3><p>Many members decide together. Send them this page, or bring them on the call with John.</p><button class="btn btn-ghost btn-sm" id="share" type="button"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M6 12m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" /> <path d="M18 6m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" /> <path d="M18 18m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" /> <path d="M8.7 10.7l6.6 -3.4" /> <path d="M8.7 13.3l6.6 3.4" /> </svg> Share this page</button><span class="copied" id="copied">Link copied</span></div>
-        <div><h3>Virtual feels a little different</h3><p>No waiting rooms or two hour visits, and a team that travels with you anywhere in the US.</p></div>
       </div>
     </div>
   </div>
@@ -878,8 +789,10 @@ section{position:relative}
     <div>
       <details open><summary>Is this insurance?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M6 9l6 6l6 -6" /> </svg></summary><p>No. Membership is not insurance. It's a physician led team that runs your health with you. Many members keep a health plan for hospital and emergency care.</p></details>
       <details><summary>What's included in the $6,970?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M6 9l6 6l6 -6" /> </svg></summary><p>Your coordinated team (physicians, dietitians, strength coaches and genetic counseling), on demand physician access, timely virtual visits and one plan for the year. Labs and specialty tests are cash pay and billed separately at cost.</p></details>
+      <details><summary>Am I signing up for life?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M6 9l6 6l6 -6" /> </svg></summary><p>No. Membership is annual. The first year builds the foundation: your baseline, your team and your plan. Then you decide.</p></details>
+      <details><summary>Can I decide with my partner?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M6 9l6 6l6 -6" /> </svg></summary><p>Yes. Many members decide together. Send them this page, or bring them on the call with John.</p><button class="btn btn-ghost btn-sm" id="share" type="button"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M6 12m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" /> <path d="M18 6m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" /> <path d="M18 18m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" /> <path d="M8.7 10.7l6.6 -3.4" /> <path d="M8.7 13.3l6.6 3.4" /> </svg> Share this page</button><span class="copied" id="copied">Link copied</span></details>
       <details><summary>Do I have to leave my doctor or trainer?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M6 9l6 6l6 -6" /> </svg></summary><p>No. Keep the people who are working for you. Your Rebel team coordinates with them so everyone works from the same plan.</p></details>
-      <details><summary>Is it really all virtual?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M6 9l6 6l6 -6" /> </svg></summary><p>Yes. 100% virtual, in all 50 states. No waiting rooms. Your team comes with you when you travel.</p></details>
+      <details><summary>Is it really all virtual?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M6 9l6 6l6 -6" /> </svg></summary><p>Yes. 100% virtual, in all 50 states. No waiting rooms or two hour visits, and your team comes with you when you travel.</p></details>
       <details><summary>What happens on the call with John?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M6 9l6 6l6 -6" /> </svg></summary><p>A conversation about what you've tried, what's not working and where you want to go. If Rebel is a fit, John explains how membership would work for you. If it isn't, he'll tell you. There's no pressure to decide on the call.</p></details>
       <details><summary>Will you try to sell me supplements?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M6 9l6 6l6 -6" /> </svg></summary><p>No. We don't sell supplements and we don't sell products. If something in your cabinet isn't earning its place, your team will tell you.</p></details>
     </div>
@@ -1003,19 +916,6 @@ section{position:relative}
     window.addEventListener('resize',drawWires);
   }
 
-  /* ---------- count your stack ---------- */
-  var chips=[].slice.call(document.querySelectorAll('#chips .chip')),spend=document.getElementById('spend');
-  function tally(){
-    var n=chips.filter(function(c){return c.getAttribute('aria-pressed')==='true';}).length;
-    document.getElementById('nprov').textContent=n;
-    var v=parseInt((spend.value||'').replace(/[^0-9]/g,''),10);
-    var head=n===0?'Nothing yet? Then you are starting clean, and one team from day one is the simplest way to do it.':
-      (v>0?'About $'+v.toLocaleString('en-US')+' a year across '+n+(n===1?' provider':' providers')+', and none of them share a plan.':
-      n+(n===1?' provider':' providers')+', and none of them share a plan.');
-    document.getElementById('verdict').innerHTML=head+' Rebel brings one team to the center and coordinates with the people worth keeping.<small>Membership is $6,970 a year. Labs and specialty tests are billed separately at cost.</small>';
-  }
-  chips.forEach(function(c){c.addEventListener('click',function(){c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')==='true'?'false':'true');tally();track('stack_counter',{items:chips.filter(function(x){return x.getAttribute('aria-pressed')==='true';}).length});});});
-  spend.addEventListener('input',function(){var d=spend.value.replace(/[^0-9]/g,'');spend.value=d?parseInt(d,10).toLocaleString('en-US'):'';tally();});
 
   /* ---------- share ---------- */
   function share(){
