@@ -157,6 +157,7 @@ section{position:relative}
 .leaders{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:56px}
 .leader{display:grid;grid-template-columns:132px 1fr;gap:20px;align-items:center;padding:20px;border:1px solid var(--line);border-radius:var(--r-l);background:var(--ink-2)}
 .slot{aspect-ratio:1;border-radius:var(--r-m);background:repeating-conic-gradient(from 0deg,#151B25 0 25%,#111720 0 50%) 0 0/16px 16px;border:1px dashed rgba(127,163,255,.5);display:grid;place-items:center;text-align:center;font-size:12px;line-height:1.3;color:var(--blue-soft);padding:8px}
+.leader .head{width:132px;height:160px;object-fit:cover;object-position:50% 20%;border-radius:var(--r-m);display:block}
 .leader h3{font-size:22px;letter-spacing:-.02em}
 .leader .role{font-size:14px;color:var(--blue-soft);font-weight:700;margin-top:4px}
 .leader p{font-size:16px;color:var(--muted);margin-top:8px}
@@ -377,6 +378,8 @@ section{position:relative}
 /* john */
 .john{display:grid;grid-template-columns:320px 1fr;gap:64px;align-items:center}
 .john .slot{aspect-ratio:4/5;border-radius:var(--r-l);font-size:14px}
+.john-ph{aspect-ratio:4/5;border-radius:var(--r-l);overflow:hidden;background:linear-gradient(180deg,#2552A3 0%,#5C8CC0 55%,#A9C6D6 100%);display:flex;align-items:flex-end;justify-content:center}
+.john-ph img{width:100%;height:auto;display:block}
 .john-k{font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--blue-soft);margin:0}
 .john-h{font-size:clamp(32px,4vw,48px);line-height:1.1;letter-spacing:-.02em;margin:12px 0 24px}
 .letter{font-size:clamp(24px,2.6vw,32px);line-height:1.35;letter-spacing:-.015em}
@@ -421,7 +424,7 @@ section{position:relative}
   .mosaic{grid-template-columns:1fr 1fr}
   .ath.tall{grid-column:1/-1;grid-row:auto;min-height:420px}
   .quote-card.wide{grid-column:1/-1}
-  .john .slot{max-width:280px}
+  .john .slot,.john-ph{max-width:280px}
 }
 @media (max-width:720px){
   :root{--gut:16px}
@@ -461,7 +464,7 @@ section{position:relative}
   .fields{grid-template-columns:1fr}
   .slots{grid-template-columns:repeat(2,1fr)}
   .mcta{display:block}
-  .john .slot{max-width:220px}
+  .john .slot,.john-ph{max-width:220px}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
@@ -566,11 +569,11 @@ section{position:relative}
     </div>
     <div class="leaders">
       <article class="leader rv">
-        <div class="slot">Headshot<br>Dr. Alec Weir<br>(from John)</div>
+        <img class="head" src="assets/dr-alec-weir.jpg" width="395" height="480" alt="Dr. Alec Weir" loading="lazy" decoding="async">
         <div><h3>Dr. Alec Weir</h3><p class="role">Chief Medical Officer</p><p>Leads the physician team and the clinical standards every plan is built on.</p></div>
       </article>
       <article class="leader rv">
-        <div class="slot">Headshot<br>Dr. Dani Urcuyo<br>(from John)</div>
+        <img class="head" src="assets/dr-dani-urcuyo.jpg" width="395" height="480" alt="Dr. Dani Urcuyo" loading="lazy" decoding="async">
         <div><h3>Dr. Dani Urcuyo</h3><p class="role">Clinical Lead</p><p>Cleveland Clinic trained and a CrossFit Games finalist who knows what it takes to perform and recover.</p></div>
       </article>
     </div>
@@ -838,7 +841,7 @@ section{position:relative}
 <!-- 16. JOHN -->
 <section class="sec" style="border-top:1px solid var(--line)" aria-labelledby="john-h">
   <div class="wrap john">
-    <div class="slot">John Goldman<br>portrait (from John)</div>
+    <div class="john-ph"><img src="assets/john-goldman.png" width="466" height="436" alt="John Goldman, founder of Rebel Health Alliance" loading="lazy" decoding="async"></div>
     <div>
       <p class="john-k">A note from John</p><h2 id="john-h" class="john-h">Your glory days are over when you say so.</h2>
       <p class="letter">I'm John Goldman. I started Rebel Health because traditional healthcare doesn't even try to keep people strong for the long run. Most people who come to us have already done the hard part: the tests, the trackers, the trainer. What's missing is someone running it all, and that's what our team does, year after year. Our members aren't waiting for something to go wrong. They want to stay in the game for a long time. If that sounds like you, let's talk.</p>
