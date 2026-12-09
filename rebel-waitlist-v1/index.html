@@ -208,8 +208,9 @@ section{position:relative}
 .sms .consent{margin-top:4px;min-height:44px;align-items:center;font-size:16px;color:var(--text);cursor:pointer}
 .sms .consent input{margin:0}
 .form .btn{margin-top:16px}
-.form-err{display:none;margin-top:12px;font-size:14px;color:var(--err);text-align:center}
-.form-err.on{display:block}
+.hp{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+.form-err{margin:0;font-size:14px;color:var(--err);text-align:center}
+.form-err.on{margin-top:12px}
 .btn[disabled]{opacity:.6;cursor:progress}
 .done h2{font-size:28px}
 .done .help{font-size:18px;margin-top:12px}
@@ -319,7 +320,9 @@ section{position:relative}
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
 }
 </style>
-<script>if(!/[?&]capture/.test(location.search)&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('tk-on')</script>
+<script>/* Keep this script ABOVE GTM and every other tag. It takes name, email and phone out of the page address before any tag can read it. */
+(function(){var q=new URLSearchParams(location.search),p={},had=false;['first_name','email','phone','a1'].forEach(function(k){if(q.has(k)){p[k]=q.get(k);q.delete(k);had=true}});window.__wlPrefill=p;if(had){try{var s=q.toString();history.replaceState(null,'',location.pathname+(s?'?'+s:'')+location.hash)}catch(e){}}})();
+if(!/[?&]capture/.test(location.search)&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('tk-on')</script>
 </head>
 <body>
 
@@ -351,7 +354,7 @@ section{position:relative}
             <span class="play-btn" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z" /></svg></span>
             <span class="vp-title">What happens after you join the waitlist</span>
           </span>
-          <span class="vp-photo"><img src="assets/john-goldman.png" width="466" height="436" alt="John Goldman, founder of Rebel Health Alliance" fetchpriority="high"></span>
+          <span class="vp-photo"><img src="assets/john-goldman.webp" width="466" height="436" alt="John Goldman, founder of Rebel Health Alliance" fetchpriority="high"></span>
         </button>
       </div>
       <p class="video-cap">John Goldman, Founder, Rebel Health Alliance</p>
@@ -371,6 +374,7 @@ section{position:relative}
           <p class="sms-copy" id="sms-copy">By ticking the box, you agree to receive text messages from Rebel Health Alliance at the mobile number above, including reminders about your call and occasional updates. Texts may be sent using automated technology. Consent isn't a condition of booking or buying anything. Message frequency varies. Msg and data rates may apply. Reply STOP to opt out or HELP for help. Privacy Policy: <a href="https://rebelhealthalliance.io/pages/privacy-policy">rebelhealthalliance.io/pages/privacy-policy</a></p>
           <label class="consent"><input type="checkbox" name="sms_consent" id="sms" aria-describedby="sms-copy"> Yes, text me</label>
         </fieldset>
+        <div class="hp" aria-hidden="true"><label for="hp-website">Website</label><input type="text" id="hp-website" name="website" tabindex="-1" autocomplete="off" data-1p-ignore data-lpignore="true" data-form-type="other"></div>
         <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_content"><input type="hidden" name="utm_term"><input type="hidden" name="fbclid"><input type="hidden" name="gclid"><input type="hidden" name="lp" value="waitlist">
         <button class="btn" type="submit" id="submit">Join the waitlist <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
         <p class="form-err" id="form-err" role="alert"></p>
@@ -468,7 +472,10 @@ section{position:relative}
 <script>
 (function(){
   /* ---------- config ---------- */
-  var WAITLIST_ENDPOINT = '';   // set at deploy: POST JSON. Empty = prototype, shows success directly.
+  // Zapier catch hook (Omkar, 9 Dec 2026). Signups are sent only when the page runs on Rebel's own domain,
+  // so the GitHub preview and local copies show the success screen without creating a lead.
+  var ON_LIVE_SITE = /(^|\.)rebelhealthalliance\.io$/.test(location.hostname.replace(/\.$/, ''));
+  var WAITLIST_ENDPOINT = ON_LIVE_SITE ? 'https://hooks.zapier.com/hooks/catch/29520005/4rwu6x8/' : '';
   var VSL_SRC = '';             // set when John's video is delivered. Empty = poster stays, nothing breaks.
   var PAGE_VARIANT = 'waitlist-v1';
   var SMS_CONSENT_VERSION = 'SMS consent v1, Dec 2026';
@@ -491,11 +498,11 @@ section{position:relative}
   }
 
   /* ---------- proof ticker: static list without JS, with ?capture and with reduced motion ---------- */
-  var tick = document.getElementById('ticker'), track = document.getElementById('tk-track'), tkBtn = document.getElementById('tk-toggle');
-  if (root.classList.contains('tk-on') && tick && track) {
-    var base = [].slice.call(track.children);
-    for (var r = 0; r < 3; r++) base.forEach(function(li){ var c = li.cloneNode(true); c.setAttribute('aria-hidden', 'true'); track.appendChild(c); });
-    track.style.setProperty('--tk-dur', Math.round(track.scrollWidth / 2 / 45) + 's');
+  var tick = document.getElementById('ticker'), tkTrack = document.getElementById('tk-track'), tkBtn = document.getElementById('tk-toggle');
+  if (root.classList.contains('tk-on') && tick && tkTrack) {
+    var base = [].slice.call(tkTrack.children);
+    for (var r = 0; r < 3; r++) base.forEach(function(li){ var c = li.cloneNode(true); c.setAttribute('aria-hidden', 'true'); tkTrack.appendChild(c); });
+    tkTrack.style.setProperty('--tk-dur', Math.round(tkTrack.scrollWidth / 2 / 45) + 's');
     tick.classList.add('tk-ready');
     function tkPause(on){ tick.classList.toggle('tk-paused', on); tkBtn.setAttribute('aria-pressed', on ? 'true' : 'false'); }
     tkBtn.addEventListener('click', function(){ tkPause(!tick.classList.contains('tk-paused')); });
@@ -529,9 +536,10 @@ section{position:relative}
   ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','gclid'].forEach(function(k){
     var v = params.get(k); if (v) form.elements[k].value = v;
   });
-  if (params.get('first_name')) fn.value = params.get('first_name');
-  if (params.get('email')) em.value = params.get('email');
-  if (params.get('phone') || params.get('a1')) ph.value = params.get('phone') || params.get('a1');
+  var pre = window.__wlPrefill || {};
+  if (pre.first_name) fn.value = pre.first_name;
+  if (pre.email) em.value = pre.email;
+  if (pre.phone || pre.a1) ph.value = pre.phone || pre.a1;
 
   function digits(v){ var d = v.replace(/\D/g, ''); if (d.length === 11 && d.charAt(0) === '1') d = d.slice(1); return d; }
   var checks = [
@@ -568,18 +576,22 @@ section{position:relative}
     e.preventDefault();
     ferr.classList.remove('on'); ferr.textContent = '';
     if (!validate()) return;
-    track('waitlist_submit', {sms_opt_in: sms.checked});
+    var smsOn = sms.checked;
+    function ok(){ if (WAITLIST_ENDPOINT) track('waitlist_submit', {sms_opt_in: smsOn}); showDone(); } // counted only once the signup is accepted
     var payload = {
       first_name: fn.value.trim(), email: em.value.trim(), phone: '+1' + digits(ph.value),
       sms_consent: sms.checked, sms_consent_version: SMS_CONSENT_VERSION, consent_timestamp: new Date().toISOString(),
       page_variant: PAGE_VARIANT
     };
-    ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','gclid','lp'].forEach(function(k){ payload[k] = form.elements[k].value; });
-    if (!WAITLIST_ENDPOINT){ showDone(); return; }
-    btn.disabled = true;
-    fetch(WAITLIST_ENDPOINT, {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(payload)})
-      .then(function(r){ if (!r.ok) throw new Error('bad status'); showDone(); })
-      .catch(function(){ btn.disabled = false; ferr.textContent = 'Something went wrong. Please try again.'; ferr.classList.add('on'); });
+    ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','gclid','lp','website'].forEach(function(k){ payload[k] = form.elements[k].value; });
+    if (!WAITLIST_ENDPOINT){ ok(); return; }
+    btn.disabled = true; btn.setAttribute('aria-busy', 'true'); var label = btn.firstChild, labelText = label.textContent; label.textContent = 'Sending... ';
+    function fail(){ btn.disabled = false; btn.removeAttribute('aria-busy'); label.textContent = labelText; ferr.textContent = navigator.onLine === false ? 'You seem to be offline. Check your connection and try again.' : 'Something went wrong. Please try again.'; ferr.classList.add('on'); }
+    var ctl = window.AbortController ? new AbortController() : null, timer = setTimeout(function(){ if (ctl) ctl.abort(); }, 20000);
+    var body = new URLSearchParams(); Object.keys(payload).forEach(function(k){ body.append(k, payload[k]); });
+    fetch(WAITLIST_ENDPOINT, {method: 'POST', body: body, signal: ctl ? ctl.signal : undefined})
+      .then(function(r){ clearTimeout(timer); if (!r.ok) throw new Error('bad status'); ok(); })
+      .catch(function(){ clearTimeout(timer); fail(); });
   });
 
   /* ---------- sticky mobile bar: shows once the form card is above the viewport ---------- */
