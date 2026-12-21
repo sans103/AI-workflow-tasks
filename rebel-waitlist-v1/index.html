@@ -161,40 +161,26 @@ section{position:relative}
 .mcta .btn{width:100%}
 .mcta p{text-align:center;font-size:14px;color:var(--muted);margin-top:6px}
 
-/* ===== Video block (verbatim from the approved /talk-soon page) ===== */
-.video-container{width:100%;aspect-ratio:16/9;border-radius:var(--r-l);overflow:hidden;background:var(--ink-3);border:1px solid var(--line-2);box-shadow:0 32px 64px rgba(0,0,0,.45);position:relative}
-.video-container video{width:100%;height:100%;display:block}
-.video-poster{position:absolute;inset:0;cursor:pointer;display:flex;align-items:center;justify-content:center;background:var(--ink-2);transition:opacity .4s var(--ease-out)}
-.video-poster.hidden{opacity:0;pointer-events:none}
-.play-btn{position:absolute;z-index:1;width:76px;height:76px;border-radius:50%;background:var(--blue);display:grid;place-items:center;box-shadow:0 0 0 10px rgba(33,97,255,.22),0 16px 40px rgba(0,0,0,.45);transition:transform .2s var(--ease-out),background-color .16s var(--ease-out)}
-.video-poster:hover .play-btn{transform:scale(1.06);background:var(--blue-hi)}
-.play-btn svg{width:28px;height:28px;margin-left:4px;fill:#fff}
-
 /* ===== Waitlist page layout (composition only, same tokens and components) ===== */
 .hero{padding:32px 0 56px}
-.wl{display:grid;grid-template-columns:minmax(0,1fr) 480px;grid-template-rows:auto auto auto 1fr;grid-template-areas:"kick ." "head form" "video form" "micro form";column-gap:56px}
+.wl{display:grid;grid-template-columns:minmax(0,1fr) 480px;grid-template-rows:auto auto auto 1fr;grid-template-areas:"kick ." "head form" "note form" "micro form";column-gap:56px}
 .wl-kick{grid-area:kick}
 .wl-head{grid-area:head}
-.wl-video{grid-area:video;margin-top:28px}
+.wl-note{grid-area:note;margin:32px 0 0;display:grid;grid-template-columns:160px minmax(0,1fr);gap:24px;align-items:start;padding:24px;border:1px solid var(--line-2);border-radius:var(--r-l);background:var(--ink-2)}
+.note-ph{aspect-ratio:4/5;border-radius:var(--r-m);overflow:hidden;background:var(--ink-3)}
+.note-ph img{width:100%;height:100%;object-fit:cover;display:block}
+.note-k{font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--blue-soft);margin:0}
+.note-txt{margin:12px 0 0}
+.note-txt p{font-size:16px;line-height:1.6;color:var(--text);margin:0}
+.note-sig{margin-top:16px;font-size:14px;color:var(--dim)}
+.note-sig b{display:block;color:var(--text);font-size:16px}
 .wl-micro{grid-area:micro;margin-top:20px;flex-direction:column;gap:8px}
 [hidden]{display:none!important}
 .strip ul{grid-template-columns:1.7fr 1fr 1fr 1fr}
-.video-poster[disabled]{cursor:default}
-.video-poster[disabled]:hover .play-btn{transform:none;background:var(--blue)}
 .wl-form{grid-area:form;align-self:start}
 .hero h1{font-size:clamp(40px,3.9vw,56px)}
 .hero h1 em{display:block}
 .hero .sub{margin-top:16px;font-size:18px;max-width:46ch}
-.video-label{font-size:14px;font-weight:700;color:var(--text);margin-bottom:12px}
-.video-cap{font-size:14px;color:var(--dim);margin-top:12px}
-.video-poster{border:0;padding:0;margin:0;width:100%;text-align:left;color:var(--text);display:grid;grid-template-columns:1.15fr .85fr;align-items:stretch;justify-content:stretch}
-.vp-copy{display:flex;flex-direction:column;justify-content:center;gap:20px;padding:32px}
-.vp-copy .play-btn{position:relative;width:64px;height:64px;box-shadow:0 0 0 8px rgba(33,97,255,.22),0 12px 32px rgba(0,0,0,.45)}
-.vp-copy .play-btn svg{width:24px;height:24px;margin-left:3px}
-.vp-title{font-size:28px;font-weight:700;letter-spacing:-.02em;line-height:1.15;max-width:14ch;text-wrap:balance}
-.vp-photo{position:relative;background:linear-gradient(180deg,#2552A3 0%,#5C8CC0 55%,#A9C6D6 100%);display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
-.vp-photo img{width:100%;height:auto}
-.video-poster:focus-visible{outline-offset:-4px;border-radius:var(--r-l)}
 
 .form h2{font-size:24px;letter-spacing:-.02em;line-height:1.15}
 .form .help{font-size:16px;color:var(--muted);margin-top:8px}
@@ -259,7 +245,7 @@ section{position:relative}
 /* entrance motion: subtle, CSS only, off for ?capture and reduced motion */
 @keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 .anim .wl > *{animation:rise .5s var(--ease-out) both}
-.anim .wl-head{animation-delay:.04s}.anim .wl-form{animation-delay:.1s}.anim .wl-video{animation-delay:.14s}.anim .wl-micro{animation-delay:.2s}
+.anim .wl-head{animation-delay:.04s}.anim .wl-form{animation-delay:.1s}.anim .wl-note{animation-delay:.14s}.anim .wl-micro{animation-delay:.2s}
 .anim .rv{opacity:0;transform:translateY(16px);transition:opacity .5s var(--ease-out),transform .5s var(--ease-out)}
 .anim .rv.in{opacity:1;transform:none}
 .capture .mcta{transition:none}
@@ -267,9 +253,9 @@ section{position:relative}
 
 @media (max-width:1024px){
   .faq-grid>div:first-child{position:static}
-  .wl{grid-template-columns:minmax(0,1fr);grid-template-rows:none;grid-template-areas:"kick" "head" "form" "video" "micro"}
+  .wl{grid-template-columns:minmax(0,1fr);grid-template-rows:none;grid-template-areas:"kick" "head" "form" "note" "micro"}
   .wl-form{margin-top:32px;max-width:560px}
-  .wl-video{margin-top:32px;max-width:560px}
+  .wl-note{margin-top:32px;max-width:560px}
   .team-top,.fine,.faq-grid,.why-grid{grid-template-columns:1fr;gap:40px}
   .steps,.steps.three{grid-template-columns:1fr;gap:0}
   .rail{left:7px;right:auto;top:0;bottom:0;width:2px;height:auto}
@@ -293,13 +279,8 @@ section{position:relative}
   .hero h1{font-size:36px}
   .hero .sub{font-size:16px;margin-top:12px}
   .lede{font-size:18px}
-  .wl-video{margin-top:24px}
-  .video-label{margin-bottom:8px}
-  .vp-copy{padding:16px;gap:12px}
-  .vp-copy .play-btn{width:48px;height:48px;box-shadow:0 0 0 6px rgba(33,97,255,.22),0 8px 24px rgba(0,0,0,.45)}
-  .vp-copy .play-btn svg{width:20px;height:20px}
-  .vp-title{font-size:16px}
-  .wl-form{margin-top:24px}
+  .wl-note{margin-top:24px;grid-template-columns:96px minmax(0,1fr);gap:16px;padding:16px}
+            .wl-form{margin-top:24px}
   .wl-micro{margin-top:20px;flex-direction:column;gap:8px}
   .strip ul{grid-template-columns:1fr 1fr}
   .strip li{padding:18px 16px}
@@ -346,19 +327,14 @@ if(!/[?&]capture/.test(location.search)&&!matchMedia('(prefers-reduced-motion: r
       <p class="sub">If the calendar is full or no open time works for you, leave your details and our team will call you.</p>
     </div>
 
-    <div class="wl-video">
-      <p class="video-label" id="vsl-label">A short message from John</p>
-      <div class="video-container" id="video-container">
-        <button class="video-poster" id="video-poster" type="button" aria-label="Play the message from John">
-          <span class="vp-copy">
-            <span class="play-btn" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z" /></svg></span>
-            <span class="vp-title">What happens after you join the waitlist</span>
-          </span>
-          <span class="vp-photo"><img src="assets/john-goldman.webp" width="466" height="436" alt="John Goldman, founder of Rebel Health Alliance" fetchpriority="high"></span>
-        </button>
+    <figure class="wl-note" aria-labelledby="note-k">
+      <div class="note-ph"><img src="assets/john-goldman-headshot.webp" width="640" height="800" alt="John Goldman, founder of Rebel Health Alliance" fetchpriority="high"></div>
+      <div class="note-body">
+        <p class="note-k" id="note-k">A note from John</p>
+        <blockquote class="note-txt"><p>Our calls fill up quickly, and I'd rather find you a good time than squeeze you into a rushed one. Leave your details and someone from our team will call you to set a time that works. When we talk, it's a real conversation about what you've tried and where you want to go next.</p></blockquote>
+        <figcaption class="note-sig"><b>John Goldman</b>Founder, Rebel Health Alliance</figcaption>
       </div>
-      <p class="video-cap">John Goldman, Founder, Rebel Health Alliance</p>
-    </div>
+    </figure>
 
     <div class="form wl-form" id="form">
       <form id="wl-form" novalidate>
@@ -476,7 +452,6 @@ if(!/[?&]capture/.test(location.search)&&!matchMedia('(prefers-reduced-motion: r
   // so the GitHub preview and local copies show the success screen without creating a lead.
   var ON_LIVE_SITE = /(^|\.)rebelhealthalliance\.io$/.test(location.hostname.replace(/\.$/, ''));
   var WAITLIST_ENDPOINT = ON_LIVE_SITE ? 'https://hooks.zapier.com/hooks/catch/29520005/4rwu6x8/' : '';
-  var VSL_SRC = '';             // set when John's video is delivered. Empty = poster stays, nothing breaks.
   var PAGE_VARIANT = 'waitlist-v1';
   var SMS_CONSENT_VERSION = 'SMS consent v1, Dec 2026';
 
@@ -509,24 +484,6 @@ if(!/[?&]capture/.test(location.search)&&!matchMedia('(prefers-reduced-motion: r
     var mq = window.matchMedia('(prefers-reduced-motion: reduce)');
     if (mq.addEventListener) mq.addEventListener('change', function(e){ if (e.matches) tkPause(true); });
   }
-
-  /* ---------- VSL ---------- */
-  var poster = document.getElementById('video-poster');
-  if (!VSL_SRC){ poster.disabled = true; poster.setAttribute('aria-label', 'Message from John. Video coming soon.'); } // remove nothing at deploy: setting VSL_SRC re-enables the player
-  poster.addEventListener('click', function(){
-    if (!VSL_SRC) return; // video not delivered yet: keep the poster
-    var box = document.getElementById('video-container');
-    if (box.querySelector('video')) return;
-    poster.classList.add('hidden');
-    poster.setAttribute('tabindex', '-1');
-    var v = document.createElement('video');
-    v.src = VSL_SRC; v.controls = true; v.autoplay = true; v.playsInline = true; v.preload = 'auto';
-    v.setAttribute('playsinline', ''); v.setAttribute('aria-labelledby', 'vsl-label');
-    box.appendChild(v);
-    var p = v.play(); if (p && p.catch) p.catch(function(){ v.muted = true; v.play(); });
-    v.focus();
-    track('video_play', {});
-  });
 
   /* ---------- form ---------- */
   var form = document.getElementById('wl-form');
