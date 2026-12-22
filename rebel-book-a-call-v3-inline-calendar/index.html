@@ -454,55 +454,54 @@ section{position:relative}
   .mcta{display:block}
   .john .slot,.john-ph{max-width:220px}
 }
-/* ===== Inline calendar version: form steps on the page, calendar in the same card ===== */
-.field.bad select{border-color:var(--err)}
-.form .field.bad input:focus,.form .field.bad select:focus{border-color:var(--err);box-shadow:0 0 0 3px rgba(198,40,40,.20)}
-.back[disabled]{opacity:.5;cursor:default}
-.cal-fb{margin-top:16px}
-.sms{border:0;margin:20px 0 0;padding:16px 0 0;border-top:1px solid var(--line);min-width:0}
-.sms legend{padding:0;font-size:14px;font-weight:700;float:left;width:100%}
-.sms-copy{clear:both;padding-top:6px;font-size:12px;line-height:1.45;color:var(--muted)}
-.sms-copy a{color:var(--muted);text-decoration:underline;text-underline-offset:2px;padding:14px 0}
-.sms .consent{margin-top:4px;min-height:44px;align-items:center;font-size:16px;color:var(--text);cursor:pointer}
-.sms .consent input{margin:0}
-.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+/* ===== Typeform + calendar in the same card ===== */
+.form[data-state="tf"]{padding:0;overflow:hidden}
+.tf-live{width:100%;height:600px}
+.tf-demo{padding:32px}
+.tf-tag{display:inline-block;margin-bottom:12px;padding:4px 12px;border-radius:999px;background:var(--blue-wash);color:#1A4FE0;font-size:14px;font-weight:700}
+.tf-demo .help.sm{font-size:14px;color:var(--dim);margin-top:16px}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.checking{min-height:536px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.spin{width:40px;height:40px;margin-bottom:20px;border-radius:50%;border:3px solid var(--blue-wash);border-top-color:var(--blue-soft);animation:rha-spin .8s linear infinite}
+@keyframes rha-spin{to{transform:rotate(360deg)}}
 .form-err{display:none;margin-top:12px;font-size:14px;color:var(--err);text-align:center}
 .form-err.on{display:block}
 .form .btn[disabled]{opacity:.5;cursor:default}
-.form .btn[aria-busy="true"]{opacity:.7;cursor:progress}
 .days.d3{grid-template-columns:repeat(3,1fr)}
-.pv-note{margin-top:16px;padding:10px 12px;border-radius:var(--r-s);background:var(--ink);font-size:14px;line-height:1.45;color:var(--muted)}
-.cal-live{margin:16px -16px 0;min-height:680px}
+.pv-note{margin-top:16px;padding:12px;border-radius:var(--r-s);background:var(--ink);font-size:14px;line-height:1.45;color:var(--muted)}
+.cal-live{margin:16px -16px 0;min-height:520px}
 .cal-live iframe{display:block;width:100%;border:0}
+.cal-fb{margin-top:16px}
 .more{margin-top:20px;padding-top:12px;border-top:1px solid var(--line);font-size:14px;color:var(--dim);text-align:center}
-.linkbtn.sm,.more .linkbtn{font-size:14px;font-weight:400;color:var(--muted)}
+.more.top{margin-top:12px;padding:0 0 12px;border-top:0;border-bottom:1px solid var(--line);text-align:left}
+.more .linkbtn,.linkbtn.sm{font-size:14px;font-weight:400;color:var(--muted)}
 .more .linkbtn:hover,.linkbtn.sm:hover{color:var(--text)}
+.more .linkbtn[aria-busy="true"]{cursor:progress;opacity:.7}
 .next .linkbtn.sm{display:inline;min-height:0;font-size:16px;padding:0;position:relative}
 .next .linkbtn.sm::after{content:"";position:absolute;left:0;right:0;top:-12px;bottom:-12px}
-.privacy .linkbtn.sm{margin-left:-4px}
-.step .help + .help{margin-top:12px}
-.step a.inl{color:var(--blue-soft);text-decoration:underline;text-underline-offset:3px}
-.step[data-step="notready"] .btn{margin-top:24px}
 .step h3:focus{outline:none}
 .sheet-x{position:absolute;top:8px;right:8px;width:44px;height:44px;display:grid;place-items:center;border:0;border-radius:50%;background:transparent;color:var(--text);cursor:pointer}
 .sheet-x[hidden]{display:none}
 .sheet-x .ic{width:24px;height:24px}
 .form.sheet-on::before{content:"";position:fixed;top:0;left:0;right:0;height:56px;background:#FFFFFF;z-index:1;box-shadow:0 1px 0 rgba(7,9,13,.10)}
 .form.sheet-on .sheet-x{position:fixed;z-index:2}
-.form.sheet-on{position:fixed;inset:0;z-index:var(--z-modal);margin:0;border:0;border-radius:0;box-shadow:none;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:60px 20px calc(24px + env(safe-area-inset-bottom))}
-.form.sheet-on[data-state="cal"]{padding-top:80px}
-.pv{position:fixed;left:16px;bottom:16px;z-index:60;display:flex;align-items:center;gap:4px;padding:4px 4px 4px 14px;border-radius:999px;background:#FFFFFF;color:#07090D;font-size:14px;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.form.sheet-on{position:fixed;inset:0;z-index:var(--z-modal);margin:0;border:0;border-radius:0;box-shadow:none;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:80px 20px calc(24px + env(safe-area-inset-bottom))}
+.form.sheet-on[data-state="tf"]{padding:56px 0 0}
+.form.sheet-on[data-state="tf"] .tf-live{height:calc(100vh - 56px);height:calc(100dvh - 56px)}
+.pv{position:fixed;right:16px;bottom:16px;z-index:60;display:flex;align-items:center;gap:4px;padding:4px 4px 4px 16px;border-radius:999px;background:#FFFFFF;color:#07090D;font-size:14px;border:2px dashed #2161FF;box-shadow:0 8px 24px rgba(0,0,0,.4)}
 .pv b{margin-right:6px}
 .pv button{min-height:44px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:#4A5361;font:inherit;cursor:pointer}
 .pv button[aria-pressed="true"]{background:#2161FF;color:#FFFFFF;font-weight:700}
+@media (prefers-reduced-motion:reduce){.spin{animation-duration:2.4s}}
 @media (max-width:720px){
+  .tf-demo{padding:24px 20px}
   .days.d3 .day{font-size:14px}
-  .sms-copy{font-size:14px;line-height:1.5}
   .cal-live{margin:16px -12px 0}
-  .pv{left:8px;bottom:104px}
-  .sheet-open .pv{top:6px;bottom:auto;left:6px;padding-left:4px;box-shadow:none;border:1px solid rgba(7,9,13,.16)}
-  .sheet-open .pv b{display:none}
-  .sheet-open .pv button{padding:0 12px}
+  .checking{min-height:360px}
+  .pv{left:8px;right:auto;bottom:104px}
+  .sheet-open .pv{left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom));justify-content:space-between;padding:2px 2px 2px 12px}
+  .sheet-open .pv button{padding:0 10px}
+  .has-pv .form.sheet-on{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
@@ -744,143 +743,73 @@ section{position:relative}
       </ul>
     </div>
 
-    <div class="form" id="form" data-state="q1">
+    <div class="form" id="form" data-state="tf">
       <button class="sheet-x" id="sheet-x" type="button" aria-label="Close the form" hidden><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M18 6l-12 12" /> <path d="M6 6l12 12" /> </svg></button>
-      <div id="progwrap">
-        <div class="prog"><span id="steplabel" aria-live="polite">Question 1 of 3</span><button class="back" id="back" type="button" hidden><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M5 12l6 6" /> <path d="M5 12l6 -6" /> </svg> Back</button></div>
-        <div class="bar"><i id="bar"></i></div>
-      </div>
 
-      <div class="step on" data-step="q1">
-        <h3>What would help most right now?</h3>
-        <div class="opts" role="group" aria-label="What would help most right now">
-          <button class="opt" aria-pressed="false" type="button">One team running my whole health picture<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
-          <button class="opt" aria-pressed="false" type="button">A doctor who goes further than "you're fine"<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
-          <button class="opt" aria-pressed="false" type="button">Training and performance with medical oversight<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
-          <button class="opt" aria-pressed="false" type="button">I'm looking into this for my partner or family<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
+      <div class="step on" data-step="tf">
+        <!-- The live Typeform, exactly as today. The page catches its redirect to Calendly and opens the calendar in this card instead. -->
+        <div class="tf-live" id="tf-live"
+          data-tf-widget="uNpfgSQs"
+          data-tf-inline-on-mobile
+          data-tf-lazy
+          data-tf-opacity="100"
+          data-tf-iframe-props="title=RHA Free Call Form (Dec 2026)"
+          data-tf-transitive-search-params="utm_source,utm_medium,utm_campaign,utm_content,utm_term,fbclid,gclid"
+          data-tf-hidden="lp=generic"
+          data-tf-redirect-target="_top"
+          data-tf-medium="snippet"
+        ></div>
+        <div class="tf-demo" id="tf-demo" hidden>
+          <p class="tf-tag">Preview only</p>
+          <h3>The Typeform goes here</h3>
+          <p class="help">On the live page, this is the same Typeform as today. It isn't loaded in this preview, so no test leads are created.</p>
+          <p class="help">When someone answers yes to the price question, Typeform passes their details to this card and the calendar opens right here.</p>
+          <button class="btn" id="tf-demo-go" type="button">Try a sample lead <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
+          <p class="help sm">People who answer "Not right now" see Typeform's own thank-you screen, as they do today.</p>
         </div>
       </div>
 
-      <div class="step" data-step="q2">
-        <h3>Membership is an annual investment</h3>
-        <div class="pricebox"><b>$6,970</b><span>a year. $7,970 from Jan 1, 2027.</span></div>
-        <p class="help">If Rebel is the right fit, is this an investment you're ready to make?</p>
-        <div class="opts" role="group" aria-label="Ready to invest">
-          <button class="opt" aria-pressed="false" data-a="yes" type="button">Yes, if it's the right fit<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
-          <button class="opt" aria-pressed="false" data-a="yes-partner" type="button">Yes, and I'll decide with my partner<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
-          <button class="opt" aria-pressed="false" data-a="not-now" type="button">Not right now<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
+      <p class="sr-only" id="form-status" role="status" aria-live="polite"></p>
+      <div class="step" data-step="checking">
+        <div class="checking">
+          <span class="spin" aria-hidden="true"></span>
+          <h3>Finding open times</h3>
+          <p class="help">This takes a second.</p>
         </div>
-      </div>
-
-      <div class="step" data-step="q3">
-        <h3>Where should our team reach you?</h3>
-        <p class="help">We'll use these to set up your call and send you a few notes before it.</p>
-        <form id="contact" method="post" action="#" novalidate>
-          <div class="fields">
-            <div class="field"><label for="fn">First name</label><input id="fn" name="first_name" autocomplete="given-name" required><span class="errm" id="fn-err">Add your first name</span></div>
-            <div class="field"><label for="em">Email</label><input id="em" name="email" type="email" autocomplete="email" inputmode="email" required><span class="errm" id="em-err">Check this email address</span></div>
-            <div class="field"><label for="ph">Mobile number</label><input id="ph" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="ph-hint"><span class="hint" id="ph-hint">US numbers only</span><span class="errm" id="ph-err">Add a 10-digit US mobile number</span></div>
-            <div class="field"><label for="st">State</label>
-              <select id="st" name="state" autocomplete="address-level1" required>
-                <option value="">Select</option>
-                <option>Alabama</option>
-                <option>Alaska</option>
-                <option>Arizona</option>
-                <option>Arkansas</option>
-                <option>California</option>
-                <option>Colorado</option>
-                <option>Connecticut</option>
-                <option>Delaware</option>
-                <option>District of Columbia</option>
-                <option>Florida</option>
-                <option>Georgia</option>
-                <option>Hawaii</option>
-                <option>Idaho</option>
-                <option>Illinois</option>
-                <option>Indiana</option>
-                <option>Iowa</option>
-                <option>Kansas</option>
-                <option>Kentucky</option>
-                <option>Louisiana</option>
-                <option>Maine</option>
-                <option>Maryland</option>
-                <option>Massachusetts</option>
-                <option>Michigan</option>
-                <option>Minnesota</option>
-                <option>Mississippi</option>
-                <option>Missouri</option>
-                <option>Montana</option>
-                <option>Nebraska</option>
-                <option>Nevada</option>
-                <option>New Hampshire</option>
-                <option>New Jersey</option>
-                <option>New Mexico</option>
-                <option>New York</option>
-                <option>North Carolina</option>
-                <option>North Dakota</option>
-                <option>Ohio</option>
-                <option>Oklahoma</option>
-                <option>Oregon</option>
-                <option>Pennsylvania</option>
-                <option>Rhode Island</option>
-                <option>South Carolina</option>
-                <option>South Dakota</option>
-                <option>Tennessee</option>
-                <option>Texas</option>
-                <option>Utah</option>
-                <option>Vermont</option>
-                <option>Virginia</option>
-                <option>Washington</option>
-                <option>West Virginia</option>
-                <option>Wisconsin</option>
-                <option>Wyoming</option>
-              </select><span class="errm" id="st-err">Choose your state</span></div>
-          </div>
-          <fieldset class="sms">
-            <legend>Text messages (optional)</legend>
-            <p class="sms-copy" id="sms-copy">By ticking the box, you agree to receive text messages from Rebel Health Alliance at the mobile number above, including reminders about your call and occasional updates. Texts may be sent using automated technology. Consent isn't a condition of booking or buying anything. Message frequency varies. Msg and data rates may apply. Reply STOP to opt out or HELP for help. Privacy Policy: <a href="https://rebelhealthalliance.io/pages/privacy-policy">rebelhealthalliance.io/pages/privacy-policy</a></p>
-            <label class="consent"><input type="checkbox" name="sms_consent" id="sms" aria-describedby="sms-copy"> Yes, text me</label>
-          </fieldset>
-          <div class="hp" aria-hidden="true"><label for="rha-hp">Leave this field empty</label><input id="rha-hp" name="rha_hp" tabindex="-1" autocomplete="off"></div>
-          <button class="btn" type="submit" id="contact-btn"><span id="contact-btn-t">See open times</span> <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
-          <p class="form-err" id="contact-err" role="alert"></p>
-          <p class="privacy"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6z" /> <path d="M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0" /> <path d="M8 11v-4a4 4 0 1 1 8 0v4" /> </svg> Private. Please don't include health details here.</p>
-        </form>
       </div>
 
       <div class="step" data-step="cal">
         <h3>Pick a time</h3>
-        <p class="help">A 30-minute video call with our team. Times shown are for the next 3 business days.</p>
+        <p class="help">A 30-minute video call with our team.</p>
+        <p class="more top" id="more-ask">No times, or none that work? <button class="linkbtn" id="moretimes" type="button">Ask our team for more times</button></p>
+        <p class="more top" id="more-done" hidden>Our team will call you with more times. You can still pick one below.</p>
+        <p class="form-err" id="more-err" role="alert"></p>
         <div class="cal-live" id="cal-live" hidden></div>
         <div id="cal-demo" hidden>
           <div class="days d3" role="group" aria-label="Day" id="days"></div>
           <div class="slots" id="slots"></div>
-          <p class="tz">Times in Eastern Time (ET).</p>
+          <p class="tz">Times shown in Eastern Time (ET).</p>
           <button class="btn" id="confirm" type="button" disabled>Book this time <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
-          <p class="pv-note">Sample times for this preview. The live page shows the real Calendly calendar here.</p>
+          <p class="pv-note">Sample only. On the live page, this is Calendly's own month calendar, shown in the visitor's time zone.</p>
         </div>
-        <p class="more" id="more-ask">None of these times work? <button class="linkbtn" id="moretimes" type="button">Ask our team for more times</button></p>
-        <p class="more" id="more-done" hidden>Our team will call you with more times. You can still pick one above.</p>
-        <p class="form-err" id="more-err" role="alert"></p>
       </div>
 
       <div class="step" data-step="full">
         <div class="state-ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" /> </svg></div>
-        <h3>We've got your details</h3>
-        <p class="help">Our calendar is fully booked for the next 3 business days, so our team will call you to find a time.</p>
-        <div class="booked-card"><b class="js-phone"></b><span>We'll call you on this number.</span></div>
+        <h3>Thanks, we've got your details</h3>
+        <p class="help">Our calendar is fully booked for the next 3 business days, so our team will reach out to find a time that works for you.</p>
+        <div class="booked-card js-phone-card"><b class="js-phone" data-clarity-mask="true" data-hj-suppress></b><span>We'll call you at this number.</span></div>
         <ul class="next">
           <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" /> <path d="M9 12l2 2l4 -4" /> </svg> You don't need to do anything else.</li>
           <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M9 7m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" /> <path d="M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" /> <path d="M16 3.13a4 4 0 0 1 0 7.75" /> <path d="M21 21v-2a4 4 0 0 0 -3 -3.85" /> </svg> Deciding with your partner? They're welcome on the call.</li>
         </ul>
-        <p class="privacy">Wrong number? <button class="linkbtn sm" type="button" data-goto="q3">Edit it</button></p>
       </div>
 
       <div class="step" data-step="more">
         <div class="state-ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" /> </svg></div>
         <h3>We'll call you with more times</h3>
-        <p class="help">Our team will call you to find a time that works for you.</p>
-        <div class="booked-card"><b class="js-phone"></b><span>We'll call you on this number.</span></div>
+        <p class="help">We have your details.</p>
+        <div class="booked-card js-phone-card"><b class="js-phone" data-clarity-mask="true" data-hj-suppress></b><span>We'll call you at this number.</span></div>
         <ul class="next">
           <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" /> <path d="M9 12l2 2l4 -4" /> </svg> You don't need to do anything else.</li>
           <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M4 7a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12z" /> <path d="M16 3v4" /> <path d="M8 3v4" /> <path d="M4 11h16" /> <path d="M11 15h1" /> <path d="M12 15v3" /> </svg> <span>Found a time after all? <button class="linkbtn sm" type="button" data-goto="cal">Go back to the calendar</button></span></li>
@@ -890,20 +819,12 @@ section{position:relative}
       <div class="step" data-step="booked">
         <div class="state-ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M4 7a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12z" /> <path d="M16 3v4" /> <path d="M8 3v4" /> <path d="M4 11h16" /> <path d="M11 15h1" /> <path d="M12 15v3" /> </svg></div>
         <h3>You're booked</h3>
-        <div class="booked-card"><b id="bookedtime">Your call is booked</b><span>A 30-minute video call. The link is in your confirmation email.</span></div>
+        <div class="booked-card"><b id="bookedtime">Your confirmation email has the time</b><span>A 30-minute video call. The video link is in that email too.</span></div>
         <ul class="next">
-          <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" /> </svg> Our team will call to confirm. It takes two minutes.</li>
+          <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" /> </svg> Our team will call to confirm. It's a quick 2-minute call.</li>
           <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z" /> <path d="M3 7l9 6l9 -6" /> </svg> Before your call, we'll email you a few notes.</li>
           <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M9 7m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" /> <path d="M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" /> <path d="M16 3.13a4 4 0 0 1 0 7.75" /> <path d="M21 21v-2a4 4 0 0 0 -3 -3.85" /> </svg> Deciding with your partner? They're welcome on the call.</li>
         </ul>
-      </div>
-
-      <div class="step" data-step="notready">
-        <div class="state-ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z" /> <path d="M3 7l9 6l9 -6" /> </svg></div>
-        <h3>Thanks for being straight with us</h3>
-        <p class="help">No call needed right now. Over the next few weeks, John will send you a few short notes on how he thinks about long-term health. If your timing changes, just reply to any of them.</p>
-        <p class="help">In the meantime, follow along on Instagram or watch the full episodes on <a class="inl" href="https://www.youtube.com/@rebelhealthalliance" target="_blank" rel="noopener">YouTube</a>.</p>
-        <a class="btn btn-ghost" href="https://www.instagram.com/rebelhealth_/" target="_blank" rel="noopener" data-cta="instagram">Follow us on Instagram <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></a>
       </div>
     </div>
   </div>
@@ -962,7 +883,7 @@ section{position:relative}
   var animate=!CAPTURE && !reduce && window.gsap && window.ScrollTrigger;
   if(animate) document.documentElement.classList.add('js');
   window.dataLayer=window.dataLayer||[];
-  function track(ev,data){var o={event:ev,page_variant:'book-a-call-inline-calendar'};for(var k in data)o[k]=data[k];window.dataLayer.push(o);}
+  function track(ev,data){var o={event:ev,page_variant:'book-a-call-typeform-calendar'};for(var k in data)o[k]=data[k];window.dataLayer.push(o);}
 
   var stage=document.getElementById('stage'),wires=document.getElementById('wires'),core=document.getElementById('core');
   var tiles=[].slice.call(stage.querySelectorAll('.tile'));
@@ -1074,153 +995,144 @@ section{position:relative}
     bookingObserver.observe(book);
   }
 
-  /* ===== Booking flow: three questions on the page, then the calendar in the same card. =====
-     No outside form tool and no separate waitlist page. This block must stay inside this script:
-     it uses `params`, `CAPTURE`, `track`, `formViewed` and `book` from above. */
+  /* ===== Booking flow: the live Typeform, then the calendar in the same card. =====
+     Typeform is unchanged: same questions, same redirect to Calendly, same Zap. When a "yes" answer finishes, Typeform
+     tells this page "redirect to <Calendly link with the lead's details>". This page catches that message, reads the
+     details, and stops the jump. It then checks for open times and shows the calendar here, or the "we'll reach out" screen.
+     If anything about the message is unexpected, the page lets Typeform redirect to Calendly exactly as it does today.
+     This block must stay inside this script: it uses `params`, `CAPTURE`, `track`, `formViewed` and `book` from above. */
   (function(){
-    var ON_LIVE_SITE=/(^|\.)rebelhealthalliance\.io$/.test(location.hostname.replace(/\.$/,''));
-    /* Where leads are sent. Empty = nothing is sent. Previews and local files never send. */
-    var LEAD_ENDPOINT='';      /* new Zap: every form submit, with stage = form_filler or not_ready */
-    var WAITLIST_ENDPOINT=ON_LIVE_SITE?'https://hooks.zapier.com/hooks/catch/29520005/4rwu6x8/':''; /* the waitlist Zap */
-    var AVAILABILITY_URL='';   /* optional server function that answers {"open":true} or {"open":false}. Empty = always show the calendar. */
+    var LIVE_HOSTS=['join.rebelhealthalliance.io'];
+    var ON_LIVE_SITE=LIVE_HOSTS.indexOf(location.hostname.replace(/\.$/,''))>-1;
+    /* Where waitlist requests go. Empty = nothing is sent. Previews and local files never send. */
+    var WAITLIST_ENDPOINT=ON_LIVE_SITE?'https://hooks.zapier.com/hooks/catch/29520005/4rwu6x8/':'';
+    /* Server check on this site that answers {"open":true} or {"open":false}. If it is missing, slow or broken, the calendar is shown. */
+    var AVAILABILITY_URL=ON_LIVE_SITE?'/api/calendly-open':'';
     var CALENDLY_URL='https://calendly.com/go-rebel-health/rebel-free-call';
-    var SMS_CONSENT_VERSION='SMS consent v1, Dec 2026';
-    var PAGE_VARIANT='book-a-call-inline-calendar';
+    var PAGE_VARIANT='book-a-call-typeform-calendar';
     var UTM=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','gclid'];
 
-    var form=document.getElementById('form'),contact=document.getElementById('contact');
-    var fn=document.getElementById('fn'),em=document.getElementById('em'),ph=document.getElementById('ph'),st=document.getElementById('st'),sms=document.getElementById('sms'),hp=document.getElementById('rha-hp');
-    var cBtn=document.getElementById('contact-btn'),cBtnT=document.getElementById('contact-btn-t'),cErr=document.getElementById('contact-err');
+    var form=document.getElementById('form');
+    var tfLive=document.getElementById('tf-live'),tfDemo=document.getElementById('tf-demo');
     var moreBtn=document.getElementById('moretimes'),moreErr=document.getElementById('more-err');
     var liveBox=document.getElementById('cal-live'),demoBox=document.getElementById('cal-demo');
-    var answers={},hist=[],order={q1:1,q2:2,q3:3},busy=false,started=false;
+    var lead=null,demoOpen=params.get('slots')!=='0';
     var leadId=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():(Date.now()+'-'+Math.random().toString(16).slice(2));
-    var demoOpen=params.get('slots')!=='0';
 
     /* ---------- steps ---------- */
     function go(step,push){
-      if(push!=='init'&&step===form.dataset.state)return; /* a double tap must not queue the same step twice */
-      if(push!==false&&push!=='init'&&form.dataset.state) hist.push(form.dataset.state);
+      if(push!=='init'&&step===form.dataset.state)return;
       form.dataset.state=step;
       form.querySelectorAll('.step').forEach(function(s){s.classList.toggle('on',s.dataset.step===step);});
-      var showProg=!!order[step];
-      document.getElementById('progwrap').style.display=showProg?'':'none';
-      if(showProg){document.getElementById('steplabel').textContent='Question '+order[step]+' of 3';document.getElementById('bar').style.width=(order[step]*33.4)+'%';}
-      document.getElementById('back').hidden=!(order[step]>1);
       if(push!=='init'){
         var h=form.querySelector('.step.on h3');if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true});}
         if(sheetOn){form.scrollTop=0;}
-        else{var r=form.getBoundingClientRect();if(r.top<80){window.scrollTo({top:window.scrollY+r.top-96,behavior:'instant'});}}
+        else{var r=form.getBoundingClientRect();if(r.top<80||r.top>innerHeight-200){window.scrollTo({top:window.scrollY+r.top-96,behavior:'instant'});}}
+        var live=document.getElementById('form-status');if(live){var hh=form.querySelector('.step.on h3');live.textContent=hh?hh.textContent:'';}
       }
       track('booking_step',{step:step});
     }
-    function mark(b){b.parentNode.querySelectorAll('.opt').forEach(function(o){o.classList.remove('sel');o.setAttribute('aria-pressed','false');});b.classList.add('sel');b.setAttribute('aria-pressed','true');}
-    document.getElementById('back').addEventListener('click',function(){var p=hist.pop();if(p)go(p,false);});
-    form.querySelectorAll('[data-step="q1"] .opt').forEach(function(b){b.addEventListener('click',function(){
-      if(!started){started=true;track('booking_form_start',{});}
-      answers.goal=b.textContent.trim();mark(b);setTimeout(function(){go('q2');},160);});});
-    form.querySelectorAll('[data-step="q2"] .opt').forEach(function(b){b.addEventListener('click',function(){
-      answers.ready=b.dataset.a;answers.price=b.textContent.trim();mark(b);
-      cBtnT.textContent=answers.ready==='not-now'?'Continue':'See open times';
-      track('price_answer',{answer:b.dataset.a});setTimeout(function(){go('q3');},160);});});
-    form.querySelectorAll('[data-goto]').forEach(function(b){b.addEventListener('click',function(){
-      /* "Edit it" goes back to the contact step with a clean Back trail. */
-      if(b.dataset.goto==='q3'){hist=['q1','q2'];go('q3',false);}else{go(b.dataset.goto);}
-    });});
+    form.querySelectorAll('[data-goto]').forEach(function(b){b.addEventListener('click',function(){go(b.dataset.goto);});});
 
-    /* ---------- contact step ---------- */
-    function digits(v){var d=v.replace(/\D/g,'');if(d.length===11&&d.charAt(0)==='1')d=d.slice(1);return d;}
-    var checks=[
-      [fn,function(v){return v.trim().length>0;}],
-      [em,function(v){return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim());}],
-      [ph,function(v){return /^[\d\s().+\-]*$/.test(v)&&/^[2-9]\d{9}$/.test(digits(v));}],
-      [st,function(v){return v!=='';}]
-    ];
-    function setState(el,good){
-      var fd=el.closest('.field'),hint=fd.querySelector('.hint');
-      fd.classList.toggle('bad',!good);
-      if(good){el.removeAttribute('aria-invalid');if(hint)el.setAttribute('aria-describedby',hint.id);else el.removeAttribute('aria-describedby');}
-      else{el.setAttribute('aria-invalid','true');el.setAttribute('aria-describedby',el.id+'-err');}
+    /* ---------- reading the lead from Typeform's redirect link ---------- */
+    function clean(v){return typeof v==='string'?v.trim().slice(0,200):'';}
+    function digits(v){var d=String(v||'').replace(/\D/g,'');if(d.length===11&&d.charAt(0)==='1')d=d.slice(1);return d;}
+    /* Reads key=value pairs without turning "+" into a space (an email such as a+b@x.com stays intact). */
+    function readQuery(str){
+      var o={};
+      String(str||'').replace(/^[?#]/,'').split('&').forEach(function(p){
+        if(!p)return;var i=p.indexOf('='),k=i<0?p:p.slice(0,i),v=i<0?'':p.slice(i+1);
+        try{o[decodeURIComponent(k)]=decodeURIComponent(v);}catch(err){}
+      });
+      return o;
     }
-    function valid(){
-      var first=null;
-      checks.forEach(function(c){var good=c[1](c[0].value);setState(c[0],good);if(!good&&!first)first=c[0];});
-      if(first){first.focus({preventScroll:true});first.closest('.field').scrollIntoView({block:'center',behavior:'instant'});}
-      return !first;
+    /* Returns the lead if the link is the free call Calendly link with a usable email or phone, else null. */
+    function leadFromLink(url){
+      var u;try{u=new URL(url);}catch(err){return null;}
+      if(u.hostname!=='calendly.com'||u.pathname.replace(/\/$/,'')!=='/go-rebel-health/rebel-free-call')return null;
+      var d=readQuery(u.search),ph=digits(d.a1||d.phone),em=clean(d.email);
+      var l={first_name:clean(d.first_name||d.name),email:/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)?em:'',phone:ph.length===10?'+1'+ph:'',utm:{}};
+      if(!l.email&&!l.phone)return null;
+      UTM.forEach(function(k){l.utm[k]=clean(d[k])||params.get(k)||'';});
+      return l;
     }
-    checks.forEach(function(c){
-      c[0].addEventListener('blur',function(){if(c[0].closest('.field').classList.contains('bad'))setState(c[0],c[1](c[0].value));});
-      c[0].addEventListener('change',function(){if(c[0].closest('.field').classList.contains('bad'))setState(c[0],c[1](c[0].value));});
-    });
-    function showErr(el){el.textContent=navigator.onLine===false?'You seem to be offline. Check your connection and try again.':'Something went wrong. Please try again.';el.classList.add('on');}
-    function setBusy(on,label){
-      busy=on;cBtn.disabled=on;document.getElementById('back').disabled=on;
-      if(on){cBtn.setAttribute('aria-busy','true');cBtn.dataset.label=cBtnT.textContent;cBtnT.textContent=label;}
-      else{cBtn.removeAttribute('aria-busy');if(cBtn.dataset.label)cBtnT.textContent=cBtn.dataset.label;}
+    function showPhone(){
+      var d=digits(lead.phone),f=d.length===10?'('+d.slice(0,3)+') '+d.slice(3,6)+'-'+d.slice(6):'';
+      form.querySelectorAll('.js-phone').forEach(function(b){b.textContent=f;});
+      form.querySelectorAll('.js-phone-card').forEach(function(c){c.hidden=!f;});
     }
-
-    /* ---------- sending ---------- */
-    function payload(extra){
-      var p={lead_id:leadId,first_name:fn.value.trim(),email:em.value.trim(),phone:'+1'+digits(ph.value),state:st.value,
-        goal:answers.goal||'',price_answer:answers.price||'',
-        sms_consent:sms.checked,page_variant:PAGE_VARIANT,lp:'generic',website:hp.value};
-      if(sms.checked){p.sms_consent_version=SMS_CONSENT_VERSION;p.consent_timestamp=new Date().toISOString();} /* consent details only when the box is ticked */
-      UTM.forEach(function(k){p[k]=params.get(k)||'';});
-      for(var k in extra)p[k]=extra[k];
-      return p;
-    }
-    function post(url,data,cb){
-      if(!url){if(cb)cb(true);return;}
-      var body=new URLSearchParams();Object.keys(data).forEach(function(k){body.append(k,data[k]);});
-      var ctl=window.AbortController?new AbortController():null,timer=setTimeout(function(){if(ctl)ctl.abort();},20000);
-      fetch(url,{method:'POST',body:body,keepalive:true,signal:ctl?ctl.signal:undefined})
-        .then(function(r){clearTimeout(timer);if(cb)cb(r.ok);})
-        .catch(function(){clearTimeout(timer);if(cb)cb(false);});
-    }
-    function joinWaitlist(reason,cb){
-      post(WAITLIST_ENDPOINT,payload({stage:'waitlist',waitlist_reason:reason}),function(ok){
-        if(ok)track('waitlist_join',{reason:reason});
-        cb(ok);
+    function received(l){
+      lead=l;
+      showPhone();
+      track('booking_form_complete',{});
+      go('checking');
+      checkOpen(function(open){
+        if(open){track('lead_route',{route:'calendar'});startCalendar();return go('cal');}
+        joinWaitlist('calendar_full',function(ok){
+          if(ok){track('lead_route',{route:'waitlist'});go('full');}
+          /* Could not save the waitlist request in time: show the calendar, whose own link lets them ask again. */
+          else{startCalendar();go('cal');}
+        },8000);
       });
     }
-    /* Is there any open time? Fails open: if the check is missing, slow or broken, the calendar is shown. */
+
+    /* ---------- the Typeform ---------- */
+    if(ON_LIVE_SITE){
+      /* Registered BEFORE Typeform's script loads, in the capture phase, so it runs first and can stop the redirect. */
+      window.addEventListener('message',function(e){
+        var d=e.data;
+        if(!d||typeof d!=='object'||(d.type!=='redirect-after-submit'&&d.type!=='thank-you-screen-redirect'))return;
+        var f=tfLive.querySelector('iframe');
+        if(e.origin!=='https://form.typeform.com'||!f||e.source!==f.contentWindow)return;
+        if(lead){e.stopImmediatePropagation();return;} /* one lead per visit */
+        var l=leadFromLink(d.url);
+        if(!l)return; /* unexpected link: let Typeform redirect as it does today */
+        e.stopImmediatePropagation();
+        f.parentNode.removeChild(f); /* the form is done; also keeps its address out of the page */
+        received(l);
+      },true);
+      var s=document.createElement('script');s.src='https://embed.typeform.com/next/embed.js';s.async=true;document.head.appendChild(s);
+    }else{
+      tfLive.parentNode.removeChild(tfLive);tfDemo.hidden=false;
+      /* Preview: reads the same kind of link Typeform sends after a "yes" answer, with sample details. */
+      document.getElementById('tf-demo-go').addEventListener('click',function(){
+        if(lead)return;
+        received(leadFromLink(CALENDLY_URL+'?first_name=Michael&email=michael%40example.com&a1=%2B17035550142&utm_source='+encodeURIComponent(params.get('utm_source')||'preview')));
+      });
+    }
+
+    /* ---------- open times ---------- */
+    /* Fails open: if the check is missing, slow or broken, the calendar is shown and its link covers the rest. */
     function checkOpen(cb){
-      if(!ON_LIVE_SITE)return cb(demoOpen);
+      if(!ON_LIVE_SITE)return setTimeout(function(){cb(demoOpen);},700);
       if(!AVAILABILITY_URL)return cb(true);
-      var done=false,t=setTimeout(function(){if(!done){done=true;cb(true);}},2500);
+      var done=false,t=setTimeout(function(){if(!done){done=true;cb(true);}},3000);
       fetch(AVAILABILITY_URL,{cache:'no-store'}).then(function(r){return r.json();})
         .then(function(j){if(done)return;done=true;clearTimeout(t);cb(!(j&&j.open===false));})
         .catch(function(){if(done)return;done=true;clearTimeout(t);cb(true);});
     }
-    function showPhone(){var d=digits(ph.value),f=d.length===10?'('+d.slice(0,3)+') '+d.slice(3,6)+'-'+d.slice(6):ph.value.trim();form.querySelectorAll('.js-phone').forEach(function(b){b.textContent=f;});}
 
-    contact.addEventListener('submit',function(e){
-      e.preventDefault();cErr.classList.remove('on');
-      if(busy||!valid())return;
-      showPhone();
-      if(answers.ready==='not-now'){
-        post(LEAD_ENDPOINT,payload({stage:'not_ready'}));
-        track('lead_route',{route:'not-ready'});
-        return go('notready');
-      }
-      post(LEAD_ENDPOINT,payload({stage:'form_filler'}));
-      track('lead_route',{route:'form-filler'});
-      setBusy(true,'Checking the calendar...');
-      checkOpen(function(open){
-        if(form.dataset.state!=='q3'){setBusy(false);return;}
-        if(open){setBusy(false);startCalendar();return go('cal');}
-        joinWaitlist('calendar_full',function(ok){
-          setBusy(false);
-          if(form.dataset.state!=='q3')return;
-          if(ok){track('lead_route',{route:'waitlist'});go('full');}
-          /* Could not save the waitlist request: show the calendar, whose own link lets them ask again. */
-          else{startCalendar();go('cal');}
-        });
-      });
-    });
-
+    /* ---------- waitlist ---------- */
+    /* Sent as a simple form post. The answer is not read (Zapier does not have to allow that): a sent request counts as saved. */
+    function post(url,data,cb,limit){
+      if(!url){if(cb)setTimeout(function(){cb(true);},300);return;}
+      var body=new URLSearchParams();Object.keys(data).forEach(function(k){body.append(k,data[k]);});
+      var done=false,finish=function(ok){if(done)return;done=true;clearTimeout(timer);if(cb)cb(ok);};
+      var ctl=window.AbortController?new AbortController():null,timer=setTimeout(function(){if(ctl)ctl.abort();finish(false);},limit||20000);
+      fetch(url,{method:'POST',mode:'no-cors',body:body,keepalive:true,signal:ctl?ctl.signal:undefined})
+        .then(function(){finish(true);}).catch(function(){finish(false);});
+    }
+    function joinWaitlist(reason,cb,limit){
+      /* `website` is the Zap's spam trap and is always empty from this page. SMS consent is not sent: Typeform recorded it.
+         lead_id lets the Zap drop a repeat of the same request. */
+      var p={lead_id:leadId,first_name:lead.first_name,email:lead.email,phone:lead.phone,stage:'waitlist',waitlist_reason:reason,
+        page_variant:PAGE_VARIANT,lp:'generic',website:''};
+      UTM.forEach(function(k){p[k]=lead.utm[k];});
+      post(WAITLIST_ENDPOINT,p,function(ok){if(ok)track('waitlist_join',{reason:reason});cb(ok);},limit);
+    }
+    function showErr(el){el.textContent=navigator.onLine===false?'You seem to be offline. Check your connection and try again.':'Something went wrong. Please try again.';el.classList.add('on');}
     moreBtn.addEventListener('click',function(){
-      if(moreBtn.disabled)return;
+      if(moreBtn.disabled||!lead)return;
       moreErr.classList.remove('on');moreBtn.disabled=true;moreBtn.setAttribute('aria-busy','true');
       joinWaitlist('no_time_fits',function(ok){
         moreBtn.disabled=false;moreBtn.removeAttribute('aria-busy');
@@ -1233,37 +1145,38 @@ section{position:relative}
     });
 
     /* ---------- calendar ---------- */
-    function calendlyLink(){
-      var q=new URLSearchParams({first_name:fn.value.trim(),email:em.value.trim(),a1:'+1'+digits(ph.value)});
-      UTM.slice(0,5).forEach(function(k){if(params.get(k))q.set(k,params.get(k));});
-      return CALENDLY_URL+'?'+q.toString();
+    /* Backup when the inline calendar fails: Calendly's popup (details go by message), or the plain link WITHOUT details. */
+    function calendlyBackup(){
+      if(window.Calendly&&window.Calendly.initPopupWidget){
+        try{window.Calendly.initPopupWidget({url:CALENDLY_URL+'?hide_gdpr_banner=1',prefill:{name:lead.first_name,firstName:lead.first_name,email:lead.email,customAnswers:{a1:lead.phone}}});return;}catch(err){}
+      }
+      window.location.href=CALENDLY_URL;
     }
-    var calOpts=null,calLoading=false,calAlive=false,calTimer=null,iframeNav=false;
-    /* Shown if Calendly cannot load. A button, not a link, so the lead's details never sit in a link address that tags can read. */
+    var calLoading=false,calAlive=false,calTimer=null,iframeNav=false;
+    /* Shown if Calendly cannot load. The lead's details never go into a link address. */
     function calendarFallback(hideWidget){
       if(hideWidget)liveBox.hidden=true;
       if(document.getElementById('cal-fb'))return;
       var b=document.createElement('button');b.type='button';b.id='cal-fb';b.className='btn cal-fb';b.textContent='Open the calendar';
-      b.addEventListener('click',function(){window.location.href=calendlyLink();});
+      b.addEventListener('click',calendlyBackup);
       liveBox.insertAdjacentElement('afterend',b);
     }
     function startCalendar(){
       if(!ON_LIVE_SITE){demoBox.hidden=false;return;}
-      var old=document.getElementById('cal-fb');if(old)old.parentNode.removeChild(old);
       liveBox.hidden=false;liveBox.innerHTML='';liveBox.style.height='700px';
-      var u=params.get('utm_source')?{utmSource:params.get('utm_source')||'',utmMedium:params.get('utm_medium')||'',utmCampaign:params.get('utm_campaign')||'',utmContent:params.get('utm_content')||'',utmTerm:params.get('utm_term')||''}:{};
-      calOpts={url:CALENDLY_URL+'?hide_gdpr_banner=1&hide_event_type_details=1&primary_color=2161ff',parentElement:liveBox,
-        prefill:{name:fn.value.trim(),firstName:fn.value.trim(),email:em.value.trim(),customAnswers:{a1:'+1'+digits(ph.value)}},utm:u};
-      /* If nothing is heard from Calendly in 8 seconds (slow network, blocked frame), offer the plain link as well. */
+      var u={utmSource:lead.utm.utm_source,utmMedium:lead.utm.utm_medium,utmCampaign:lead.utm.utm_campaign,utmContent:lead.utm.utm_content,utmTerm:lead.utm.utm_term};
+      var opts={url:CALENDLY_URL+'?hide_gdpr_banner=1&hide_event_type_details=1&primary_color=2161ff',parentElement:liveBox,
+        prefill:{name:lead.first_name,firstName:lead.first_name,email:lead.email,customAnswers:{a1:lead.phone}},utm:u};
+      /* If nothing is heard from Calendly in 8 seconds (slow network, blocked frame), offer a plain button as well. */
       calAlive=false;clearTimeout(calTimer);calTimer=setTimeout(function(){if(!calAlive)calendarFallback(false);},8000);
-      function run(){calLoading=false;try{liveBox.innerHTML='';window.Calendly.initInlineWidget(calOpts);}catch(err){calendarFallback(true);}}
+      function run(){calLoading=false;try{liveBox.innerHTML='';window.Calendly.initInlineWidget(opts);}catch(err){calendarFallback(true);}}
       if(window.Calendly&&window.Calendly.initInlineWidget)return run();
-      if(calLoading)return; /* the script is already on its way and will use the latest details */
+      if(calLoading)return;
       calLoading=true;
       var l=document.createElement('link');l.rel='stylesheet';l.href='https://assets.calendly.com/assets/external/widget.css';document.head.appendChild(l);
-      var s=document.createElement('script');s.src='https://assets.calendly.com/assets/external/widget.js';s.async=true;s.onload=run;s.onerror=function(){calLoading=false;calendarFallback(true);};document.head.appendChild(s);
+      var sc=document.createElement('script');sc.src='https://assets.calendly.com/assets/external/widget.js';sc.async=true;sc.onload=run;sc.onerror=function(){calLoading=false;calendarFallback(true);};document.head.appendChild(sc);
     }
-    /* Calendly tells the page what happens inside the calendar. */
+    /* Calendly tells the page when a time is picked and when a call is booked. It never says whether times are open. */
     window.addEventListener('message',function(e){
       if(!/^https:\/\/([a-z0-9-]+\.)?calendly\.com$/.test(e.origin))return;
       var d=e.data||{};
@@ -1281,7 +1194,7 @@ section{position:relative}
 
     /* Preview stand-in for the calendar (never shown on the live site). */
     var DAYS=[],TIMES=[['11:00 am','1:30 pm','4:00 pm'],['9:30 am','11:00 am','2:00 pm','3:30 pm','5:00 pm'],['10:00 am','12:30 pm','3:00 pm','4:30 pm']],cur=0,picked=null;
-    (function(){var d=new Date(),n=0;while(DAYS.length<3&&n<10){d=new Date(d.getTime()+864e5);n++;if(d.getDay()===0||d.getDay()===6)continue;DAYS.push(d);}})();
+    (function(){var d=new Date(),n=0,OFF=['12-24','12-25','12-31','1-1'];while(DAYS.length<3&&n<14){d=new Date(d.getTime()+864e5);n++;if(d.getDay()===0||d.getDay()===6||OFF.indexOf((d.getMonth()+1)+'-'+d.getDate())>-1)continue;DAYS.push(d);}})();
     var daysBox=document.getElementById('days'),slotsBox=document.getElementById('slots'),confirmBtn=document.getElementById('confirm');
     function renderSlots(){
       slotsBox.innerHTML='';picked=null;confirmBtn.disabled=true;
@@ -1311,8 +1224,8 @@ section{position:relative}
       track('booking_complete',{route:'booked'});go('booked');
     });
 
-    /* ---------- phones (720px and under): "Book a free call" opens the form full screen ---------- */
-    /* The card is made full screen where it sits. It is NOT moved in the page, so a calendar inside it never reloads. */
+    /* ---------- phones (720px and under): "Book a free call" opens the card full screen ---------- */
+    /* The card is made full screen where it sits. It is NOT moved in the page, so the Typeform and calendar inside it never reload. */
     var phone=window.matchMedia('(max-width:720px)'),sheetOn=false,sheetTrigger=null,grid=form.parentNode;
     var sheetX=document.getElementById('sheet-x'),pv=null;
     function setInert(on){
@@ -1365,7 +1278,6 @@ section{position:relative}
       }
     }
     sheetX.addEventListener('click',function(){closeSheet(false);});
-    /* Back button or back swipe closes the form and keeps the visitor on the page. */
     window.addEventListener('popstate',function(){closeSheet(true);});
     document.addEventListener('keydown',function(e){if(e.key==='Escape')closeSheet(false);});
     if(phone.addEventListener)phone.addEventListener('change',function(e){if(!e.matches)closeSheet(false,true);});
@@ -1379,28 +1291,29 @@ section{position:relative}
     /* ---------- preview switch: shows both calendar states. Never on the live site. ---------- */
     if(!ON_LIVE_SITE&&!CAPTURE){
       pv=document.createElement('div');pv.className='pv';pv.setAttribute('role','group');pv.setAttribute('aria-label','Preview: calendar state');
-      pv.innerHTML='<b>Preview</b><button type="button" data-o="1">Times open</button><button type="button" data-o="0">Fully booked</button>';
-      document.body.appendChild(pv);
-      var setPv=function(){pv.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',(b.dataset.o==='1')===demoOpen?'true':'false');});};
+      pv.innerHTML='<b>Preview:</b><button type="button" data-o="1">Times open</button><button type="button" data-o="0">Fully booked</button><button type="button" data-o="r">Start over</button>';
+      document.body.appendChild(pv);document.body.classList.add('has-pv');
+      var setPv=function(){pv.querySelectorAll('button[data-o="1"],button[data-o="0"]').forEach(function(b){b.setAttribute('aria-pressed',(b.dataset.o==='1')===demoOpen?'true':'false');});};
       setPv();
       pv.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){
+        if(b.dataset.o==='r'){location.reload();return;}
         demoOpen=b.dataset.o==='1';setPv();
-        if(form.dataset.state==='cal'&&!demoOpen){go('full',false);}
-        else if(form.dataset.state==='full'&&demoOpen){startCalendar();go('cal',false);}
+        /* jump straight to that state from any step, using the sample lead if none has come through yet */
+        if(!lead){lead={first_name:'Michael',email:'michael@example.com',phone:'+17035550142',utm:{}};showPhone();}
+        if(demoOpen){startCalendar();go('cal');}else{go('full');}
       });});
     }
 
-    /* ---------- capture helper: ?capture&state=q2 (screenshots only) ---------- */
-    var s=params.get('state');
-    if(s&&(CAPTURE||!ON_LIVE_SITE)&&(s==='q3err'||form.querySelector('.step[data-step="'+s.replace(/[^a-z0-9]/g,'')+'"]'))){
-      fn.value='Michael';em.value='michael@example.com';ph.value='(703) 555-0142';st.value='Virginia';showPhone();
-      if(s==='q3err'){em.value='michael@';ph.value='';go('q3','init');valid();}
-      else{if(s==='cal')startCalendar();go(s,'init');}
+    /* ---------- capture helper: ?capture&state=cal (screenshots only, never on the live site) ---------- */
+    var st=params.get('state');
+    if(st&&!ON_LIVE_SITE&&form.querySelector('.step[data-step="'+st.replace(/[^a-z]/g,'')+'"]')){
+      lead={first_name:'Michael',email:'michael@example.com',phone:'+17035550142',utm:{}};showPhone();
+      if(st==='cal')startCalendar();
+      go(st,'init');
       if(params.has('sheet'))openSheet(null);
       else if(params.has('scrollbook'))book.scrollIntoView();
     }
   })();
-
   if(params.get('scene')==='chaos'){
     var W=stage.offsetWidth,sc=[[.16,.03,-7],[.24,.05,5],[.09,.08,-4],[.20,-.02,8],[-.18,.07,6],[-.10,.02,-8],[-.22,.03,4],[-.13,.06,-6]];
     tiles.forEach(function(t,i){t.style.transform='translate('+sc[i][0]*W+'px,'+sc[i][1]*W+'px) rotate('+sc[i][2]+'deg)';t.querySelector('.pain').style.opacity=1;t.querySelector('.fix').style.opacity=0;t.querySelector('.tick').style.opacity=0;});
