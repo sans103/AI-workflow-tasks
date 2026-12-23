@@ -363,8 +363,11 @@ html{scroll-padding-top:var(--hdr-h)}
 /* ---------- 1. hero: the words sit between the sky and the hill ---------- */
 .hero.ms{position:relative;isolation:isolate;overflow:hidden;padding:0;background:var(--ink)}
 .ms-sky,.ms-fg{position:absolute;left:0;width:100%;margin:0;pointer-events:none}
-.ms-sky{top:0;height:36vw;z-index:-3;background:#1646D6}
+.ms-sky{top:0;height:30.5vw;z-index:-3;background:#1646D6}
 .ms-sky img{width:100%;height:100%;object-fit:cover;object-position:50% 0}
+/* both skies end in the page ink, and the hill cutouts fade out at the bottom (bake-photos.py): no layer has a hard
+   bottom edge, so no line can show where one stops (a faint blue line crossed the hero copy on a bright screen) */
+.ms-sky::after,.fin-sky::after{content:"";position:absolute;left:0;right:0;bottom:0;height:14%;background:linear-gradient(0deg,#07090D,rgba(7,9,13,0))}
 .ms-fg{top:-7.4vw;z-index:-1}
 .ms-fg img{width:100%;height:auto}
 .ms-words{position:absolute;left:0;right:0;top:5.4vw;z-index:-2;margin:0;padding:0 4.4vw;color:#fff;font-size:11.35vw;white-space:nowrap;will-change:transform}
@@ -452,7 +455,6 @@ html{scroll-padding-top:var(--hdr-h)}
 .read-lead > span > span{display:block}
 .read-lead .dim{color:#8D97A6;margin-bottom:.18em}
 .read-body{margin-top:32px;font-size:20px;line-height:1.5;color:var(--muted);max-width:44ch}
-.read-note{margin-top:20px;font-size:14px;line-height:1.5;color:var(--dim);max-width:44ch}
 .read-fig{margin:0}
 .lens{position:relative;aspect-ratio:4/5;overflow:hidden;background:#0B1020;touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;cursor:ew-resize;--x:50%}
 .lens img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
@@ -569,7 +571,6 @@ html{scroll-padding-top:var(--hdr-h)}
   .lens-wrap .lens-list .off{opacity:1;transform:none;color:#8D97A6}
   .lens-wrap .lens-list .off::before{background:#4A5361}
   .read-body{order:4}
-  .read-note{order:5}
   .lens-cap{padding:0 var(--gut);margin-top:16px}
   .read-body{margin-top:28px;font-size:18px}
 }
@@ -612,11 +613,11 @@ html{scroll-padding-top:var(--hdr-h)}
 .pr-q footer{margin-top:14px;font-size:14px;color:var(--fog-muted)}
 .pf-disc{margin-top:36px;font-size:14px;color:var(--fog-muted)}
 
-/* ---------- 6. team: a crew in sync ---------- */
+/* ---------- 6. team: one climber pulls the other up ---------- */
 .tm{position:relative;background:var(--ink);padding:112px 0;overflow:clip}
 .tm-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:72px;align-items:start}
 .tm-ph{margin:0;position:sticky;z-index:1;top:calc(var(--hdr-h) + 28px);height:min(calc(100vh - var(--hdr-h) - 56px),780px);overflow:hidden;background:#06090E}
-.tm-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 56%}
+.tm-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 28%}
 .tm-intro{margin-top:28px;font-size:20px;line-height:1.5;color:var(--muted);max-width:52ch}
 .tm-leads{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:28px 32px}
 .tm-leads li{display:grid;grid-template-columns:120px minmax(0,1fr);column-gap:18px;align-items:start}
@@ -659,7 +660,16 @@ html{scroll-padding-top:var(--hdr-h)}
 .bx::after{content:"";position:absolute;left:-100vw;right:-100vw;bottom:0;height:1px;background:var(--lane)}
 .bx h3{font-size:clamp(20px,1.75vw,26px);line-height:.94;color:var(--fog-ink)}
 .bx p{margin-top:14px;font-size:16px;line-height:1.45;color:var(--fog-text)}
-.bx-count{display:none}
+/* rail controls (phones): a counter and two plain square arrow buttons under each swipe rail. Shown by the script only where the rail scrolls */
+.rail-ctl{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:14px}
+.rail-ctl[hidden]{display:none}
+.rail-count{font-size:14px;font-weight:700;letter-spacing:.04em;color:var(--fog-muted);font-variant-numeric:tabular-nums}
+.rail-btns{display:flex;gap:8px}
+.rail-btn{width:44px;height:44px;display:grid;place-items:center;padding:0;border:1px solid rgba(7,9,13,.45);border-radius:0;background:none;color:var(--fog-ink);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.rail-btn:active{background:rgba(7,9,13,.1)}
+.rail-btn:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:0}
+.rail-btn .ic{width:20px;height:20px}
+.bn .rail-ctl{margin:14px var(--gut) 0}
 
 /* ---------- 9. what we manage: a word wall ---------- */
 .mg{position:relative;background:var(--ink);overflow:hidden;padding:104px 0 96px}
@@ -693,7 +703,7 @@ html{scroll-padding-top:var(--hdr-h)}
    No z-index and no isolation here: the phone form opens as a fixed full screen sheet and must stay above the header. */
 .book.fin{position:relative;padding:0 0 112px;background:var(--ink);border-top:0}
 .fin-sky,.fin-fg{position:absolute;left:0;width:100%;margin:0;pointer-events:none}
-.fin-sky{top:0;height:35vw;background:var(--fog)}
+.fin-sky{top:0;height:36vw;background:var(--fog)}
 .fin-sky img{width:100%;height:100%;object-fit:cover;object-position:50% 0}
 .fin-h{position:absolute;left:0;right:0;top:4.6vw;margin:0;padding:0 4.4vw;font-size:8.6vw;color:var(--fog-ink);white-space:nowrap}
 .fin-fg{top:-0.4vw}
@@ -758,9 +768,11 @@ html{scroll-padding-top:var(--hdr-h)}
   .pf-disc{margin-top:28px}
   .tm{padding:0 0 72px}
   .tm-grid{grid-template-columns:minmax(0,1fr)}
-  .tm-ph{position:relative;top:auto;height:auto;aspect-ratio:390 / 500;margin:0 calc(-1 * var(--gut))}
-  .tm-ph img{object-position:50% 40%}
-  .tm .sh{position:absolute;left:var(--gut);right:var(--gut);top:36px}
+  .tm-ph{position:relative;top:auto;height:auto;aspect-ratio:5300 / 4364;margin:0 calc(-1 * var(--gut))}
+  /* the heading sits on the open valley at the left, darkened so white type passes; the climbers stay clear at the right */
+  .tm-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,9,13,.9) 0%,rgba(7,9,13,.86) 49%,rgba(7,9,13,0) 68%),linear-gradient(0deg,#07090D 0%,rgba(7,9,13,0) 22%)}
+  .tm-ph img{object-position:50% 50%}
+  .tm .sh{position:absolute;z-index:2;left:var(--gut);top:28px;width:52%;font-size:6.8vw}
   .tm-intro{margin-top:36px;font-size:18px}
   .tm-leads{margin-top:32px;gap:20px}
   .roster{margin-top:36px}
@@ -785,7 +797,6 @@ html{scroll-padding-top:var(--hdr-h)}
   .bx li:nth-child(4n+1)::before{content:""}
   .bx li:last-child{flex-basis:calc(80% + var(--gut));padding-right:calc(22px + var(--gut))}
   .bx h3{font-size:7vw}
-  .bx-count:not(:empty){display:block;margin:14px var(--gut) 0;font-size:14px;font-weight:700;letter-spacing:.04em;color:var(--fog-muted);font-variant-numeric:tabular-nums}
   .mg{padding:0 0 72px}
   .mg-bg{position:relative;width:100%;height:84vw}
   .mg-bg img{object-position:50% 46%}
@@ -911,7 +922,6 @@ html{scroll-padding-top:var(--hdr-h)}
       <h2 id="coach-h">I already have a coach. Why would I need Rebel?</h2>
       <p class="read-lead disp"><span class="dim"><span>A coach</span> <span>reads your</span> <span>performance.</span></span> <span><span>Your Rebel</span> <span>team reads</span> <span>your body.</span></span></p>
       <p class="read-body">Your Rebel team looks at your labs, your recovery and your history, alongside your training. Your physician leads the plan and works with your coach, so everyone uses the same data.</p>
-      <p class="read-note">Example view. Beyond the base panel, your physician decides which tests fit your plan.</p>
     </div>
     <figure class="read-fig">
       <div class="lens-wrap">
@@ -959,11 +969,18 @@ html{scroll-padding-top:var(--hdr-h)}
       <blockquote class="pq rv"><p>"I won the RHA lottery when I ended up with the team. I could not have placed my care in better hands."</p><footer><b>Tori Bourguignon</b>, Rebel member</footer></blockquote>
       <blockquote class="pq rv"><p>"The communication, information, and somebody, a professional in each aspect, to decipher the data points and make a comprehensive executable plan is worth every penny."</p><footer><b>Steve Brudner</b>, Rebel member</footer></blockquote>
     </div>
-    <div class="pf-rail" role="region" aria-label="Member reviews" tabindex="0">
+    <div class="pf-rail" role="region" aria-label="Member reviews" tabindex="0" data-rail=".pr-q">
       <blockquote class="pr-q"><p>"I'd been tracking everything for years. Oura, CGM, quarterly labs. But no one was connecting the dots until Rebel."</p><footer><b>Derek N.</b>, CEO</footer></blockquote>
       <blockquote class="pr-q"><p>"Before discovering RHA, I felt uncertain about my overall health and unsure of the direction to take. But their platform, super-knowledgeable staff, and spot-on guidance brought to light the areas I needed to focus on... I can't recommend it enough."</p><footer><b>Brian F.</b>, Rebel member</footer></blockquote>
       <blockquote class="pr-q"><p>"My husband and I decided I'd be the guinea pig to try it for a year... Now, a year later, we still agree it's the best medical decision we've ever made."</p><footer><b>Marsha F.</b>, Rebel member</footer></blockquote>
       <blockquote class="pr-q"><p>"My family sees it, and my boys mirror it. They tell everyone how healthy they are because they exercise and eat like me. It has been family changing."</p><footer><b>Aaron S.</b>, Rebel member</footer></blockquote>
+    </div>
+    <div class="rail-ctl" data-rail-ctl hidden>
+      <p class="rail-count" aria-hidden="true" data-rail-count></p>
+      <div class="rail-btns">
+        <button class="rail-btn" type="button" data-rail-prev aria-label="Previous review"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M5 12l6 6" /> <path d="M5 12l6 -6" /> </svg></button>
+        <button class="rail-btn" type="button" data-rail-next aria-label="Next review"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
+      </div>
     </div>
     <p class="pf-disc">Results vary. Member and athlete stories are not a guarantee of specific outcomes.</p>
   </div>
@@ -971,7 +988,10 @@ html{scroll-padding-top:var(--hdr-h)}
 
 <section class="tm" aria-labelledby="team-h">
   <div class="wrap tm-grid">
-    <figure class="tm-ph"><img src="athlete-assets/crew-1800.webp" srcset="athlete-assets/crew-828.webp 828w, athlete-assets/crew-1280.webp 1280w, athlete-assets/crew-1800.webp 1800w" sizes="(max-width:720px) 100vw, (max-width:1248px) 40vw, 460px" alt="A rowing eight seen from above on dark water" width="1280" height="1651" loading="lazy" decoding="async"></figure>
+    <figure class="tm-ph"><picture>
+      <source media="(max-width:720px)" srcset="athlete-assets/duo-p-828.webp 828w, athlete-assets/duo-p-1170.webp 1170w" sizes="100vw" width="828" height="682">
+      <img src="athlete-assets/duo-d-960.webp" srcset="athlete-assets/duo-d-640.webp 640w, athlete-assets/duo-d-960.webp 960w, athlete-assets/duo-d-1400.webp 1400w" sizes="(max-width:1248px) 40vw, 460px" alt="Two climbers on a rock face, one pulling the other up" width="960" height="1643" loading="lazy" decoding="async">
+    </picture></figure>
     <div class="tm-body">
       <h2 id="team-h" class="sh disp"><span>Meet the medical</span> <span>team built</span> <span>around you</span></h2>
       <p class="tm-intro">Classical training, current perspectives. Our doctors are board-certified and trained in traditional medicine, and they focus on longevity and performance, not just sick care. Everyone on your team works from the same data and the same plan.</p>
@@ -1010,7 +1030,7 @@ html{scroll-padding-top:var(--hdr-h)}
     <h2 id="bens-h" class="sh long disp"><span>The benefits of having</span> <span>a full health team</span> <span>managing your health</span></h2>
   </div>
   <figure class="bn-ph"><img src="athlete-assets/grip-2400.webp" srcset="athlete-assets/grip-828.webp 828w, athlete-assets/grip-1440.webp 1440w, athlete-assets/grip-2400.webp 2400w" sizes="100vw" alt="An athlete chalking his hands over a loaded barbell in a gym" width="1440" height="605" loading="lazy" decoding="async"></figure>
-  <div class="bn-rail" role="region" aria-label="The eight benefits" tabindex="0" data-rail>
+  <div class="bn-rail" role="region" aria-label="The eight benefits" tabindex="0" data-rail="li">
     <ul class="bx">
       <li><h3 class="disp">One personalized plan for your health</h3><p>A coordinated care and optimization plan, designed together by your physician, dietitian and strength coach.</p></li>
       <li><h3 class="disp">Biometrics tracked directly by your health team</h3><p>Your team reads your lab work, wearables and training data side by side to track your progress.</p></li>
@@ -1022,7 +1042,13 @@ html{scroll-padding-top:var(--hdr-h)}
       <li><h3 class="disp">Ongoing coaching</h3><p>Continuous coaching on fitness, nutrition, supplements and more. We don't sell supplements, so the advice stays honest.</p></li>
     </ul>
   </div>
-  <p class="bx-count" aria-hidden="true" data-rail-count></p>
+  <div class="rail-ctl" data-rail-ctl hidden>
+      <p class="rail-count" aria-hidden="true" data-rail-count></p>
+      <div class="rail-btns">
+        <button class="rail-btn" type="button" data-rail-prev aria-label="Previous benefit"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M5 12l6 6" /> <path d="M5 12l6 -6" /> </svg></button>
+        <button class="rail-btn" type="button" data-rail-next aria-label="Next benefit"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
+      </div>
+    </div>
 </section>
 
 <section class="mg" aria-labelledby="manage-h">
@@ -1374,20 +1400,41 @@ html{scroll-padding-top:var(--hdr-h)}
     }
   }
 
-  /* ---------- benefits rail (phones): a quiet counter follows the swipe. The rail itself is plain overflow scrolling ---------- */
-  var rail=document.querySelector('[data-rail]'),railCount=document.querySelector('[data-rail-count]');
-  if(rail&&railCount){
-    var panels=rail.querySelectorAll('li');
-    var count=function(){
-      if(!/auto|scroll/.test(getComputedStyle(rail).overflowX)){railCount.textContent='';return;}   /* only where the panels are a swipe rail */
-      var w=panels[1].offsetLeft-panels[0].offsetLeft,i=Math.max(1,Math.min(panels.length,Math.round(rail.scrollLeft/w)+1));
-      if(rail.scrollLeft+rail.clientWidth>=rail.scrollWidth-4)i=panels.length;
-      railCount.textContent=i+' / '+panels.length;
-    };
-    count();
-    rail.addEventListener('scroll',rafOnce(count),{passive:true});
-    window.addEventListener('resize',rafOnce(count));
-  }
+  /* ---------- swipe rails (phones): reviews and benefits. Plain overflow scrolling with scroll snap; the script adds a
+     counter, two arrow buttons and a slow auto advance. The rail is moved with its own scrollTo, never scrollIntoView,
+     so the page never moves. Auto advance runs only while the rail is on screen, waits during hover, focus and touch,
+     and stops for good once the visitor swipes, scrolls it or presses an arrow. Off with reduced motion. ---------- */
+  [].forEach.call(document.querySelectorAll('[data-rail]'),function(rail){
+    var ctl=rail.nextElementSibling,counter=ctl.querySelector('[data-rail-count]'),panels=rail.querySelectorAll(rail.getAttribute('data-rail')),n=panels.length;
+    var done=false,seen=false,hold=0,timer=0;
+    var isRail=function(){return /auto|scroll/.test(getComputedStyle(rail).overflowX)&&rail.scrollWidth>rail.clientWidth+4;};
+    var stepW=function(){return panels[1].offsetLeft-panels[0].offsetLeft;};
+    var index=function(){return rail.scrollLeft+rail.clientWidth>=rail.scrollWidth-4&&rail.scrollLeft>4?n-1:Math.max(0,Math.min(n-1,Math.round(rail.scrollLeft/stepW())));};
+    var go=function(i,smooth){rail.scrollTo({left:i*stepW(),behavior:smooth&&!reduce?'smooth':'auto'});};
+    var show=function(){var on=isRail();ctl.hidden=!on;if(on)counter.textContent=(index()+1)+' / '+n;};
+    var stop=function(){done=true;if(timer){clearInterval(timer);timer=0;}};
+    ctl.querySelector('[data-rail-prev]').addEventListener('click',function(){stop();go((index()+n-1)%n,true);track('rail_arrow',{rail:rail.className.split(' ')[0],direction:'previous'});});
+    ctl.querySelector('[data-rail-next]').addEventListener('click',function(){stop();go((index()+1)%n,true);track('rail_arrow',{rail:rail.className.split(' ')[0],direction:'next'});});
+    rail.addEventListener('scroll',rafOnce(show),{passive:true});
+    window.addEventListener('resize',rafOnce(show));
+    window.addEventListener('load',show);
+    show();
+    /* the visitor takes over: a swipe, a wheel or trackpad scroll, or the arrow keys on the focused rail */
+    ['touchmove','wheel'].forEach(function(ev){rail.addEventListener(ev,stop,{passive:true});});
+    rail.addEventListener('keydown',function(e){if(/^Arrow|^Home$|^End$/.test(e.key))stop();});
+    if(!reduce&&!CAPTURE&&'IntersectionObserver' in window){
+      [rail,ctl].forEach(function(el){
+        el.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse')hold++;});
+        el.addEventListener('pointerleave',function(e){if(e.pointerType==='mouse')hold=Math.max(0,hold-1);});
+        el.addEventListener('focusin',function(){hold++;});
+        el.addEventListener('focusout',function(){hold=Math.max(0,hold-1);});
+      });
+      rail.addEventListener('touchstart',function(){hold++;},{passive:true});
+      ['touchend','touchcancel'].forEach(function(ev){rail.addEventListener(ev,function(){hold=Math.max(0,hold-1);},{passive:true});});
+      new IntersectionObserver(function(es){seen=es[0].isIntersecting;},{threshold:.6}).observe(rail);
+      timer=setInterval(function(){if(!done&&seen&&!hold&&!document.hidden&&isRail())go((index()+1)%n,true);},5000);
+    }
+  });
 
   /* ---------- coach lens: drag the divider. Works with a finger (sideways drags only, so the page still scrolls),
      a mouse, and the keyboard (a hidden range input). Labels show on the side of the divider they belong to. ---------- */
