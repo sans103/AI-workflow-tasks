@@ -1,0 +1,1841 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rebel Health Alliance: your own health team, for the athlete who refuses to fade</title>
+<meta name="description" content="A physician-led team of doctors, dietitians and strength coaches builds one protocol around you and your training. Book a free call with our team.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/webp" href="rha-og-social.webp">
+
+<script>window.dataLayer=window.dataLayer||[];</script>
+
+
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-01M4K9J6NX');
+</script>
+
+<style>
+:root{
+  --ink:#07090D; --ink-2:#0D1117; --ink-3:#141A23; --line:rgba(255,255,255,.10); --line-2:rgba(255,255,255,.18);
+  --text:#F3F5F8; --muted:#AAB3C0; --dim:#8892A1;
+  --blue:#2161FF; --blue-hi:#3B74FF; --blue-soft:#7FA3FF; --blue-wash:rgba(33,97,255,.14);
+  --ok:#5BD49A; --err:#FF8A8A;
+  --r-s:8px; --r-m:12px; --r-l:16px;
+  --ease-out:cubic-bezier(.23,1,.32,1); --ease-io:cubic-bezier(.77,0,.175,1);
+  --font:"Helvetica Neue",Helvetica,Arial,sans-serif;
+  --wrap:1200px; --gut:24px;
+  --z-sticky:20; --z-modal:40;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:80px}
+html{overflow-x:clip}
+body{margin:0;background:var(--ink);color:var(--text);font-family:var(--font);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+h1,h2,h3{margin:0;font-weight:700;letter-spacing:-.03em;line-height:1.04;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+.ic{width:20px;height:20px;flex:none;display:inline-block;vertical-align:middle}
+
+.h2{font-size:clamp(32px,4.2vw,56px)}
+.lede{font-size:20px;color:var(--muted);max-width:56ch}
+
+section{position:relative}
+.sec{padding:96px 0}
+
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:0 28px;border-radius:var(--r-m);border:0;background:var(--blue);color:#fff;font-weight:700;font-size:18px;text-decoration:none;cursor:pointer;transition:background-color .16s var(--ease-out),transform .12s var(--ease-out)}
+@media (hover:hover){.btn:hover{background:var(--blue-hi)}}
+.btn:active{transform:scale(.98)}
+.btn .ic{transition:transform .2s var(--ease-out)}
+@media (hover:hover){.btn:hover .ic{transform:translateX(3px)}}
+.btn-ghost{background:transparent;border:1px solid var(--line-2);color:var(--text)}
+@media (hover:hover){.btn-ghost:hover{background:rgba(255,255,255,.06)}}
+.btn-sm{min-height:44px;padding:0 18px;font-size:16px}
+:focus-visible{outline:2px solid var(--blue-soft);outline-offset:3px;border-radius:6px}
+
+.hdr{position:sticky;top:0;z-index:var(--z-sticky);background:rgba(7,9,13,.82);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:block;width:216px}
+.logo svg{display:block;width:100%;height:auto}
+.hdr-right{display:flex;align-items:center;gap:20px}
+.hdr-note{font-size:14px;color:var(--muted)}
+
+.hero{padding:72px 0 64px;overflow:hidden}
+
+.hero h1{font-size:clamp(40px,4.6vw,64px)}
+.hero h1 em{font-style:normal;color:var(--blue-soft)}
+.hero .sub{margin-top:24px;font-size:20px;color:var(--muted);max-width:40ch}
+.hero-cta{margin-top:36px;display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.micro{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px;color:var(--muted)}
+.micro span{display:inline-flex;align-items:center;gap:6px}
+.micro .ic{width:16px;height:16px;color:var(--blue-soft)}
+.led{margin-top:24px;padding-top:20px;border-top:1px solid var(--line);font-size:16px;color:var(--muted);max-width:52ch}
+.led b{color:var(--text)}
+
+@keyframes blink{0%,80%,100%{opacity:.25}40%{opacity:1}}
+
+.stars{display:inline-flex;gap:2px;color:var(--blue-soft)}
+.stars svg{width:16px;height:16px;fill:currentColor;stroke:none}
+
+.q{font-size:24px;line-height:1.3;letter-spacing:-.015em;color:var(--text)}
+.q::before{content:"\201C"}.q::after{content:"\201D"}
+
+.q1{grid-column:1/8}.q2{grid-column:8/13;align-self:end}.q3{grid-column:2/7}
+
+.stage{position:relative;margin-top:40px;display:grid;grid-template-columns:1fr minmax(260px,320px) 1fr;gap:20px 56px;align-items:center}
+
+.split{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line-2);border-radius:var(--r-l);overflow:hidden;margin-top:48px}
+.split > div{padding:40px}
+.split > div + div{background:var(--blue);color:#fff}
+.split h3{font-size:28px;letter-spacing:-.02em;margin-bottom:24px}
+.split ul{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.split li{display:flex;gap:12px;font-size:18px;line-height:1.45}
+.split li .ic{margin-top:3px;color:var(--blue-soft)}
+.split > div + div li .ic{color:#fff}
+
+.tier-note{font-size:16px;color:var(--muted);margin-top:24px;max-width:70ch}
+
+.rail{position:absolute;left:0;right:0;top:9px;height:2px;background:var(--line-2)}
+.rail i{position:absolute;inset:0;background:var(--blue);transform-origin:left;transform:scaleX(1)}
+.js .rail i{transform:scaleX(0)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:24px;position:relative}
+.steps li{padding-top:36px;position:relative}
+.steps li::before{content:"";position:absolute;top:2px;left:0;width:16px;height:16px;border-radius:50%;background:var(--ink);border:2px solid var(--blue)}
+.steps .when{font-size:14px;font-weight:700;color:var(--blue-soft)}
+.steps h3{font-size:20px;letter-spacing:-.01em;margin-top:8px;line-height:1.15}
+.steps p{font-size:16px;color:var(--muted);margin-top:8px}
+
+.counter{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:48px;border:1px solid var(--line-2);border-radius:var(--r-l);overflow:hidden}
+
+.price{display:grid;grid-template-columns:1fr;gap:24px;margin-top:48px}
+#price .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+#price .price{margin-top:0}
+
+.fine-print{margin-top:16px;font-size:14px;color:var(--dim)}
+.side{display:grid;gap:24px;align-content:start}
+.side > div{border:1px solid var(--line);border-radius:var(--r-l);padding:28px;background:var(--ink-2)}
+.side h3{font-size:20px;letter-spacing:-.01em}
+.side p{font-size:16px;color:var(--muted);margin-top:8px}
+.side .btn{margin-top:20px}
+.copied{font-size:14px;color:var(--ok);margin-left:12px;opacity:0;transition:opacity .2s}
+.copied.on{opacity:1}
+
+.book{background:linear-gradient(180deg,var(--ink) 0%,#0B1222 100%);border-top:1px solid var(--line)}
+.book-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+.expect{list-style:none;margin:32px 0 0;padding:0;display:grid;gap:20px}
+.expect li{display:grid;grid-template-columns:40px 1fr;gap:16px}
+.expect .ic{width:40px;height:40px;padding:9px;border-radius:50%;background:var(--blue-wash);color:var(--blue-soft)}
+.expect b{display:block;font-size:18px}
+.expect span{font-size:16px;color:var(--muted)}
+
+.form{position:relative;background:#0F141C;border:1px solid var(--line-2);border-radius:var(--r-l);padding:32px;box-shadow:0 32px 64px rgba(0,0,0,.35);min-height:560px}
+.prog{display:flex;align-items:center;justify-content:space-between;font-size:14px;color:var(--muted);margin-bottom:12px}
+.bar{height:4px;border-radius:2px;background:var(--line);overflow:hidden;margin-bottom:28px}
+.bar i{display:block;height:100%;background:var(--blue);width:33%;transition:width .3s var(--ease-out)}
+.back[hidden]{display:none}
+.back{display:inline-flex;align-items:center;gap:6px;background:none;border:0;color:var(--muted);font-size:14px;cursor:pointer;min-height:44px;padding:0}
+.step{display:none}
+.step.on{display:block;animation:stepin .28s var(--ease-out)}
+@keyframes stepin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.step h3{font-size:26px;letter-spacing:-.02em;line-height:1.15}
+.step .help{font-size:16px;color:var(--muted);margin-top:8px}
+.opts{display:grid;gap:12px;margin-top:24px}
+.opt{position:relative;text-align:left;min-height:60px;padding:16px 52px 16px 18px;border-radius:var(--r-m);border:1px solid var(--line-2);background:var(--ink-2);font-size:18px;line-height:1.35;cursor:pointer;transition:border-color .15s var(--ease-out),background-color .15s var(--ease-out)}
+@media (hover:hover){.opt:hover{border-color:rgba(127,163,255,.7)}}
+.opt .ic{position:absolute;right:18px;top:50%;margin-top:-10px;color:var(--blue-soft);opacity:0;transition:opacity .15s}
+.opt.sel .ic{opacity:1}
+@media (hover:hover){.opt:hover .ic{opacity:1}}
+.opt.sel{border-color:var(--blue);background:rgba(33,97,255,.14)}
+.opt small{display:block;font-size:14px;color:var(--muted);margin-top:2px}
+.pricebox{margin-top:20px;display:flex;align-items:baseline;gap:10px;padding:16px 18px;border-radius:var(--r-m);background:rgba(255,255,255,.04);border:1px solid var(--line)}
+.pricebox b{font-size:28px;letter-spacing:-.02em}
+.pricebox span{font-size:14px;color:var(--muted)}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field.full{grid-column:1/-1}
+.field label{font-size:14px;font-weight:700}
+.field input,.field select{min-height:52px;border-radius:var(--r-s);border:1px solid var(--line-2);background:var(--ink);padding:0 14px;font-size:18px;outline:none;transition:border-color .15s}
+.field input:focus,.field select:focus{border-color:var(--blue-soft)}
+.field .hint{font-size:14px;color:var(--dim)}
+.field.bad input{border-color:var(--err)}
+.field .errm{display:none;font-size:14px;color:var(--err)}
+.field.bad .errm{display:block}
+.field.bad .hint{display:none}
+.consent{display:flex;gap:12px;align-items:flex-start;margin-top:18px;font-size:14px;line-height:1.45;color:var(--muted)}
+.consent input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--blue);flex:none}
+.form .btn{width:100%;margin-top:24px}
+.privacy{display:flex;align-items:center;gap:8px;justify-content:center;margin-top:14px;font-size:14px;color:var(--dim)}
+.privacy .ic{width:14px;height:14px}
+.days{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:20px;padding:4px;border-radius:var(--r-m);background:var(--ink)}
+.day{min-height:52px;border-radius:var(--r-s);border:0;background:transparent;cursor:pointer;font-size:16px;color:var(--muted)}
+.day b{display:block;color:var(--text);font-size:16px}
+.day.on{background:var(--ink-3);box-shadow:inset 0 0 0 1px var(--line-2)}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.slotb{min-height:48px;border-radius:var(--r-s);border:1px solid rgba(127,163,255,.45);background:transparent;color:var(--blue-soft);font-weight:700;font-size:16px;cursor:pointer;transition:background-color .15s}
+@media (hover:hover){.slotb:hover{background:rgba(33,97,255,.12)}}
+.slotb.sel{background:var(--blue);border-color:var(--blue);color:#fff}
+.tz{margin-top:14px;font-size:14px;color:var(--dim)}
+.state-ico{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--blue-wash);color:var(--blue-soft);margin-bottom:20px}
+.state-ico .ic{width:28px;height:28px}
+.next{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:14px}
+.next li{display:flex;gap:12px;font-size:16px;line-height:1.45}
+.next .ic{color:var(--blue-soft);margin-top:2px}
+.booked-card{margin-top:20px;padding:18px;border-radius:var(--r-m);background:rgba(33,97,255,.12);border:1px solid rgba(127,163,255,.4)}
+.booked-card b{font-size:20px;display:block}
+.booked-card span{font-size:14px;color:var(--muted)}
+.form{--ink:#F4F6F9;--ink-2:#FFFFFF;--ink-3:#FFFFFF;--line:rgba(7,9,13,.10);--line-2:rgba(7,9,13,.45);--text:#07090D;--muted:#4A5361;--dim:#5E6775;--blue-soft:#2161FF;--err:#C62828;--blue-wash:rgba(33,97,255,.10);background:#FFFFFF;color:var(--text);border-color:#FFFFFF;min-height:0;box-shadow:0 0 0 1px rgba(255,255,255,.06),0 24px 60px rgba(33,97,255,.12)}
+.form .opt,.form input,.form select,.form .back{color:var(--text)}
+.form .back{color:var(--muted)}
+.form input,.form select{background:#FFFFFF}
+.form .field select{height:52px;-webkit-appearance:none;appearance:none;padding-right:44px;background:#FFFFFF url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2307090D' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6l6-6'/%3E%3C/svg%3E") no-repeat right 14px center / 18px 18px}
+.form .opt.sel{background:rgba(33,97,255,.08)}
+@media (hover:hover){.form .opt:hover{border-color:#2161FF}}
+.form .opt{padding-left:58px}
+.form .opt::before{content:"";position:absolute;left:20px;top:50%;width:22px;height:22px;margin-top:-11px;box-sizing:border-box;border-radius:50%;border:2px solid rgba(7,9,13,.45);background:#FFFFFF;transition:border-color .15s var(--ease-out),border-width .15s var(--ease-out)}
+@media (hover:hover){.form .opt:hover::before{border-color:#2161FF}}
+.form .opt.sel::before{border:7px solid #2161FF}
+.form .field input:focus,.form .field select:focus{border-color:#2161FF;box-shadow:0 0 0 3px rgba(33,97,255,.25)}
+@media (hover:hover){.form .slotb:hover{background:rgba(33,97,255,.08)}}
+.form .slotb.sel{color:#FFFFFF}
+.form .btn-ghost{color:var(--text);border-color:var(--line-2)}
+.linkbtn{display:inline-flex;align-items:center;background:none;border:0;padding:0;color:var(--blue-soft);font-weight:700;cursor:pointer;text-decoration:underline;text-underline-offset:3px;font-size:16px;min-height:44px}
+
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px}
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;font-size:20px;font-weight:700;letter-spacing:-.01em;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .ic{transition:transform .2s var(--ease-out);color:var(--blue-soft)}
+.faq details[open] summary .ic{transform:rotate(180deg)}
+.faq details p{padding:0 0 24px;font-size:18px;color:var(--muted);max-width:62ch}
+.faq details .btn{margin:-8px 0 24px}
+.faq details .copied{margin-left:12px}
+
+.foot{padding:48px 0 120px;border-top:1px solid var(--line);font-size:14px;line-height:1.6;color:var(--dim)}
+.foot .wrap{display:grid;gap:16px}
+.foot .logo{width:180px;opacity:.9}
+.foot a{color:var(--muted)}
+
+.mcta{position:fixed;left:0;right:0;bottom:0;z-index:var(--z-sticky);padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(7,9,13,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);display:none;transform:translateY(110%);transition:transform .3s var(--ease-out)}
+.mcta.on{transform:none}
+.mcta .btn{width:100%}
+.mcta p{text-align:center;font-size:14px;color:var(--muted);margin-top:6px}
+
+.rv{opacity:1}
+
+@media (max-width:1024px){
+  
+  
+  
+  .stage{grid-template-columns:1fr 1fr;gap:16px}
+  
+  .faq-grid,.book-grid{grid-template-columns:1fr;gap:40px}
+  
+  
+  
+  .steps{grid-template-columns:1fr;gap:0}
+  .rail{left:7px;right:auto;top:0;bottom:0;width:2px;height:auto}
+  .rail i{transform-origin:top}
+  .steps li{padding:0 0 32px 40px}
+  .steps li::before{top:4px}
+  .price,.counter,.split{grid-template-columns:1fr}
+  #price .wrap{grid-template-columns:1fr;gap:0}
+  #price .price{margin-top:48px}
+  
+  
+  
+  
+}
+@media (max-width:720px){
+  :root{--gut:16px}
+  body{font-size:16px}
+  .sec{padding:72px 0}
+  .hdr .wrap{height:64px}
+  .logo{width:168px}
+  .hdr-note{display:none}
+  .hdr .btn{min-height:44px;padding:0 14px;font-size:16px}
+  .hdr .btn .ic{display:none}
+  .hero{padding:40px 0 48px}
+  .hero .sub,.lede{font-size:18px}
+  .hero-cta .btn{width:100%}
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  .stage{grid-template-columns:1fr;gap:12px}
+  
+  
+  
+  .split > div{padding:24px}
+  
+  
+  
+  
+  
+  
+  
+  
+  .form{padding:20px;min-height:0}
+  .fields{grid-template-columns:1fr}
+  .slots{grid-template-columns:repeat(2,1fr)}
+  .mcta{display:block}
+  
+}
+/* ===== Inline calendar version: form steps on the page, calendar in the same card ===== */
+.field.bad select{border-color:var(--err)}
+.form .field.bad input:focus,.form .field.bad select:focus{border-color:var(--err);box-shadow:0 0 0 3px rgba(198,40,40,.20)}
+.back[disabled]{opacity:.5;cursor:default}
+.cal-fb{margin-top:16px}
+.sms{border:0;margin:20px 0 0;padding:16px 0 0;border-top:1px solid var(--line);min-width:0}
+.sms legend{padding:0;font-size:14px;font-weight:700;float:left;width:100%}
+.sms-copy{clear:both;padding-top:6px;font-size:12px;line-height:1.45;color:var(--muted)}
+.sms-copy a{color:var(--muted);text-decoration:underline;text-underline-offset:2px;padding:14px 0}
+.sms .consent{margin-top:4px;min-height:44px;align-items:center;font-size:16px;color:var(--text);cursor:pointer}
+.sms .consent input{margin:0}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form-err{display:none;margin-top:12px;font-size:14px;color:var(--err);text-align:center}
+.form-err.on{display:block}
+.form .btn[disabled]{opacity:.5;cursor:default}
+.form .btn[aria-busy="true"]{opacity:.7;cursor:progress}
+.days.d3{grid-template-columns:repeat(3,1fr)}
+.pv-note{margin-top:16px;padding:10px 12px;border-radius:var(--r-s);background:var(--ink);font-size:14px;line-height:1.45;color:var(--muted)}
+.cal-live{margin:16px -16px 0;min-height:680px}
+.cal-live iframe{display:block;width:100%;border:0}
+.more{margin-top:20px;padding-top:12px;border-top:1px solid var(--line);font-size:14px;color:var(--dim);text-align:center}
+.linkbtn.sm,.more .linkbtn{font-size:14px;font-weight:400;color:var(--muted)}
+@media (hover:hover){.more .linkbtn:hover,.linkbtn.sm:hover{color:var(--text)}}
+.next .linkbtn.sm{display:inline;min-height:0;font-size:16px;padding:0;position:relative}
+.next .linkbtn.sm::after{content:"";position:absolute;left:0;right:0;top:-12px;bottom:-12px}
+.privacy .linkbtn.sm{margin-left:-4px}
+.step .help + .help{margin-top:12px}
+.step a.inl{color:var(--blue-soft);text-decoration:underline;text-underline-offset:3px}
+.step[data-step="notready"] .btn{margin-top:24px}
+.step h3:focus{outline:none}
+.sheet-x{position:absolute;top:8px;right:8px;width:44px;height:44px;display:grid;place-items:center;border:0;border-radius:50%;background:transparent;color:var(--text);cursor:pointer}
+.sheet-x[hidden]{display:none}
+.sheet-x .ic{width:24px;height:24px}
+.form.sheet-on::before{content:"";position:fixed;top:0;left:0;right:0;height:56px;background:#FFFFFF;z-index:1;box-shadow:0 1px 0 rgba(7,9,13,.10)}
+.form.sheet-on .sheet-x{position:fixed;z-index:2}
+.form.sheet-on{position:fixed;inset:0;z-index:var(--z-modal);margin:0;border:0;border-radius:0;box-shadow:none;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:60px 20px calc(24px + env(safe-area-inset-bottom))}
+.form.sheet-on[data-state="cal"]{padding-top:80px}
+.pv{position:fixed;left:16px;bottom:16px;z-index:60;display:flex;align-items:center;gap:4px;padding:4px 4px 4px 14px;border-radius:999px;background:#FFFFFF;color:#07090D;font-size:14px;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.pv b{margin-right:6px}
+.pv button{min-height:44px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:#4A5361;font:inherit;cursor:pointer}
+.pv button[aria-pressed="true"]{background:#2161FF;color:#FFFFFF;font-weight:700}
+@media (max-width:720px){
+  .days.d3 .day{font-size:14px}
+  .sms-copy{font-size:14px;line-height:1.5}
+  .cal-live{margin:16px -12px 0}
+  .pv{left:8px;bottom:104px}
+  .sheet-open .pv{top:6px;bottom:auto;left:6px;padding-left:4px;box-shadow:none;border:1px solid rgba(7,9,13,.16)}
+  .sheet-open .pv b{display:none}
+  .sheet-open .pv button{padding:0 12px}
+}
+
+/* ================= athlete-v3: "More seasons" ================= */
+@font-face{font-family:"RHA Caps";src:url("data:font/woff2;base64,d09GMgABAAAAABFEAA4AAAAAKSAAABDwAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbo3YcKgZgAEwRCAqiGJlQATYCJAOCFguBDgAEIAWDaAcgG1EjsxERbBwAiJypBP+HBDquF19EODE22tFIW3BmSBu0D+QgNzw3fS3onToZC6bw9Iv3neXfa45LIySZJSjG2t69a9T2pRgmlYQ3SIkhBnLFf57f5p97H1EqmNiIUeifmAuMxEQHBmJULspMVoEuunTFquJr/855Bbrk9SdlctNjPSO2aDOlwCLF/1/gEYiHpWxI4hRxmO/6m6/dEMlnl3BsAfz70o0HtjhOkuTLSTL5MklOkkkymUwmkydPDrQ1Y94Expkqp5cG+NdsWAuA/zdX2swRFVACu1ZIdlUVssZMZnLJ/PzbnTvO7Pa9HlAuJdwtHcKW1aoKiw6BZbU7IftqDdvmy/v0bGQDS0xirfN3g21jqf773MEopRGzGNPUcvR5L0gATQASggT1twPqrAjhg+AIGWi+pleVgCYS4LxxgJfsihKgAVEOJ8Hg18QopEC8kICJAo3YhD24gIDGaBzyR2WoHS1G912SW2Er7I1luAYPYhXegy8DMUBCRcfExqFDlx59BrgMGTFnwZItF0LWdvf0FcpQuVVbo9CmDpFNWVcsoFNHOblrPdF0r1xoUhQYcY8aRIRnvLBmbizxGnNk4kSI+SwKnLQoIYImZCOLmHqbfA8csigjcuTqruiLoM90PgZUUBpKEVI1PUcdUOKiLVpWK1bckIkyoYGHCzUWAcewyn6GC35w6KiPQqawYCwUWdZUU63s8LFbYM2W/KKEzw/J3iw5N4sOnYEMXpS2/XhMmSpeSdTCYgH31HueggrXAGkMQSoWBYqKUvhrIdZQ3X7ScNU4MDnEKrnTkvaWBA8kQENlgg6aArCyc1ekw4jQkknljCjNGTc9UpotQNZxi1B6tsJQl4ykiidK1LV+b9wV8eF7erm5oGdj1RzdIIbQINrIyMmYtKDqDoogqG8jzdgQlWDg+K26H0+icAg8Jx6D+hzUhbsVpE3/8NsxBECg6cPue4exPXEhS6GBGy1Dp0wnclcaChsq617pZAmQvMpl7YZmuAPJreFSO6w/WjXDirKY1gZ13cCUOyMxqyjV3/KcBLj6lnolACrFt+0BQXvmgSR540w78vmF9slRsUZH6D8mydD2L1saZ8wkkurK6l5SzYD6TC+h7BNqBWLFl7xdY4J1nHndWZQ/BBi1WWwsBUXL4WzYmZLa9Pw2B9JsmumTdYXnz1ilnhYoZmUoeu52V64DnudBu7Byjywvxq6NXznETZwUr+xFXEs6GVJzKgdUQM+XYog0cb5M5bgWnXfVyIWtQA9fHgRq1oK7gDzEamSasx8TmclFr34GL6MiLOW7iyu0fCoT8UQcbL/voVsOBDUGhb3Jn3zgKRQQOyaNeJrZSLfMzA8SrlFZRb+JgX1vug+jFgRJjZZ/1fA8DBRB+MTG8RsKkAd1d1D6Sn8iErok2HT4wWtltacHZjoT57JVKqc6gAfQhJL9VGHdV3VvpBmOnxLwAwoACMEoUp1lN6fAJAR1/GzGK3LIRPXN0qankVJ5zyI1pQDtc8yIdF2KFun94eScqmRXCHZ2qaV0z4bovgo94R54cgTTRgiVyEI/BW9m616Tndl3CDC8N5++y2WkREU4hHcI/RAmkPRTMcFkgU+PFRED/oK4QAgByACUkVGBKhI6BjomFtCiSQsbh/b7CIpYQG8mABShV8ZM4JkyY+5BHrWyhHRVazZs2cE0yJ6Dx5rANjjFEt6KHoJE6bA20MTiZKb4jCgYPqf0WabrmtBhgMJJcrftAj9ORXlUhmhCPQQDrYwq2Mey94yAOht2b38SuRLGyQv5IxqBDPINJwA4d48WtyAMIUC26HuB60o9gD7BA91fR0YCmM1MCeFYmDPFDYgKEID4yxcAMywgAYI3RED1tZB4AXU0GJZq+dLyTMfGAGZR34Zn8j1jj/4eOjy0A8Tw4j+4JR455P3MT6D4SfkDADSj+iUcIJAZ1G1J7BoDElGm18TgZf2DYU0d8gM8u+xPKw0kWwqF9Jfsnna5SonW6V5VnJw2TPJkSGNVp+yOdlMGdR1tIQlZtMjS6T2dpjmPYsuimIRGTpKm5ZWENG2moSab+zMKatxY9J+ImEi4WdzcAtPV4lyPNTxQlqmSUslkhp/SAgxBc67Qdbz8PFy/vR/TaJAhV7T9eC/omefQS7Dp8VHwpJ4cG4kPrQtVh7Oc5BLPgdau4uWfM0wd/HPEArAJ894jbCUo1Zlu7HE0muR1Nl4/hbdsMvEFwo+TO2qLXFBx9DscKhUx1UzvWG3cuAoZjJJDtUHWQKNzR4VXHiAhQzLjrUEBjAw8jxuW1Up9dT5kmAbnQZEwRsMlTuPkE3fenIid3pB2u7jPSSDLH3wh7mgzbvo+IGCB0wF537tMf+0RIWcxhZKWZAPFUQVWcBkXGAiWAiO1q4PmXa9E+3DQ9+QGkBVQkXyHEd8vtsFxFJ0vCf8i7oMIPSonc28Tjl8MVrAZ/EfZFWHQMAt+Y9/YcX5lr93NhFick6HR0FsjylZtgf88Odh/BWtq7bNXUUeGRQtxEUgJj0YqiwLmo4DpaAw+HqVxAdj0QP8tN26cwfQ6uZtAUdXQMRuvbjzYfitUkUzao3N3rnrOIqaBnId5NNsoPy9zgsXIafIaGnv6wk7RKl5BmqSVrDXt5bLIpsrFZ8twSXN256/na2DfmA/SwWXLnKNo9z8Wx+7sWwyFk4FOitNAJF4zVEDYlq+00KxpRsb82XQJr6sNoShIKBe4yCUqks8urQXbc/QWmJYUkhleQsHw4iVUnwI7MooaUWMrxopqysdjbSo9Cv2/PrTGDfm6n3MLOJ/MFlVbQVCGZeas0b8Yg/M8CVuY9dZGncE4O2+NY+DQale+rwPQ5v2h6+7b07CGHwdaLl4clx13WF9+Hm5L1C+xn7SrYtNEDjmXOjzKGIeQedgMVKJyzRZX9o6zDwOVfczlmuI43HLjRFShMX/32qC6Ju8H5CUwFInMhI6+CXKGkjHRWHTBVj1D5nbX7IEDE+XOW29ggHYwGEgLsuYf0NWF3UwNiKVqAIPEBI0UZnIsYpIZSIOiUDCxhCw6AyjQbJ/j8bDjCDBBcbxuO+lIbrgjLGjLtHrhWOSss/P4zmWfA+jw8cNAWW8+bN4gK8OkJsO+BENlpWCGIxLPJYkaMfJHx3hFJTCjZjWFqISW8fYBtyhlJrVrKio+QQkL1Ggi4BzP31jk+Mo6uTOrlOTt7fNak3ZqV9ThEzWnS3kVGUkZ3WVlpBSRQH+PccXtfRk6Ox1ynoPabnJhyY6CEmlc/kq/IlvHb672YDdszEF4X2tOfmFO4V1V/bzBmjaze0p6tCw51Mw+JKYqOzutLk1a2johIhl6VKyksJTG5a8Y8a4xg/bSkp6oCfyX1vPsnyW56G8y4G4AW+EXBwt6Cg+865j457/o5fF3/5yKfwK6PYN/+Q5HheUTZCJJ3gx7q/Qah9aS1oUyPdIHMflxL8Ug+DmkHN48rNzOf9XmVWB6SD4w3z7u8PGNWbpyMNkwxBkCk/1czPg3svE+e5Bote847r/tRGfvluOqFduP/z/wXJ3hWV7z+bPIgOHuzrYwnBWtGaLcDpwwvnw17/jot0g36R6hhdLOpbhXdGCShr/wWoNvSmN3fUZyjUyVP4y5KyGIPT9CJAuYeZCzwMuJyQ8vspvDzwk2224rp8fvyZvf0DR1bkFKvMIBFwvqCodLQLbQf8i/+mhzykDKwkpnvO08honsmaoyVsXxihpbgaeLk7vT+DV7xbMOLXHUS8XN0sKm6fl1C1tBorVg+MCaVTHJsvT5JZ2ZOvIjeiJX3wiKGN9OKhhsLC5b1rSrO2Vt4trrG4RSysoGikyKfddpDqakzDDBi8GN3bq0Krm4zI2IdUqN7y2bOqO7QB4vFRJlzrVpy6u2dyTOjCpL7I2a+G0yw4LPmPw7ENy1ypW57PgDIQGuE8WEGI/EFww2F5cNtcypj/HPk53fKEmSKI7kp6xPXO8XBzPvw8cPH2sjgHdIchPHtlWfFCzesGM+h40DXikWOKVrwAUECYtvLb75DD2AtR12vn9QsB8F99Y/eMfp1eOGG/PX2xyBkgXTZ5f2FikmCgNXKzNvmAY/ddibQ38srdKw+DxFfnaDPMI8GBcozRgUXwdL9zBZ11Bfe9fhHYuahlR90iQ+X66wm7rrzbUtOeGrphcs8Yrb8vbc5qn1zcl1vMlYEMartrD3dbU6b8iz9xNabwASdeQabeQ+P+8zP29Wo3PHoKDDSIFfguNoRdbBAFd5RoIN0e+rEJXHjPcVFK0fUvKVPIsh/mDzHPNJJsapZrOhjq06rQ48e3l5bbRnaYRGr3qiv8hFHFaskEtKg9z9RH5XaFXS6HgZOI6GLTl8aM26g3vXlG5IDUtI2RKXHpHK+3Bal5RuucSyLGf7UdimT6vaWGVMApFWOPZJ6hpISMnI26A6clnVsb6FXTvS8ME5NLJYkSgrD8sxSEgdtG0Ex1E15S5FvQW4d7nVeY4Ch9Xc0FHkeXS82Nc7+Kn6TQY9KBpwrNc3Xn1kmBuu+/I3uvICHJvJwu3F7OIePE+gPXrwCK45vCAXH4Fc/as+3D8yevPxIFaCCVt88lLwSbX4tDp4u31/ZPmuyIp+gl312w2dE+onCa7Ja28rXHrbTFVuc97aasQO2sSpqZG2mcPjjzI0NzZbJstv4Fr7+8sT/WwzkWKqnMhy/V/NrJ5flFdf5UZEm2nHlRNZchXzQpOMHJOwcLcg/ZftgrLkCKubApCw+3dORzXX6dISqyIzi0chAezbfRKr1xZBgqqh4oaoqfbSLAi7uCyGv1+fOmHBag/y9ez4J5NCTcKENtEe5ZumgyZ3W96284ZqQ8hiLV0+2LZPfcq1xcutSHhMva9lxVx4+HTkRrqE3445kaxUydVnI7Bt14ja9Sv/FNYu4MR4/H/Q46/lIaxdx5a4fr6+f+SKjzO3HTMjzoucAX+uvTv5U8khXHboyfXod/W/ptzHs+/Dlz9fLz4JX7q7PjUaFynDl97/dvEPcDcwhOsPtLQSrrzn232X0MY9dFu3lqgUcLaDsGeOuG9exrweoJ3YFL+n57xyn3gO4JVbrKbNN7laPBuFzwa8pmp/FVg298YsPRpFCjYsMwteA+YNG2xVMBLQTq1nRUzyL0JAGl/bQGS/DIitc49K1Zr0jcYkXgIAnA0VWAEAXLBKl4+l/r/IGsQGAKABBgAABPAElk22KCWVxobaxosNQl8BQAmAOGCLroAdTgE9XAd0ogF08SPgwlewQxJwRhLQQw/BFLuCE/wBExQOpu6DHgUGVgEHDQMX5wAH1wALN4I2rgQNPBu08X+ghYtBE08DNkJgbgd+gD2ezufigr2AQQyCBb4/9hdvBEd8sQePCKZ7kgFPY+1qMrJV3kCr9XXEE5KJOHKPfPUtrMl2tx8ouDlaeQRs8PqxP8QJPx5+MPY/3rP4EuCipeDKXUeoJXoKBNo59k+HEngNVlD58OIMvwoeBByRoAIkEBCwAYCKRARUTACegW80MkHWaIxt6WiCt02jSRy8HU1WF/pICV97gFJl6lXIlytPFR6hcVy44JHKzNxa6SrMnSJTqalQJXB5smQw8rCg2EG2jZ8pX7oiV6ZeWTaxsyjZqmUrsXR+MJV4QlQoVSVbpUI8gfJVKlMkXT2eaJgazz1C/2B4pkIunI2rx58ogESknIhudiYmOuFYncnH7OqibukUgXGSSGXfUiW16b1oUjxfrSDmMcDMOFnTu87ceapbLF0hGBRyUiji8gxCFQhb6MU5j2DM6u8dIQ==") format("woff2");font-weight:900;font-style:normal;font-display:swap}
+:root{--fog:#E6E8EB;--fog-ink:#07090D;--fog-text:#22262D;--fog-muted:#474C55;--lane:rgba(7,9,13,.18);--lane-d:rgba(255,255,255,.16);
+  --hdr-h:73px;--disp:"RHA Caps","Helvetica Neue",Helvetica,Arial,sans-serif}
+html{scroll-padding-top:var(--hdr-h)}
+/* display lines: caps only (the font file holds capitals, digits and punctuation, nothing else) */
+.disp{font-family:var(--disp);font-weight:900;text-transform:uppercase;letter-spacing:-.012em;line-height:.86;font-variant-numeric:tabular-nums;text-wrap:initial}
+
+/* header: really sticky, solid, with a progress line toward the booking form */
+.hdr{background:var(--ink);backdrop-filter:none;-webkit-backdrop-filter:none}
+.hdr-prog{position:absolute;left:0;right:0;bottom:-1px;height:1px;background:var(--blue);transform-origin:left center;transform:scaleX(0);pointer-events:none}
+.btn{transition:background-color .16s var(--ease-out),transform .16s var(--ease-out)}
+.btn:active{transform:scale(.97);transition-duration:.12s}
+/* phone sticky bar: solid, out of the tab order while hidden; the header button steps aside while it shows */
+.mcta{background:var(--ink);backdrop-filter:none;-webkit-backdrop-filter:none;visibility:hidden;transition:transform .12s var(--ease-out),visibility 0s linear .12s}
+.mcta.on{visibility:visible;transition:transform .28s cubic-bezier(.32,.72,0,1),visibility 0s linear 0s}
+.tag{display:inline-block;margin:0 0 20px;padding:8px 12px;background:var(--blue);color:#fff;font-size:14px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;line-height:1.2}
+
+/* ---------- 1. hero: the words sit between the sky and the hill ---------- */
+.hero.ms{position:relative;isolation:isolate;overflow:hidden;padding:0;background:var(--ink)}
+.ms-sky,.ms-fg{position:absolute;left:0;width:100%;margin:0;pointer-events:none}
+.ms-sky{top:0;height:36vw;z-index:-3;background:#1646D6}
+.ms-sky img{width:100%;height:100%;object-fit:cover;object-position:50% 0}
+.ms-fg{top:-7.4vw;z-index:-1}
+.ms-fg img{width:100%;height:auto}
+.ms-words{position:absolute;left:0;right:0;top:5.4vw;z-index:-2;margin:0;padding:0 4.4vw;color:#fff;font-size:11.35vw;white-space:nowrap;will-change:transform}
+.ms-rise{display:block}
+.ms-grid{position:relative;display:grid;grid-template-columns:minmax(0,700px) minmax(0,1fr);column-gap:56px;align-items:start;padding-top:25.5vw;padding-bottom:72px}
+.ms-copy{grid-column:1}
+.ms .led{grid-column:1;color:#D2D9E3}
+.ms-film{grid-column:2;grid-row:1 / span 2;justify-self:end;width:min(440px,100%)}
+.hero.ms h1{font-size:clamp(36px,3.6vw,56px)}
+.hero.ms h1 em{display:block}
+.hero.ms .sub{color:#D2D9E3;max-width:44ch}
+.ms .micro{color:#D2D9E3}
+@keyframes ms-rise{from{transform:translate3d(0,46%,0)}to{transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:no-preference){
+  .ms-rise{animation:ms-rise .8s cubic-bezier(.16,1,.3,1) both}
+  .ms .sub,.ms .hero-cta,.ms .led,.ms-film{animation:rise .3s var(--ease-out) both}
+  .ms .sub{animation-delay:.12s}
+  .ms .hero-cta{animation-delay:.18s}
+  .ms .led,.ms-film{animation-delay:.24s}
+}
+
+/* the film: plays in place */
+.vid{margin:0}
+.vid-frame{position:relative;aspect-ratio:16/9;border-radius:2px;overflow:hidden;background:#000;border:1px solid var(--line-2)}
+.vid-frame img,.vid-frame iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.vid-play{position:absolute;inset:0;display:grid;place-items:center;text-decoration:none}
+.vid-play > span{width:64px;height:64px;border-radius:50%;background:var(--blue);display:grid;place-items:center;color:#fff;transition:transform .2s var(--ease-out),background-color .16s var(--ease-out)}
+@media (hover:hover){.vid-play:hover > span{background:var(--blue-hi);transform:scale(1.06)}}
+.vid-play .ic{width:26px;height:26px;margin-left:3px}
+.vid-play:focus-visible{outline-offset:-6px}
+.vid-len{position:absolute;right:10px;bottom:10px;padding:4px 8px;background:rgba(7,9,13,.86);font-size:14px;font-weight:700;color:#fff;pointer-events:none;font-variant-numeric:tabular-nums}
+.vid.playing .vid-len{display:none}
+.ms-film figcaption{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 16px;margin-top:10px}
+.ms-film-t{font-size:16px;font-weight:700;line-height:1.3;color:#fff}
+.ms-film .linkbtn{color:#D2D9E3;font-weight:400}
+
+/* ---------- 2. timing board: four results on paper, lane lines between ---------- */
+.tb{background:var(--fog);color:var(--fog-ink)}
+.tb ul{list-style:none;margin:0 auto;padding:0 var(--gut);max-width:var(--wrap);display:grid;grid-template-columns:minmax(0,1.25fr) repeat(3,minmax(0,1fr))}
+.tb li{position:relative;display:flex;flex-direction:column;gap:6px;padding:28px 24px 34px}
+.tb li::before{content:"";position:absolute;left:0;top:0;bottom:0;width:1px;background:var(--lane)}   /* lane line */
+.tb li:first-child{padding-left:0}
+.tb li:first-child::before{content:none}
+.tb b{font-size:18px;font-weight:700;line-height:1.3;letter-spacing:-.01em}
+.nb{white-space:nowrap}
+.tb .num{display:block;margin-bottom:10px;font-family:var(--disp);font-weight:900;font-size:clamp(48px,4.6vw,72px);line-height:.86;letter-spacing:-.02em;text-transform:uppercase;font-variant-numeric:tabular-nums}
+.tb .num.two{font-size:clamp(24px,2.3vw,36px);line-height:.86}
+.tb li > span:not(.stars){font-size:16px;line-height:1.35;color:var(--fog-muted)}
+.tb .stars{color:var(--fog-ink);margin-top:2px}
+
+/* ---------- 3. glory: the type window ---------- */
+.glory{background:var(--ink)}
+.gl-lead{padding:96px 0 56px;overflow:hidden}
+.gl-lead p{position:relative;padding-top:28px;font-size:clamp(24px,2.5vw,36px);font-weight:700;letter-spacing:-.02em;line-height:1.18;max-width:22ch;color:#fff}
+.gl-lead p::before{content:"";position:absolute;left:-100vw;right:-100vw;top:0;height:1px;background:var(--lane-d)}
+.gl-run{position:relative}
+.gl-stage{position:relative;overflow:hidden;height:calc(100vh - var(--hdr-h));height:calc(100svh - var(--hdr-h));min-height:460px;background:#D5D6D6}
+/* the hold exists only when the wipe runs (.hold is set by the script before the visitor reaches the stage) */
+.js .gl-run.hold{height:calc(max(100vh - var(--hdr-h), 460px) + 85vh);height:calc(max(100svh - var(--hdr-h), 460px) + 85svh)}
+.js .gl-run.hold .gl-stage{position:sticky;top:var(--hdr-h)}
+.gl-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.gl-head{position:absolute;inset:0;margin:0;padding:7vh 4.4vw 0;font-size:7.5vw;font-size:min(7.5vw, 11.5vh);color:#07090D}
+.gl-head span{display:block}
+.gl-night{display:none;position:absolute;inset:0;overflow:hidden;background:var(--ink);will-change:transform}
+.gl-night-in{position:absolute;inset:0;will-change:transform}
+.js .gl-run.hold .gl-night{display:block}
+.gl-win{color:#fff}
+.gl-edge{position:absolute;left:0;right:0;bottom:0;height:1px;background:#fff;opacity:.55}
+.gl-body{background:var(--fog);color:var(--fog-text);padding:88px 0 96px;overflow:hidden}
+.gl-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:56px}   /* the text sits above the goals, so the full width lane lines never run through it */
+.gl-prose{display:grid;grid-template-columns:repeat(2,minmax(0,44ch));gap:18px 56px;font-size:20px;line-height:1.5}
+.goals{list-style:none;margin:0;padding:0}
+.goals li{position:relative;padding:26px 0 22px;color:var(--fog-ink);font-size:clamp(36px,4.7vw,68px);line-height:.88}
+.goals li::before{content:"";position:absolute;left:-100vw;right:-100vw;top:0;height:1px;background:var(--lane)}
+.goals li:last-child::after{content:"";position:absolute;left:-100vw;right:-100vw;bottom:0;height:1px;background:var(--lane)}
+
+/* ---------- 4. coach: the read ---------- */
+.read{background:var(--ink);padding:104px 0 112px;overflow:hidden}
+.read-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(600px,54%);column-gap:56px;align-items:center}
+.read h2{position:relative;padding-top:28px;font-size:clamp(22px,2.1vw,30px);letter-spacing:-.02em;line-height:1.2;color:#D2D9E3;font-weight:700;max-width:26ch}
+.read h2::before{content:"";position:absolute;left:-100vw;right:-100vw;top:0;height:1px;background:var(--lane-d)}
+.read-lead{margin-top:28px;font-size:clamp(36px,3.9vw,58px);line-height:.87;color:#fff;white-space:nowrap}
+.read-lead > span{display:block}
+.read-lead > span > span{display:block}
+.read-lead .dim{color:#8D97A6;margin-bottom:.18em}
+.read-body{margin-top:32px;font-size:20px;line-height:1.5;color:var(--muted);max-width:44ch}
+.read-note{margin-top:20px;font-size:14px;line-height:1.5;color:var(--dim);max-width:44ch}
+.read-fig{margin:0}
+.lens{position:relative;aspect-ratio:4/5;overflow:hidden;background:#0B1020;touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;cursor:ew-resize;--x:50%}
+.lens img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.lens-b{position:absolute;inset:0;-webkit-clip-path:inset(0 0 0 var(--x));clip-path:inset(0 0 0 var(--x))}
+.lens-bar{position:absolute;inset:0;pointer-events:none;transform:translate3d(calc(var(--x) - 100%),0,0)}   /* a full size layer, so the handle moves by transform only */
+.lens-bar::after{content:"";position:absolute;top:0;bottom:0;right:-1px;width:2px;background:#fff}
+.lens-knob{position:absolute;z-index:1;right:-24px;top:50%;width:48px;height:48px;margin-top:-24px;border-radius:50%;background:#fff;color:#07090D;display:grid;place-items:center}
+.lens-knob .ic{width:22px;height:22px}
+.lens-bar input{position:absolute;right:-24px;top:50%;width:48px;height:48px;margin:-24px 0 0;padding:0;opacity:0;pointer-events:none}   /* the keyboard control sits on the handle */
+.lens-bar input:focus-visible + .lens-knob{outline:2px solid var(--blue-soft);outline-offset:3px}
+/* labels: two titles in the top corners, the readouts as a legend along the bottom edge, clear of his face and chest */
+.lens-wrap{position:relative}
+.lens-legend{position:absolute;inset:0;pointer-events:none}
+.leg-h{display:none}
+.lens-ttl,.lens-list li{margin:0;font-weight:700;line-height:1.2;color:#fff;transition:opacity .18s var(--ease-out),transform .18s var(--ease-out),color .18s var(--ease-out)}
+.lens-ttl{position:absolute;top:0;max-width:11em;padding:12px 16px;font-size:14px;letter-spacing:.05em;text-transform:uppercase}
+.lens-list{position:absolute;bottom:28px;list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.lens-list li{padding:8px 14px;font-size:16px}
+.lens-ttl.a{left:0;background:#07090D}
+.lens-ttl.b{right:0;background:var(--blue);text-align:right}
+.lens-list.a{left:0;justify-items:start}
+.lens-list.a li{background:#07090D}
+.lens-list.b{right:0;justify-items:end}
+.lens-list.b li{background:var(--blue)}
+.lens-wrap .off{opacity:0}
+.lens-wrap .a.off,.lens-wrap .a .off{transform:translateX(-8px)}
+.lens-wrap .b.off,.lens-wrap .b .off{transform:translateX(8px)}
+.lens-cap{margin-top:12px;font-size:14px;color:var(--muted)}
+
+/* short screens (laptops at 1280x720 or 1366x768, tablets on their side): tighter hero rhythm so the button stays on the first screen */
+@media (min-width:721px) and (max-height:800px){
+  .ms-grid{padding-top:24.4vw}
+  .ms .tag{margin-bottom:12px}
+  .hero.ms .sub{margin-top:12px;font-size:18px}
+  .ms .hero-cta{margin-top:18px}
+}
+/* tablet hero, upright (721 to 1024 wide, tall screen): its own layout. The hill is drawn larger so the sky is tall,
+   the words stack in two lines, and the film sits beside the copy */
+@media (min-width:721px) and (max-width:1024px) and (min-height:860px){
+  .ms-sky{height:44vw}
+  .ms-fg{width:135vw;left:-37.5vw;top:-3.2vw}
+  .ms-words{top:4.2vw;font-size:15vw}
+  .ms-words .w1,.ms-words .w2{display:block}
+  .ms-grid{padding-top:40vw}
+}
+@media (max-width:1024px){
+  .ms-grid{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);column-gap:32px}
+  .ms-film{width:100%}
+  .hero.ms h1{font-size:clamp(34px,4.6vw,46px)}
+  .tb li{padding:24px 16px 28px}
+  .tb .num{font-size:clamp(34px,4.7vw,48px)}
+  .tb .num.two{font-size:clamp(17px,2.35vw,24px)}
+  .gl-grid{gap:40px}
+  .gl-prose{grid-template-columns:minmax(0,44ch)}
+}
+@media (max-width:1023px){
+  .read-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:40px}
+  .read-lead{font-size:5.5vw}
+  .lens-list{bottom:16px;gap:4px}
+  .lens-list li{padding:6px 10px;font-size:14px}
+}
+@media (max-width:720px){
+  :root{--hdr-h:65px}
+  html{scroll-padding-bottom:120px}                         /* keyboard focus never sits under the phone bar */
+  .hdr-dup .hdr .btn{visibility:hidden}
+  .ms-sky{height:82vw}
+  .ms-fg{top:34.6vw;width:100%;left:0}
+  .ms-words{top:4.6vw;padding:0 16px}
+  .ms-words .w1,.ms-words .w2{display:block}
+  .ms-grid{grid-template-columns:minmax(0,1fr)}
+  .ms-film{grid-column:1;grid-row:auto;justify-self:start;margin-top:28px;width:100%}
+  .hero.ms h1 em{display:inline}
+  .ms-words .w1{font-size:31.2vw}
+  .ms-words .w2{font-size:19vw;margin-top:1.6vw}
+  .ms-grid{padding-top:73vw;padding-bottom:48px}
+  .tag{margin-bottom:12px;padding:6px 10px}
+  .hero.ms h1{font-size:30px;line-height:1.06}
+  .hero.ms .sub{margin-top:12px;font-size:16px;line-height:1.45}
+  .ms .hero-cta{margin-top:18px}
+  .ms .led{margin-top:24px}
+  .tb ul{grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:0}
+  .tb li{padding:20px 16px 24px}
+  .tb li:first-child{padding-left:16px}
+  .tb li:nth-child(odd)::before{content:none}
+  .tb li:nth-child(n+3){border-top:1px solid var(--lane)}
+  .tb .num{font-size:11.6vw}
+  .tb .num.two{font-size:5.8vw}
+  .tb b{font-size:16px}
+  .tb li > span:not(.stars){font-size:14px}
+  .gl-lead{padding:72px 0 44px}
+  .gl-photo{object-position:70% 0}
+  .gl-head{padding:24px 16px 0;font-size:13.9vw;font-size:min(13.9vw, 8.1svh)}
+  .gl-body{padding:56px 0 64px}
+  .gl-prose{font-size:18px}
+  .goals li{padding:20px 0 16px;font-size:9.6vw}
+  .read{padding:72px 0 80px}
+  .read-grid{grid-template-columns:minmax(0,1fr)}
+  .read-copy{display:contents}
+  .read h2{order:1}
+  .read-lead{order:2;margin-top:20px;font-size:11.4vw}
+  .read-fig{order:3;margin:36px calc(-1 * var(--gut)) 0}
+  .lens{--x:56%}
+  .lens-ttl{max-width:9em;padding:8px 10px;font-size:12px}
+  .lens-ttl.a{max-width:7.4em}                             /* three short lines, clear of his hair */
+  /* phones: the photo keeps its two titles and the handle; the twelve readouts sit in a legend under it and light up
+     as the divider gives their side more of the photo */
+  .lens-legend{position:static;pointer-events:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);column-gap:24px;padding:20px var(--gut) 0}
+  .leg-h{display:block;padding-top:14px;border-top:1px solid var(--lane-d);font-size:14px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;line-height:1.25;color:#fff}
+  .lens-list{position:static;gap:8px;margin-top:14px}
+  .lens-list.a,.lens-list.b{justify-items:start}
+  .lens-list.a li,.lens-list.b li{position:relative;padding:0 0 0 16px;background:none;font-size:16px;font-weight:400}
+  .lens-list li::before{content:"";position:absolute;left:0;top:.42em;width:8px;height:8px;background:#fff;transition:background-color .18s var(--ease-out)}
+  .lens-list.b li::before{background:var(--blue)}
+  .lens-wrap .lens-list .off{opacity:1;transform:none;color:#8D97A6}
+  .lens-wrap .lens-list .off::before{background:#4A5361}
+  .read-body{order:4}
+  .read-note{order:5}
+  .lens-cap{padding:0 var(--gut);margin-top:16px}
+  .read-body{margin-top:28px;font-size:18px}
+}
+
+/* ================= stage 2: the rest of the page, same language ================= */
+.fog{background:var(--fog);color:var(--fog-text)}
+.sh{font-size:clamp(40px,5vw,76px);line-height:.88;color:#fff;text-wrap:balance}
+.fog .sh{color:var(--fog-ink)}
+.bp{display:none}
+
+/* ---------- 5. proof ---------- */
+.pf{padding:104px 0 96px;overflow:hidden}
+.pf-top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px 64px;margin-top:56px;align-items:start}
+.pt{margin:0}
+.pt-ph{position:relative;z-index:1;aspect-ratio:4/5;overflow:hidden;background:#15181D}   /* above the lane lines that pass behind it */
+.pt-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pt-ph::after{content:"";position:absolute;left:0;right:0;bottom:0;height:48%;background:linear-gradient(0deg,rgba(7,9,13,.9),rgba(7,9,13,0))}
+.pt-n{position:absolute;left:20px;right:20px;bottom:18px;z-index:1;margin:0;color:#fff;font-size:clamp(26px,2.9vw,44px);line-height:.88}
+.pt-n span{display:block}
+.pt figcaption{margin-top:12px;font-size:16px;line-height:1.4;color:var(--fog-muted)}
+.pf-ed{grid-row:1 / span 2}
+.pf-ed .pt-n{font-size:clamp(40px,4.4vw,64px)}
+.pf-edq blockquote{margin:0;position:relative;padding-top:28px}
+.pf-edq blockquote::before{content:"";position:absolute;left:-100vw;right:-100vw;top:0;height:1px;background:var(--lane)}
+.pf-edq blockquote p{font-size:clamp(24px,2.5vw,36px);font-weight:700;letter-spacing:-.025em;line-height:1.14;color:var(--fog-ink)}
+.pf-edq footer{margin-top:18px;font-size:16px;color:var(--fog-muted)}
+.pf-edq footer b,.pq footer b,.pr-q footer b{color:var(--fog-ink)}
+.pf .linkbtn{margin-top:10px;color:var(--fog-ink)}
+.pf-duo{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.pf-big{display:grid;grid-template-columns:1fr 1fr;column-gap:64px;margin-top:72px}
+.pq{position:relative;margin:0;padding:30px 0 40px}
+.pq::before{content:"";position:absolute;left:-100vw;right:-100vw;top:0;height:1px;background:var(--lane)}
+.pq p{font-size:clamp(24px,2.6vw,36px);font-weight:700;letter-spacing:-.025em;line-height:1.14;color:var(--fog-ink)}
+.pq footer{margin-top:16px;font-size:16px;color:var(--fog-muted)}
+.pf-rail{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.pr-q{position:relative;margin:0;padding:28px 28px 12px;border-top:1px solid var(--lane)}
+.pr-q:first-child{padding-left:0}
+.pr-q:not(:first-child)::before{content:"";position:absolute;left:0;top:0;bottom:0;width:1px;background:var(--lane)}
+.pr-q p{font-size:18px;line-height:1.42;color:var(--fog-text)}
+.pr-q footer{margin-top:14px;font-size:14px;color:var(--fog-muted)}
+.pf-disc{margin-top:36px;font-size:14px;color:var(--fog-muted)}
+
+/* ---------- 6. team: a crew in sync ---------- */
+.tm{position:relative;background:var(--ink);padding:112px 0;overflow:clip}
+.tm-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:72px;align-items:start}
+.tm-ph{margin:0;position:sticky;z-index:1;top:calc(var(--hdr-h) + 28px);height:min(calc(100vh - var(--hdr-h) - 56px),780px);overflow:hidden;background:#06090E}
+.tm-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 56%}
+.tm-intro{margin-top:28px;font-size:20px;line-height:1.5;color:var(--muted);max-width:52ch}
+.tm-leads{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:28px 32px}
+.tm-leads li{display:grid;grid-template-columns:120px minmax(0,1fr);column-gap:18px;align-items:start}
+.tm-leads img{width:120px;height:144px;object-fit:cover;object-position:50% 10%}
+.tm-leads h3{font-size:18px;letter-spacing:-.01em;line-height:1.2}
+.tm-leads .role{margin-top:2px;font-size:14px;font-weight:700;color:var(--blue-soft)}
+.tm-leads .what{margin-top:6px;font-size:16px;line-height:1.4;color:var(--muted)}
+.roster{list-style:none;margin:48px 0 0;padding:0}
+.roster li{position:relative;display:grid;grid-template-columns:48px minmax(0,1fr);column-gap:12px;align-items:baseline;padding:20px 0 22px}   /* squad numbers in a fixed column, so the roles line up */
+.roster li::before{content:"";position:absolute;left:-100vw;right:-100vw;top:0;height:1px;background:var(--lane-d)}
+.roster .n{font-size:clamp(22px,2vw,28px);color:var(--blue-soft)}
+.roster h3{font-size:clamp(30px,3.3vw,48px);line-height:.9;color:#fff}
+.roster p{grid-column:2;margin-top:8px;font-size:18px;line-height:1.45;color:var(--muted);max-width:58ch}
+
+/* ---------- 7. how Rebel works: three lanes ---------- */
+.hw{background:#0B0E13;padding-bottom:112px}
+.hw-band{position:relative;overflow:hidden;height:min(36vw,540px);min-height:320px}
+.hw-band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 38%}
+.hw-band::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0B0E13 2%,rgba(11,14,19,0) 46%)}
+.hw .sh{position:absolute;z-index:1;left:max(var(--gut),calc((100vw - var(--wrap)) / 2 + var(--gut)));right:var(--gut);bottom:44px}
+.lanes{list-style:none;margin:0;padding:0}
+.lanes li{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,5fr);column-gap:40px;align-items:center;padding:34px max(var(--gut),calc((100vw - var(--wrap)) / 2 + var(--gut))) 38px;border-top:1px solid rgba(255,255,255,.34)}
+.lanes li:last-child{border-bottom:1px solid rgba(255,255,255,.34)}
+.lane-n{font-size:clamp(120px,15.5vw,230px);line-height:.76;color:#fff}
+.lanes h3{font-size:clamp(30px,3.4vw,50px);line-height:.9;color:#fff}
+.lanes p{font-size:18px;line-height:1.5;color:var(--muted);max-width:46ch}
+
+/* ---------- 8. benefits: eight panels divided by lane lines. A swipe rail on phones, four by two on desktop ---------- */
+.bn{padding:104px 0 112px;overflow:hidden}
+.bn .sh{max-width:15em}
+.bn-ph{position:relative;margin:56px 0 0;height:min(34vw,520px);min-height:240px;overflow:hidden;background:#101214}
+.bn-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:56% 46%}
+.bn-rail{max-width:var(--wrap);margin:64px auto 0;padding:0 var(--gut)}
+.bx{position:relative;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.bx li{position:relative;padding:30px 28px 40px}
+.bx li::before{content:"";position:absolute;left:0;top:0;bottom:0;width:1px;background:var(--lane)}        /* lane line on the panel's left edge */
+.bx li:nth-child(4n+1){padding-left:0}
+.bx li:nth-child(4n+1)::before{content:none}
+.bx li:nth-child(4n+1)::after{content:"";position:absolute;left:-100vw;right:-100vw;top:0;height:1px;background:var(--lane)}   /* one line above each row */
+.bx::after{content:"";position:absolute;left:-100vw;right:-100vw;bottom:0;height:1px;background:var(--lane)}
+.bx h3{font-size:clamp(20px,1.75vw,26px);line-height:.94;color:var(--fog-ink)}
+.bx p{margin-top:14px;font-size:16px;line-height:1.45;color:var(--fog-text)}
+.bx-count{display:none}
+
+/* ---------- 9. what we manage: a word wall ---------- */
+.mg{position:relative;background:var(--ink);overflow:hidden;padding:104px 0 96px}
+.mg-bg{position:absolute;top:0;bottom:0;right:0;width:50%;margin:0}
+.mg-bg img{width:100%;height:100%;object-fit:cover;object-position:50% 34%}
+.mg-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#07090D 0%,rgba(7,9,13,.5) 46%,rgba(7,9,13,.1) 100%),linear-gradient(0deg,#07090D 0%,rgba(7,9,13,0) 26%)}
+.mg-in{position:relative}
+.wall{position:relative;list-style:none;margin:36px 0 0;padding:32px 0 0;max-width:20.2em;font-size:clamp(26px,2.8vw,42px);line-height:.98;color:#fff}
+.wall::before{content:"";position:absolute;left:-100vw;right:-100vw;top:0;height:1px;background:var(--lane-d)}
+.wall li{display:inline-block;max-width:100%;vertical-align:top;transition:color .35s var(--ease-out)}
+.wall li:not(:last-child)::after{content:"\00a0/";color:var(--blue)}
+.js .wall.wait li{color:#8D97A6}
+.js .wall.wait li.on{color:#fff}
+.mg .tier-note{margin-top:36px;font-size:16px;line-height:1.5;color:var(--muted);max-width:52ch}
+
+/* ---------- 10. price ---------- */
+.pr{background:var(--ink);padding:104px 0 120px;border-top:1px solid var(--lane-d)}
+#price .wrap.pr-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 72px;align-items:start}
+.pr-h{font-size:clamp(22px,2.1vw,30px);letter-spacing:-.02em;line-height:1.2;color:#D2D9E3;max-width:20ch}
+.pr-amt{margin-top:32px;display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px;color:#fff}
+.pr-amt b{font-size:clamp(96px,11.4vw,172px);line-height:.8;letter-spacing:-.02em}
+.pr-amt span{font-size:22px;font-weight:700}
+.pr-what{margin-top:22px;font-size:20px;color:var(--muted)}
+.pr-inc{list-style:none;margin:0;padding:0}
+.pr-inc li{padding:18px 0;border-top:1px solid var(--lane-d);font-size:18px;line-height:1.4;color:var(--text)}
+.pr-inc li:last-child{border-bottom:1px solid var(--lane-d)}
+.pr .btn{margin-top:32px}
+.pr .fine-print{margin-top:14px;font-size:14px;color:var(--dim)}
+
+/* ---------- 11. finale: the hill returns under a pale sky, the form sits on it ----------
+   No z-index and no isolation here: the phone form opens as a fixed full screen sheet and must stay above the header. */
+.book.fin{position:relative;padding:0 0 112px;background:var(--ink);border-top:0}
+.fin-sky,.fin-fg{position:absolute;left:0;width:100%;margin:0;pointer-events:none}
+.fin-sky{top:0;height:35vw;background:var(--fog)}
+.fin-sky img{width:100%;height:100%;object-fit:cover;object-position:50% 0}
+.fin-h{position:absolute;left:0;right:0;top:4.6vw;margin:0;padding:0 4.4vw;font-size:8.6vw;color:var(--fog-ink);white-space:nowrap}
+.fin-fg{top:-0.4vw}
+.fin-hill img{width:100%;height:auto}
+.fin-climber{position:absolute;left:88.07%;top:23.75%;width:8.87%;height:auto;transition:transform 2.8s cubic-bezier(.33,.1,.3,1)}
+.js .fin-fg.wait .fin-climber{transform:translate(-90.3%,11.0%)}
+.fin .book-grid{position:relative;padding-top:34vw}
+.fin-sub{font-size:clamp(24px,2.5vw,34px);font-weight:700;letter-spacing:-.02em;line-height:1.18;color:#fff;max-width:20ch}
+.fin .lede{color:#D2D9E3}
+.fin .expect li{grid-template-columns:24px 1fr;gap:14px}
+.fin .expect .ic{width:24px;height:24px;padding:0;border-radius:0;background:none;color:#fff;margin-top:2px}   /* plain inline icons */
+
+/* ---------- 12. FAQ: lane rules, larger questions ---------- */
+.faq{background:var(--ink);padding-top:104px;border-top:1px solid var(--lane-d)}
+.faq .h2{font-family:var(--disp);font-weight:900;text-transform:uppercase;letter-spacing:-.012em;line-height:.88;font-size:clamp(40px,5vw,76px);text-wrap:balance}
+.faq details{border-top:1px solid var(--lane-d)}
+.faq details:last-child{border-bottom:1px solid var(--lane-d)}
+.faq summary{padding:26px 0;font-size:clamp(20px,1.9vw,26px);letter-spacing:-.02em;line-height:1.25}
+.faq summary .ic{color:#fff}
+
+@supports not (overflow:clip){.tm{overflow:hidden}}
+@media (max-width:1024px){
+  .bx{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .bx li:nth-child(4n+1){padding-left:28px}
+  .bx li:nth-child(4n+1)::before{content:""}
+  .bx li:nth-child(odd){padding-left:0}
+  .bx li:nth-child(odd)::before{content:none}
+  .bx li:nth-child(odd)::after{content:"";position:absolute;left:-100vw;right:-100vw;top:0;height:1px;background:var(--lane)}
+  .pf-top{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+  .pf-big{column-gap:40px}
+  .pf-rail{grid-template-columns:1fr 1fr}
+  .pr-q:nth-child(odd){padding-left:0}
+  .pr-q:nth-child(odd)::before{content:none}
+  .tm-grid{column-gap:40px}
+  .tm-leads{grid-template-columns:1fr}
+  .lanes li{grid-template-columns:minmax(0,1fr) minmax(0,3fr);align-items:start;row-gap:10px}
+  .lane-n{grid-row:1 / span 2}
+  .lanes h3,.lanes p{grid-column:2}
+  .mg-bg{width:56%}
+}
+@media (max-width:720px){
+  .sh{font-size:8.3vw}
+  .sh span{display:block}
+  .sh.long{font-size:7vw}
+  .bp{display:inline}
+  
+  .pf{padding:72px 0 64px}
+  .pf-top{grid-template-columns:minmax(0,1fr);gap:28px;margin-top:32px}
+  .pf-ed{grid-row:auto}
+  .pf-ed .pt-ph{margin:0 calc(-1 * var(--gut))}
+  .pf-ed .pt-n{left:var(--gut);font-size:12.4vw}
+  .pf-edq blockquote{padding-top:22px}
+  .pf-duo{gap:12px}
+  .pt-n{left:12px;right:8px;bottom:12px;font-size:6.8vw}
+  .pt figcaption{font-size:14px}
+  .pf-big{grid-template-columns:minmax(0,1fr);margin-top:56px}
+  .pq{padding:24px 0 30px}
+  .pf-rail{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;margin:0 calc(-1 * var(--gut));padding:0 var(--gut);scroll-padding:0 var(--gut)}
+  .pr-q,.pr-q:nth-child(odd){flex:0 0 80%;scroll-snap-align:start;padding:22px 20px 8px}
+  .pr-q:first-child{padding-left:0}
+  .pr-q:nth-child(odd):not(:first-child)::before{content:""}
+  .pf-disc{margin-top:28px}
+  .tm{padding:0 0 72px}
+  .tm-grid{grid-template-columns:minmax(0,1fr)}
+  .tm-ph{position:relative;top:auto;height:auto;aspect-ratio:390 / 500;margin:0 calc(-1 * var(--gut))}
+  .tm-ph img{object-position:50% 40%}
+  .tm .sh{position:absolute;left:var(--gut);right:var(--gut);top:36px}
+  .tm-intro{margin-top:36px;font-size:18px}
+  .tm-leads{margin-top:32px;gap:20px}
+  .roster{margin-top:36px}
+  .roster li{grid-template-columns:38px minmax(0,1fr);column-gap:8px;padding:16px 0 18px}
+  .roster h3{font-size:7.4vw}
+  .roster p{font-size:16px;margin-top:6px}
+  .hw{padding-bottom:72px}
+  .hw-band{height:86vw}
+  .hw-band img{object-position:50% 20%}
+  .hw .sh{bottom:28px}
+  .lanes li{grid-template-columns:24vw minmax(0,1fr);column-gap:8px;padding:26px var(--gut) 28px}
+  .lane-n{font-size:31vw}
+  .lanes h3{font-size:8vw}
+  .lanes p{font-size:16px}
+  .bn{padding:72px 0 72px}
+  .bn-ph{margin-top:32px;height:62vw}
+  .bn-rail{max-width:none;margin:36px 0 0;padding:0;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;scroll-padding-left:var(--gut);border-top:1px solid var(--lane);border-bottom:1px solid var(--lane)}
+  .bn-rail::-webkit-scrollbar{display:none}
+  .bx{display:flex;padding:0 var(--gut)}
+  .bx::after,.bx li:nth-child(4n+1)::after{content:none}
+  .bx li,.bx li:nth-child(4n+1){flex:0 0 80%;scroll-snap-align:start;padding:24px 22px 32px 18px}
+  .bx li:nth-child(4n+1)::before{content:""}
+  .bx li:last-child{flex-basis:calc(80% + var(--gut));padding-right:calc(22px + var(--gut))}
+  .bx h3{font-size:7vw}
+  .bx-count:not(:empty){display:block;margin:14px var(--gut) 0;font-size:14px;font-weight:700;letter-spacing:.04em;color:var(--fog-muted);font-variant-numeric:tabular-nums}
+  .mg{padding:0 0 72px}
+  .mg-bg{position:relative;width:100%;height:84vw}
+  .mg-bg img{object-position:50% 46%}
+  .mg-bg::after{background:linear-gradient(0deg,#07090D 8%,rgba(7,9,13,.72) 30%,rgba(7,9,13,0) 64%)}
+  .mg-in{margin-top:-13vw}
+  .wall{margin-top:24px;padding-top:22px;font-size:4.6vw;line-height:1.32}
+  .wall li{display:block}
+  .pr{padding:72px 0 80px}
+  #price .wrap.pr-grid{grid-template-columns:minmax(0,1fr);gap:40px 0}
+  .pr-amt b{font-size:27vw}
+  .pr .btn{width:100%}
+  .book.fin{padding-bottom:72px}
+  .fin-sky{height:80vw}
+  .fin-h{top:6vw;padding:0 16px;font-size:13.6vw}
+  .fin-fg{top:32.4vw}
+  .fin-climber{left:78.38%;top:-7.05%;width:15.21%}
+  .js .fin-fg.wait .fin-climber{transform:translate(-39.3%,9.4%)}
+  .fin .book-grid{padding-top:74vw}
+  .faq{padding-top:72px}
+  .faq .h2{font-size:8.3vw}
+  .faq summary{padding:22px 0}
+}
+@media (prefers-reduced-motion:reduce){.fin-climber,.wall li{transition:none}}
+.rv{transition:opacity .4s var(--ease-out),transform .4s var(--ease-out)}
+.rv-wait{opacity:0;transform:translateY(16px)}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+
+
+<header class="hdr">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Rebel Health Alliance"><svg viewBox="0 0 431 40" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rebel Health Alliance"> <path d="M81.3141 31.7481H77.0748V39.4533H73.0625V19.8037H82.7004C84.0779 19.8304 85.1374 19.9993 85.8798 20.3102C86.6218 20.6216 87.2507 21.0789 87.7661 21.6834C88.1928 22.1811 88.5305 22.7321 88.7791 23.3366C89.0278 23.9411 89.1525 24.6297 89.1525 25.4026C89.1525 26.3359 88.917 27.2533 88.4457 28.1552C87.9748 29.0575 87.1972 29.6949 86.1129 30.0682C87.0195 30.4326 87.6615 30.9504 88.0391 31.6211C88.4167 32.2922 88.6057 33.3165 88.6057 34.694V36.0137C88.6057 36.9114 88.6413 37.5201 88.7121 37.84C88.8186 38.3465 89.0676 38.7194 89.4588 38.9599V39.4529H84.9399C84.8152 39.0176 84.7265 38.6664 84.6735 38.3996C84.567 37.8489 84.5089 37.2847 84.5 36.7065L84.4737 34.8802C84.4559 33.6275 84.227 32.7918 83.7871 32.3739C83.3472 31.9565 82.5227 31.7474 81.3141 31.7474V31.7481ZM83.8068 28.1757C84.6243 27.8024 85.0332 27.0647 85.0332 25.963C85.0332 24.7722 84.6379 23.9721 83.8471 23.5635C83.4025 23.3324 82.7361 23.217 81.8473 23.217H77.0748V28.496H81.7273C82.6516 28.496 83.3448 28.3891 83.8068 28.1757Z" fill="white"/> <path d="M106.362 30.8683H96.8174V35.9208H107.695V39.4533H92.8047V19.8037H107.215V23.2832H96.817V27.4554H106.362V30.8679L106.362 30.8683Z" fill="white"/> <path d="M119.866 39.4533H110.961V19.8037H120.506C122.914 19.8393 124.62 20.5368 125.625 21.8968C126.229 22.7321 126.531 23.732 126.531 24.8961C126.531 26.0958 126.229 27.06 125.625 27.7889C125.287 28.1978 124.789 28.5711 124.132 28.9088C125.136 29.2732 125.894 29.851 126.405 30.6421C126.916 31.4329 127.171 32.3929 127.171 33.5217C127.171 34.6858 126.878 35.7302 126.292 36.6542C125.919 37.2673 125.452 37.7831 124.892 38.2005C124.261 38.6803 123.516 39.0091 122.659 39.1869C121.801 39.3646 120.87 39.4533 119.866 39.4533ZM121.813 27.0558C122.346 26.7359 122.612 26.1628 122.612 25.336C122.612 24.4209 122.257 23.8164 121.546 23.5229C120.932 23.3188 120.15 23.2162 119.199 23.2162H114.88V27.5488H119.706C120.568 27.5488 121.27 27.3842 121.812 27.0554L121.813 27.0558ZM119.773 30.8021H114.881V36.0408H119.706C120.568 36.0408 121.239 35.9254 121.719 35.6942C122.59 35.2675 123.026 34.45 123.026 33.2414C123.026 32.2194 122.604 31.5173 121.759 31.1351C121.288 30.9217 120.626 30.811 119.773 30.8021H119.773Z" fill="white"/> <path d="M144.292 30.8683H134.747V35.9208H145.625V39.4533H130.734V19.8037H145.145V23.2832H134.747V27.4554H144.292V30.8683Z" fill="white"/> <path d="M148.82 19.8047H152.926V35.9218H162.658V39.4543H148.821V19.8047H148.82Z" fill="white"/> <path d="M187.682 39.4533V30.6816H180.004V39.4533H175.938V19.8037H180.004V27.2955H187.682V19.8037H191.761V39.4533H187.682Z" fill="white"/> <path d="M209.354 30.8683H199.809V35.9208H210.687V39.4533H195.797V19.8037H210.208V23.2832H199.809V27.4554H209.354V30.8683Z" fill="white"/> <path d="M225.391 35.4148H218.152L216.793 39.4543H212.5L219.512 19.8047H224.151L231.109 39.4543H226.657L225.391 35.4148ZM224.244 32.0291L221.791 24.2972L219.259 32.0291H224.244Z" fill="white"/> <path d="M233.609 19.8047H237.715V35.9218H247.447V39.4543H233.61L233.609 19.8047Z" fill="white"/> <path d="M262.542 19.8037V23.2832H256.663V39.4533H252.531V23.2832H246.625V19.8037H262.542Z" fill="white"/> <path d="M276.666 39.4533V30.6816H268.988V39.4533H264.922V19.8037H268.988V27.2955H276.666V19.8037H280.745V39.4533H276.666Z" fill="white"/> <path d="M307.016 35.4139H299.777L298.418 39.4533H294.125L301.137 19.8037H305.776L312.734 39.4533H308.282L307.016 35.4139ZM305.869 32.0281L303.416 24.2962L300.884 32.0281H305.869Z" fill="white"/> <path d="M315.234 19.8047H319.34V35.9218H329.072V39.4543H315.235L315.234 19.8047Z" fill="white"/> <path d="M331.906 19.8047H336.012V35.9218H345.744V39.4543H331.907L331.906 19.8047Z" fill="white"/> <path d="M348.266 19.8037H352.345V39.4533H348.266V19.8037Z" fill="white"/> <path d="M367.672 35.4148H360.434L359.074 39.4543H354.781L361.793 19.8047H366.432L373.391 39.4543H368.938L367.672 35.4148H367.672ZM366.525 32.0291L364.073 24.2972L361.54 32.0291H366.525Z" fill="white"/> <path d="M391.777 39.4533H387.671L379.646 25.4959V39.4533H375.82V19.8037H380.126L387.951 33.521V19.8037H391.777L391.777 39.4533Z" fill="white"/> <path d="M409.467 37.9866C408.001 39.3285 406.126 39.9996 403.842 39.9996C401.015 39.9996 398.794 39.093 397.176 37.2803C395.559 35.4587 394.75 32.9613 394.75 29.7885C394.75 26.3582 395.67 23.7141 397.51 21.8568C399.109 20.2392 401.144 19.4307 403.615 19.4307C406.921 19.4307 409.338 20.515 410.867 22.6832C411.712 23.9011 412.165 25.1225 412.227 26.3489H408.121C407.855 25.4071 407.512 24.6958 407.094 24.2159C406.348 23.3628 405.242 22.9361 403.775 22.9361C402.282 22.9361 401.105 23.5383 400.243 24.7426C399.38 25.947 398.95 27.6509 398.95 29.8551C398.95 32.0594 399.405 33.7102 400.316 34.8077C401.227 35.9052 402.384 36.4539 403.788 36.4539C405.229 36.4539 406.326 35.983 407.081 35.0408C407.499 34.5343 407.846 33.7745 408.121 32.7614H412.187C411.832 34.9033 410.925 36.6452 409.468 37.987L409.467 37.9866Z" fill="white"/> <path d="M428.995 30.8683H419.45V35.9208H430.328V39.4533H415.438V19.8037H429.848V23.2832H419.45V27.4554H428.995V30.8683Z" fill="white"/> <path d="M35.6648 0.054893C35.7105 -0.0182977 35.817 -0.0182977 35.8627 0.054893L58.8988 37.1355C59.592 38.1981 58.9465 39.4214 57.7185 39.569C57.7135 39.5698 57.708 39.5698 57.703 39.5701C49.4371 39.6627 41.17 39.557 32.9037 39.5473C32.8635 39.5473 32.8263 39.5264 32.805 39.4923L20.0109 18.928C19.9652 18.8548 19.8587 18.8548 19.813 18.928L11.2358 32.6561L11.2946 32.7154L15.2593 32.6554C15.2988 32.6546 15.3356 32.6341 15.3565 32.6004L20.0102 25.126L20.0946 25.1198L24.024 31.5501C24.0469 31.5873 24.0469 31.6342 24.024 31.6714L19.3054 39.4718C19.2844 39.5066 19.2465 39.5279 19.2058 39.5279L1.48128 39.5698C1.47586 39.5698 1.47044 39.5698 1.46502 39.569C0.266858 39.4292 -0.400765 38.2407 0.26105 37.1912L19.8816 5.71498C19.9029 5.6809 19.9404 5.65999 19.9803 5.65999H19.9854C20.026 5.65999 20.0636 5.68128 20.0849 5.71575L36.554 32.6654C36.5753 32.6999 36.6136 32.7212 36.6539 32.7212C47.7498 32.7212 36.7488 32.7212 47.7789 32.7154C47.8703 32.7154 47.9264 32.6147 47.878 32.5372L35.8426 13.1963C35.7973 13.1235 35.6912 13.1227 35.6455 13.1951L31.9956 18.9338C31.9495 19.0063 31.8442 19.0059 31.7985 18.9331L27.8745 12.6727C27.8509 12.6348 27.8509 12.5872 27.8745 12.5492L35.6648 0.054893Z" fill="white"/> </svg> </a>
+    <div class="hdr-right">
+      <span class="hdr-note">100% virtual. All 50 states.</span>
+      <a class="btn btn-sm" href="#form" data-cta="header"><span>Book a free call</span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero ms" aria-labelledby="hero-h">
+  <picture class="ms-sky" aria-hidden="true">
+    <source media="(max-width:720px)" srcset="athlete-assets/sky-p-828.webp 828w, athlete-assets/sky-p-1170.webp 1170w" sizes="100vw" width="828" height="616">
+    <img src="athlete-assets/sky-d-1440.webp" srcset="athlete-assets/sky-d-1440.webp 1440w, athlete-assets/sky-d-2560.webp 2560w" sizes="100vw" alt="" width="1440" height="751" fetchpriority="high">
+  </picture>
+  <p class="ms-words disp"><span class="ms-rise"><span class="w1">More</span> <span class="w2">seasons</span></span></p>
+  <picture class="ms-fg" aria-hidden="true">
+    <source media="(max-width:720px)" srcset="athlete-assets/fg-p-828.webp 828w, athlete-assets/fg-p-1170.webp 1170w" sizes="100vw" width="828" height="552">
+    <img src="athlete-assets/fg-d-1440.webp" srcset="athlete-assets/fg-d-1440.webp 1440w, athlete-assets/fg-d-2560.webp 2560w" sizes="(max-width:1024px) and (min-height:860px) 135vw, 100vw" alt="" width="1440" height="630" fetchpriority="high">
+  </picture>
+  <div class="wrap ms-grid">
+    <div class="ms-copy">
+      <p class="tag">For the athlete who refuses to fade</p>
+      <h1 id="hero-h">Your own elite health team, <em>in your pocket.</em></h1>
+      <p class="sub">Get an optimized health protocol built around you and your training by a team of board-certified physicians, dietitians and strength coaches.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#form" data-cta="hero">Book a free call <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></a>
+        <div class="micro">
+          <span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" /> <path d="M12 7v5l3 3" /> </svg> Free 30-minute call, times in the next 3 business days</span>
+          <span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" /> <path d="M9 12l2 2l4 -4" /> </svg> We'll tell you honestly if it's a fit</span>
+        </div>
+      </div>
+    </div>
+    <figure class="vid ms-film" data-pos="hero">
+      <div class="vid-frame">
+        <img src="athlete-assets/poster-960.webp" srcset="athlete-assets/poster-640.webp 640w, athlete-assets/poster-960.webp 960w" sizes="(max-width:1024px) min(100vw, 520px), 440px" alt="" width="960" height="540">
+        <a class="vid-play" href="https://www.youtube.com/watch?v=4DVWC0T-9l0" target="_blank" rel="noopener" data-play="intro" aria-label="Play the video: Ed Latimore's return to the ring, 2 minutes 15 seconds"><span><svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"> <path d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z" /> </svg></span></a>
+        <span class="vid-len">2:15</span>
+      </div>
+      <figcaption>
+        <p class="ms-film-t">The Comeback: Ed Latimore's return to the ring</p>
+        <a class="linkbtn" href="https://www.youtube.com/watch?v=8CU0gHNsB8Q" target="_blank" rel="noopener" data-play="full">Watch the full film (14 min)</a>
+      </figcaption>
+    </figure>
+    <p class="led">Led by <b>Dr. Alec Weir</b>, Chief Medical Officer, and <b>Dr. Dani Urcuyo</b>, Clinical Lead, Cleveland Clinic-trained and a CrossFit Games finalist.</p>
+  </div>
+</section>
+
+<section class="tb" aria-label="Why members trust Rebel">
+  <ul>
+    <li><b><span class="num">1,000</span> members served. <span class="nb">5-star</span> reviews.</b><span class="stars" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"> <path d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" /> </svg><svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"> <path d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" /> </svg><svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"> <path d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" /> </svg><svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"> <path d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" /> </svg><svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"> <path d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" /> </svg></span></li>
+    <li><b><span class="num two">Board-<br>certified</span></b><span>physicians lead every plan</span></li>
+    <li><b><span class="num">100%</span> virtual</b><span>in all 50 states</span></li>
+    <li><b><span class="num">3,000+</span> tests</b><span>access to over 3,000 diagnostic tests</span></li>
+  </ul>
+</section>
+
+<section class="glory" aria-labelledby="glory-h">
+  <div class="gl-lead"><div class="wrap"><p>Your pace has slipped and recovery takes longer. You want to know why.</p></div></div>
+  <div class="gl-run" id="gl-run">
+    <div class="gl-stage">
+      <picture>
+        <source media="(max-width:720px)" srcset="athlete-assets/glory-p-828.webp 828w, athlete-assets/glory-p-1170.webp 1170w" sizes="max(100vw, 65vh)" width="828" height="1276">
+        <img class="gl-photo" src="athlete-assets/hill-1920.webp" srcset="athlete-assets/hill-1280.webp 1280w, athlete-assets/hill-1920.webp 1920w, athlete-assets/hill-2560.webp 2560w" sizes="max(100vw, 150vh)" alt="A runner standing on a rocky hilltop, looking out over hills in the fog" width="1920" height="1280" loading="lazy" decoding="async">
+      </picture>
+      <h2 class="gl-head disp" id="glory-h"><span>Your glory</span> <span>days are</span> <span>over when</span> <span>you say so.</span></h2>
+      <div class="gl-night" aria-hidden="true"><div class="gl-night-in"><p class="gl-head gl-win disp"><span>Your glory</span> <span>days are</span> <span>over when</span> <span>you say so.</span></p></div><i class="gl-edge"></i></div>
+    </div>
+  </div>
+  <div class="gl-body">
+    <div class="wrap gl-grid">
+      <div class="gl-prose">
+        <p>Rebel Health is a curated team of physicians, dietitians, strength coaches and other health professionals who build one protocol around your health.</p>
+        <p>As your own health team, we build the plan around whatever goals you've got your eyes on, so you can:</p>
+      </div>
+      <ul class="goals">
+        <li class="disp">Shatter your limitations</li>
+        <li class="disp">Master your health</li>
+        <li class="disp">Live life the way you see fit</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="read" aria-labelledby="coach-h">
+  <div class="wrap read-grid">
+    <div class="read-copy">
+      <h2 id="coach-h">I already have a coach. Why would I need Rebel?</h2>
+      <p class="read-lead disp"><span class="dim"><span>A coach</span> <span>reads your</span> <span>performance.</span></span> <span><span>Your Rebel</span> <span>team reads</span> <span>your body.</span></span></p>
+      <p class="read-body">Your Rebel team looks at your labs, your recovery and your history, alongside your training. Your physician leads the plan and works with your coach, so everyone uses the same data.</p>
+      <p class="read-note">Example view. Beyond the base panel, your physician decides which tests fit your plan.</p>
+    </div>
+    <figure class="read-fig">
+      <div class="lens-wrap">
+        <div class="lens" data-lens>
+          <img src="athlete-assets/read-a-960.webp" srcset="athlete-assets/read-a-640.webp 640w, athlete-assets/read-a-960.webp 960w, athlete-assets/read-a-1280.webp 1280w" sizes="(max-width:720px) 100vw, (max-width:1024px) 46vw, (max-width:1248px) 54vw, 640px" alt="A gray-haired runner catching his breath on a riverside path, with a phone strapped to his arm and a watch on his wrist" width="960" height="1200" loading="lazy" decoding="async">
+          <div class="lens-b" aria-hidden="true"><img src="athlete-assets/read-b-960.webp" srcset="athlete-assets/read-b-640.webp 640w, athlete-assets/read-b-960.webp 960w, athlete-assets/read-b-1280.webp 1280w" sizes="(max-width:720px) 100vw, (max-width:1024px) 46vw, (max-width:1248px) 54vw, 640px" alt="" width="960" height="1200" loading="lazy" decoding="async"></div>
+          <p class="lens-ttl a" data-side="a">What a coach reads</p>
+          <p class="lens-ttl b" data-side="b">What your Rebel team reads</p>
+          <div class="lens-bar"><input type="range" min="4" max="96" value="50" step="2" aria-label="Move the divider between what a coach reads and what your Rebel team reads" aria-valuetext="50 percent coach view, 50 percent team view"><span class="lens-knob" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 8l-4 4l4 4" /><path d="M17 8l4 4l-4 4" /><path d="M3 12l18 0" /></svg></span></div>
+        </div>
+        <div class="lens-legend">
+          <div class="leg a"><p class="leg-h" aria-hidden="true">What a coach reads</p><ul class="lens-list a" aria-label="What a coach reads"><li data-side="a">Pace</li><li data-side="a">Splits</li><li data-side="a">Weekly volume</li><li data-side="a">Heart rate</li></ul></div>
+          <div class="leg b"><p class="leg-h" aria-hidden="true">What your Rebel team reads</p><ul class="lens-list b" aria-label="What your Rebel team reads"><li data-side="b">Blood biomarkers</li><li data-side="b">VO2 max</li><li data-side="b">DEXA scan</li><li data-side="b">Coronary calcium</li><li data-side="b">Hormones</li><li data-side="b">Nutrition</li><li data-side="b">Recovery</li><li data-side="b">Health history</li></ul></div>
+        </div>
+      </div>
+      <figcaption class="lens-cap">Drag to compare.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="pf fog" aria-labelledby="proof-h">
+  <div class="wrap">
+    <h2 id="proof-h" class="sh disp"><span>Trusted by people</span> <span>who refuse to fade</span></h2>
+    <div class="pf-top">
+      <figure class="pt pf-ed rv">
+        <div class="pt-ph"><img src="athlete-assets/ed-960.webp" srcset="athlete-assets/ed-480.webp 480w, athlete-assets/ed-720.webp 720w, athlete-assets/ed-960.webp 960w" sizes="(max-width:720px) 100vw, (max-width:1024px) 46vw, 460px" alt="Ed Latimore in the boxing ring" width="960" height="1200" loading="lazy" decoding="async"><p class="pt-n disp">Ed Latimore</p></div>
+        <figcaption>Professional boxer. Returned to the ring at 40 with the Rebel team behind his preparation.</figcaption>
+      </figure>
+      <div class="pf-edq rv">
+        <blockquote class="pf-q"><p>"Rebel Health has been a powerful ally in my quest to stay in peak optimal health as I get older. I'm fighting again at 40, and I feel just as good, if not better, than I did at 30."</p><footer><b>Ed Latimore</b>, professional boxer</footer></blockquote>
+        <a class="linkbtn" href="https://www.youtube.com/watch?v=4DVWC0T-9l0" target="_blank" rel="noopener" data-film-link>Watch his film</a>
+      </div>
+      <div class="pf-duo">
+        <figure class="pt rv">
+          <div class="pt-ph"><img src="athlete-assets/morgan-1080.webp" srcset="athlete-assets/morgan-480.webp 480w, athlete-assets/morgan-720.webp 720w, athlete-assets/morgan-1080.webp 1080w" sizes="(max-width:720px) 46vw, (max-width:1024px) 22vw, 300px" alt="Morgan Pearson, two-time Olympic silver medalist in triathlon, wearing a Rebel Health shirt and holding his medals" width="1080" height="1350" loading="lazy" decoding="async"><p class="pt-n disp"><span>Morgan</span> <span>Pearson</span></p></div>
+          <figcaption>2x Olympic silver medalist. Trains with the Rebel team.</figcaption>
+        </figure>
+        <figure class="pt rv">
+          <div class="pt-ph"><img src="athlete-assets/gina-682.webp" srcset="athlete-assets/gina-480.webp 480w, athlete-assets/gina-682.webp 682w" sizes="(max-width:720px) 46vw, (max-width:1024px) 22vw, 300px" alt="Gina Serrano cycling in a USA Triathlon kit" width="682" height="853" loading="lazy" decoding="async"><p class="pt-n disp"><span>Gina</span> <span>Serrano</span></p></div>
+          <figcaption>Elite triathlete. Uses Rebel for training and recovery.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="pf-big">
+      <blockquote class="pq rv"><p>"I won the RHA lottery when I ended up with the team. I could not have placed my care in better hands."</p><footer><b>Tori Bourguignon</b>, Rebel member</footer></blockquote>
+      <blockquote class="pq rv"><p>"The communication, information, and somebody, a professional in each aspect, to decipher the data points and make a comprehensive executable plan is worth every penny."</p><footer><b>Steve Brudner</b>, Rebel member</footer></blockquote>
+    </div>
+    <div class="pf-rail" role="region" aria-label="Member reviews" tabindex="0">
+      <blockquote class="pr-q"><p>"I'd been tracking everything for years. Oura, CGM, quarterly labs. But no one was connecting the dots until Rebel."</p><footer><b>Derek N.</b>, CEO</footer></blockquote>
+      <blockquote class="pr-q"><p>"Before discovering RHA, I felt uncertain about my overall health and unsure of the direction to take. But their platform, super-knowledgeable staff, and spot-on guidance brought to light the areas I needed to focus on... I can't recommend it enough."</p><footer><b>Brian F.</b>, Rebel member</footer></blockquote>
+      <blockquote class="pr-q"><p>"My husband and I decided I'd be the guinea pig to try it for a year... Now, a year later, we still agree it's the best medical decision we've ever made."</p><footer><b>Marsha F.</b>, Rebel member</footer></blockquote>
+      <blockquote class="pr-q"><p>"My family sees it, and my boys mirror it. They tell everyone how healthy they are because they exercise and eat like me. It has been family changing."</p><footer><b>Aaron S.</b>, Rebel member</footer></blockquote>
+    </div>
+    <p class="pf-disc">Results vary. Member and athlete stories are not a guarantee of specific outcomes.</p>
+  </div>
+</section>
+
+<section class="tm" aria-labelledby="team-h">
+  <div class="wrap tm-grid">
+    <figure class="tm-ph"><img src="athlete-assets/crew-1800.webp" srcset="athlete-assets/crew-828.webp 828w, athlete-assets/crew-1280.webp 1280w, athlete-assets/crew-1800.webp 1800w" sizes="(max-width:720px) 100vw, (max-width:1248px) 40vw, 460px" alt="A rowing eight seen from above on dark water" width="1280" height="1651" loading="lazy" decoding="async"></figure>
+    <div class="tm-body">
+      <h2 id="team-h" class="sh disp"><span>Meet the medical</span> <span>team built</span> <span>around you</span></h2>
+      <p class="tm-intro">Classical training, current perspectives. Our doctors are board-certified and trained in traditional medicine, and they focus on longevity and performance, not just sick care. Everyone on your team works from the same data and the same plan.</p>
+      <ul class="tm-leads">
+        <li class="rv"><img src="athlete-assets/alec-395.webp" srcset="athlete-assets/alec-240.webp 240w, athlete-assets/alec-395.webp 395w" sizes="120px" width="395" height="480" alt="Dr. Alec Weir" loading="lazy" decoding="async"><div><h3>Dr. Alec Weir</h3><p class="role">Chief Medical Officer</p><p class="what">Leads the physician team and the clinical standards every plan is built on.</p></div></li>
+        <li class="rv"><img src="athlete-assets/dani-395.webp" srcset="athlete-assets/dani-240.webp 240w, athlete-assets/dani-395.webp 395w" sizes="120px" width="395" height="480" alt="Dr. Dani Urcuyo" loading="lazy" decoding="async"><div><h3>Dr. Dani Urcuyo</h3><p class="role">Clinical Lead</p><p class="what">Cleveland Clinic-trained and a CrossFit Games finalist who knows what it takes to perform and recover.</p></div></li>
+      </ul>
+      <ol class="roster">
+        <li class="rv"><span class="n disp" aria-hidden="true">01</span><h3 class="disp">Physician</h3><p>Your physician leads your medical strategy for long-term health and performance. They review diagnostics, monitor biomarkers and adjust your plan as your body adapts.</p></li>
+        <li class="rv"><span class="n disp" aria-hidden="true">02</span><h3 class="disp">Physical therapist</h3><p>Your physical therapist combines clinical insight with performance training to improve movement and reduce injury risk. Programs support strength and long-term mobility.</p></li>
+        <li class="rv"><span class="n disp" aria-hidden="true">03</span><h3 class="disp">Registered dietitian</h3><p>Your dietitian builds nutrition strategies that support your health and performance goals. They interpret lab work and guide changes based on how your body responds.</p></li>
+        <li class="rv"><span class="n disp" aria-hidden="true">04</span><h3 class="disp">Strength coach</h3><p>Your strength coach designs training programs that improve movement, strength and recovery. Workouts are adjusted as your performance progresses.</p></li>
+        <li class="rv"><span class="n disp" aria-hidden="true">05</span><h3 class="disp">Genetic counselor</h3><p>Your genetic counselor reads your genetic and lifestyle data to guide personalized recommendations that fit how your body adapts and performs.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="hw" aria-labelledby="how-h">
+  <div class="hw-band">
+    <picture>
+      <source media="(max-width:720px)" srcset="athlete-assets/track-p-828.webp 828w, athlete-assets/track-p-1170.webp 1170w" sizes="100vw" width="828" height="927">
+      <img src="athlete-assets/track-d-1440.webp" srcset="athlete-assets/track-d-1440.webp 1440w, athlete-assets/track-d-2560.webp 2560w" sizes="100vw" alt="Runners casting long shadows across the lanes of a running track, seen from above" width="1440" height="806" loading="lazy" decoding="async">
+    </picture>
+    <h2 id="how-h" class="sh disp">How Rebel works</h2>
+  </div>
+  <ol class="lanes">
+    <li class="rv"><span class="lane-n disp" aria-hidden="true">1</span><h3 class="disp">Share your goals</h3><p>Start with a conversation. If you join, your physician reviews your health history, any recent testing and what you want to be able to do.</p></li>
+    <li class="rv"><span class="lane-n disp" aria-hidden="true">2</span><h3 class="disp">Get one plan from your whole team</h3><p>Your physician, dietitian and strength coach bring your medical care, nutrition and training together. You'll know what to focus on first, and why.</p></li>
+    <li class="rv"><span class="lane-n disp" aria-hidden="true">3</span><h3 class="disp">Adjust as life changes</h3><p>Message your physician when a question comes up. When your race calendar, training block or goals shift, your team can work through what needs to change with you.</p></li>
+  </ol>
+</section>
+
+<section class="bn fog" aria-labelledby="bens-h">
+  <div class="wrap">
+    <h2 id="bens-h" class="sh long disp"><span>The benefits of having</span> <span>a full health team</span> <span>managing your health</span></h2>
+  </div>
+  <figure class="bn-ph"><img src="athlete-assets/grip-2400.webp" srcset="athlete-assets/grip-828.webp 828w, athlete-assets/grip-1440.webp 1440w, athlete-assets/grip-2400.webp 2400w" sizes="100vw" alt="An athlete chalking his hands over a loaded barbell in a gym" width="1440" height="605" loading="lazy" decoding="async"></figure>
+  <div class="bn-rail" role="region" aria-label="The eight benefits" tabindex="0" data-rail>
+    <ul class="bx">
+      <li><h3 class="disp">One personalized plan for your health</h3><p>A coordinated care and optimization plan, designed together by your physician, dietitian and strength coach.</p></li>
+      <li><h3 class="disp">Biometrics tracked directly by your health team</h3><p>Your team reads your lab work, wearables and training data side by side to track your progress.</p></li>
+      <li><h3 class="disp">On-demand physician access</h3><p>Message your doctor anytime and get timely virtual visits by voice or video.</p></li>
+      <li><h3 class="disp">Access to the latest diagnostics and testing</h3><p>Test the markers that matter for your plan, including DEXA, VO2 max and coronary calcium.</p></li>
+      <li><h3 class="disp">Care built around your risk profile</h3><p>Your physician looks at your history and your numbers and screens early, so your plan reflects what they find.</p></li>
+      <li><h3 class="disp">Daily performance optimization</h3><p>Training, nutrition and recovery tuned to how you want to perform day to day.</p></li>
+      <li><h3 class="disp">A plan that adapts</h3><p>With every season, race or goal you reach or set, your team adjusts your plan to match.</p></li>
+      <li><h3 class="disp">Ongoing coaching</h3><p>Continuous coaching on fitness, nutrition, supplements and more. We don't sell supplements, so the advice stays honest.</p></li>
+    </ul>
+  </div>
+  <p class="bx-count" aria-hidden="true" data-rail-count></p>
+</section>
+
+<section class="mg" aria-labelledby="manage-h">
+  <picture class="mg-bg" aria-hidden="true">
+    <source media="(max-width:720px)" srcset="athlete-assets/peak-p-828.webp 828w, athlete-assets/peak-p-1170.webp 1170w" sizes="100vw" width="828" height="596">
+    <img src="athlete-assets/peak-d-1100.webp" srcset="athlete-assets/peak-d-1100.webp 1100w, athlete-assets/peak-d-1800.webp 1800w" sizes="(max-width:1024px) 56vw, 50vw" alt="" width="1100" height="1089" loading="lazy" decoding="async">
+  </picture>
+  <div class="wrap mg-in">
+    <h2 id="manage-h" class="sh disp">What we manage</h2>
+    <ul class="wall disp dr"><li>Athletic performance</li> <li>Injury recovery and joint care</li> <li>VO2 max testing</li> <li>DEXA scans</li> <li>Blood biomarkers</li> <li>Men's hormones</li> <li>Women's hormones</li> <li>Metabolic health</li> <li>Diet optimization</li> <li>Supplement protocols</li> <li>Peptides and advanced protocols</li> <li>Optimization and longevity</li> <li>Weight management</li> <li>Early screening</li> <li>Advanced diagnostics</li></ul>
+    <p class="tier-note">What goes into your plan is decided case by case by your physician based on your clinical needs.</p>
+  </div>
+</section>
+
+<section class="pr" id="price" aria-labelledby="price-h">
+  <div class="wrap pr-grid">
+    <div>
+      <h2 id="price-h" class="pr-h">One membership for the whole team, all year</h2>
+      <p class="pr-amt"><b class="disp">$7,970</b> <span>a year</span></p>
+      <p class="pr-what">Annual membership, about $22 a day</p>
+    </div>
+    <div>
+      <ul class="pr-inc"><li>A physician-led team: board-certified physicians, dietitians, strength coaches and genetic counseling</li><li>On-demand physician access. Message your doctor anytime</li><li>Timely virtual visits, 100% virtual, in all 50 states</li><li>One coordinated plan that adjusts as your numbers change</li><li>The 10-Tier Longevity Protocol, paced by your physician</li><li>Access to over 3,000 diagnostic tests (cash pay, billed separately)</li></ul>
+      <a class="btn" href="#form" data-cta="price">Book a free call <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></a>
+      <p class="fine-print">Labs and specialty tests are cash pay and billed separately.</p>
+    </div>
+  </div>
+</section>
+<section class="sec book fin" id="book" aria-labelledby="book-h">
+  <picture class="fin-sky" aria-hidden="true">
+    <source media="(max-width:720px)" srcset="athlete-assets/dawn-p-828.webp 828w, athlete-assets/dawn-p-1170.webp 1170w" sizes="100vw" width="828" height="616">
+    <img src="athlete-assets/dawn-d-1440.webp" srcset="athlete-assets/dawn-d-1440.webp 1440w, athlete-assets/dawn-d-2560.webp 2560w" sizes="100vw" alt="" width="1440" height="751" loading="lazy" decoding="async">
+  </picture>
+  <h2 class="fin-h disp" id="book-h">Your new <br class="bp">prime <br>has just <br class="bp">begun.</h2>
+  <div class="fin-fg dr" aria-hidden="true">
+    <picture class="fin-hill">
+      <source media="(max-width:720px)" srcset="athlete-assets/hillo-p-828.webp 828w, athlete-assets/hillo-p-1170.webp 1170w" sizes="100vw" width="828" height="552">
+      <img src="athlete-assets/hillo-d-1440.webp" srcset="athlete-assets/hillo-d-1440.webp 1440w, athlete-assets/hillo-d-2560.webp 2560w" sizes="100vw" alt="" width="1440" height="630" loading="lazy" decoding="async">
+    </picture>
+    <picture>
+      <source media="(max-width:720px)" srcset="athlete-assets/climber-p.webp" width="178" height="212">
+      <img class="fin-climber" src="athlete-assets/climber-d.webp" alt="" width="227" height="245" loading="lazy" decoding="async">
+    </picture>
+  </div>
+  <div class="wrap book-grid">
+    <div>
+      <p class="fin-sub">Book your free call and get started with Rebel Health today.</p>
+      <p class="lede" style="margin-top:16px">Three quick questions, then pick a time in the next 3 business days. It takes about a minute.</p>
+      <ul class="expect">
+        <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M15 10l4.553 -2.276a1 1 0 0 1 1.447 .894v6.764a1 1 0 0 1 -1.447 .894l-4.553 -2.276v-4z" /> <path d="M3 6m0 2a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2z" /> </svg><div><b>A real conversation</b><span>We'll ask about your training, what you've tried and where you want to go.</span></div></li>
+        <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M9 7m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" /> <path d="M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" /> <path d="M16 3.13a4 4 0 0 1 0 7.75" /> <path d="M21 21v-2a4 4 0 0 0 -3 -3.85" /> </svg><div><b>Bring your partner</b><span>Many members decide together. Partners are welcome on the call.</span></div></li>
+        <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M11.46 20.846a12 12 0 0 1 -7.96 -14.846a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 -.09 7.06" /> <path d="M15 19l2 2l4 -4" /> </svg><div><b>A straight answer</b><span>If Rebel isn't right for you, we'll tell you.</span></div></li>
+      </ul>
+    </div>
+
+    <div class="form" id="form" data-state="q1">
+      <button class="sheet-x" id="sheet-x" type="button" aria-label="Close the form" hidden><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M18 6l-12 12" /> <path d="M6 6l12 12" /> </svg></button>
+      <div id="progwrap">
+        <div class="prog"><span id="steplabel" aria-live="polite">Question 1 of 3</span><button class="back" id="back" type="button" hidden><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M5 12l6 6" /> <path d="M5 12l6 -6" /> </svg> Back</button></div>
+        <div class="bar"><i id="bar"></i></div>
+      </div>
+
+      <div class="step on" data-step="q1">
+        <h3>What would help most right now?</h3>
+        <div class="opts" role="group" aria-label="What would help most right now">
+          <button class="opt" aria-pressed="false" type="button">One team running my whole health picture<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
+          <button class="opt" aria-pressed="false" type="button">A doctor who goes further than "you're fine"<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
+          <button class="opt" aria-pressed="false" type="button">Training and performance with medical oversight<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
+          <button class="opt" aria-pressed="false" type="button">I'm looking into this for my partner or family<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
+        </div>
+      </div>
+
+      <div class="step" data-step="q2">
+        <h3>Membership is an annual investment</h3>
+        <div class="pricebox"><b>$7,970</b><span>a year</span></div>
+        <p class="help">If Rebel is the right fit, is this an investment you're ready to make?</p>
+        <div class="opts" role="group" aria-label="Ready to invest">
+          <button class="opt" aria-pressed="false" data-a="yes" type="button">Yes, if it's the right fit<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
+          <button class="opt" aria-pressed="false" data-a="yes-partner" type="button">Yes, and I'll decide with my partner<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
+          <button class="opt" aria-pressed="false" data-a="not-now" type="button">Not right now<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
+        </div>
+      </div>
+
+      <div class="step" data-step="q3">
+        <h3>Where should our team reach you?</h3>
+        <p class="help">We'll use these to set up your call and send you a few notes before it.</p>
+        <form id="contact" method="post" action="#" novalidate>
+          <div class="fields">
+            <div class="field"><label for="fn">First name</label><input id="fn" name="first_name" autocomplete="given-name" required><span class="errm" id="fn-err">Add your first name</span></div>
+            <div class="field"><label for="em">Email</label><input id="em" name="email" type="email" autocomplete="email" inputmode="email" required><span class="errm" id="em-err">Check this email address</span></div>
+            <div class="field"><label for="ph">Mobile number</label><input id="ph" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="ph-hint"><span class="hint" id="ph-hint">US numbers only</span><span class="errm" id="ph-err">Add a 10-digit US mobile number</span></div>
+            <div class="field"><label for="st">State</label>
+              <select id="st" name="state" autocomplete="address-level1" required>
+                <option value="">Select</option>
+                <option>Alabama</option>
+                <option>Alaska</option>
+                <option>Arizona</option>
+                <option>Arkansas</option>
+                <option>California</option>
+                <option>Colorado</option>
+                <option>Connecticut</option>
+                <option>Delaware</option>
+                <option>District of Columbia</option>
+                <option>Florida</option>
+                <option>Georgia</option>
+                <option>Hawaii</option>
+                <option>Idaho</option>
+                <option>Illinois</option>
+                <option>Indiana</option>
+                <option>Iowa</option>
+                <option>Kansas</option>
+                <option>Kentucky</option>
+                <option>Louisiana</option>
+                <option>Maine</option>
+                <option>Maryland</option>
+                <option>Massachusetts</option>
+                <option>Michigan</option>
+                <option>Minnesota</option>
+                <option>Mississippi</option>
+                <option>Missouri</option>
+                <option>Montana</option>
+                <option>Nebraska</option>
+                <option>Nevada</option>
+                <option>New Hampshire</option>
+                <option>New Jersey</option>
+                <option>New Mexico</option>
+                <option>New York</option>
+                <option>North Carolina</option>
+                <option>North Dakota</option>
+                <option>Ohio</option>
+                <option>Oklahoma</option>
+                <option>Oregon</option>
+                <option>Pennsylvania</option>
+                <option>Rhode Island</option>
+                <option>South Carolina</option>
+                <option>South Dakota</option>
+                <option>Tennessee</option>
+                <option>Texas</option>
+                <option>Utah</option>
+                <option>Vermont</option>
+                <option>Virginia</option>
+                <option>Washington</option>
+                <option>West Virginia</option>
+                <option>Wisconsin</option>
+                <option>Wyoming</option>
+              </select><span class="errm" id="st-err">Choose your state</span></div>
+          </div>
+          <fieldset class="sms">
+            <legend>Text messages (optional)</legend>
+            <p class="sms-copy" id="sms-copy">By ticking the box, you agree to receive text messages from Rebel Health Alliance at the mobile number above, including reminders about your call and occasional updates. Texts may be sent using automated technology. Consent isn't a condition of booking or buying anything. Message frequency varies. Msg and data rates may apply. Reply STOP to opt out or HELP for help. Privacy Policy: <a href="https://rebelhealthalliance.io/pages/privacy-policy">rebelhealthalliance.io/pages/privacy-policy</a></p>
+            <label class="consent"><input type="checkbox" name="sms_consent" id="sms" aria-describedby="sms-copy"> Yes, text me</label>
+          </fieldset>
+          <div class="hp" aria-hidden="true"><label for="rha-hp">Leave this field empty</label><input id="rha-hp" name="rha_hp" tabindex="-1" autocomplete="off"></div>
+          <button class="btn" type="submit" id="contact-btn"><span id="contact-btn-t">See open times</span> <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
+          <p class="form-err" id="contact-err" role="alert"></p>
+          <p class="privacy"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6z" /> <path d="M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0" /> <path d="M8 11v-4a4 4 0 1 1 8 0v4" /> </svg> Private. Please don't include health details here.</p>
+        </form>
+      </div>
+
+      <div class="step" data-step="cal">
+        <h3>Pick a time</h3>
+        <p class="help">A 30-minute video call with our team. Times shown are for the next 3 business days.</p>
+        <div class="cal-live" id="cal-live" hidden></div>
+        <div id="cal-demo" hidden>
+          <div class="days d3" role="group" aria-label="Day" id="days"></div>
+          <div class="slots" id="slots"></div>
+          <p class="tz">Times in Eastern Time (ET).</p>
+          <button class="btn" id="confirm" type="button" disabled>Book this time <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></button>
+          <p class="pv-note">Sample times for this preview. The live page shows the real Calendly calendar here.</p>
+        </div>
+        <p class="more" id="more-ask">None of these times work? <button class="linkbtn" id="moretimes" type="button">Ask our team for more times</button></p>
+        <p class="more" id="more-done" hidden>Our team will call you with more times. You can still pick one above.</p>
+        <p class="form-err" id="more-err" role="alert"></p>
+      </div>
+
+      <div class="step" data-step="full">
+        <div class="state-ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" /> </svg></div>
+        <h3>We've got your details</h3>
+        <p class="help">Our calendar is fully booked for the next 3 business days, so our team will call you to find a time.</p>
+        <div class="booked-card"><b class="js-phone"></b><span>We'll call you on this number.</span></div>
+        <ul class="next">
+          <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" /> <path d="M9 12l2 2l4 -4" /> </svg> You don't need to do anything else.</li>
+          <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M9 7m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" /> <path d="M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" /> <path d="M16 3.13a4 4 0 0 1 0 7.75" /> <path d="M21 21v-2a4 4 0 0 0 -3 -3.85" /> </svg> Deciding with your partner? They're welcome on the call.</li>
+        </ul>
+        <p class="privacy">Wrong number? <button class="linkbtn sm" type="button" data-goto="q3">Edit it</button></p>
+      </div>
+
+      <div class="step" data-step="more">
+        <div class="state-ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" /> </svg></div>
+        <h3>We'll call you with more times</h3>
+        <p class="help">Our team will call you to find a time that works for you.</p>
+        <div class="booked-card"><b class="js-phone"></b><span>We'll call you on this number.</span></div>
+        <ul class="next">
+          <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" /> <path d="M9 12l2 2l4 -4" /> </svg> You don't need to do anything else.</li>
+          <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M4 7a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12z" /> <path d="M16 3v4" /> <path d="M8 3v4" /> <path d="M4 11h16" /> <path d="M11 15h1" /> <path d="M12 15v3" /> </svg> <span>Found a time after all? <button class="linkbtn sm" type="button" data-goto="cal">Go back to the calendar</button></span></li>
+        </ul>
+      </div>
+
+      <div class="step" data-step="booked">
+        <div class="state-ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M4 7a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12z" /> <path d="M16 3v4" /> <path d="M8 3v4" /> <path d="M4 11h16" /> <path d="M11 15h1" /> <path d="M12 15v3" /> </svg></div>
+        <h3>You're booked</h3>
+        <div class="booked-card"><b id="bookedtime">Your call is booked</b><span>A 30-minute video call. The link is in your confirmation email.</span></div>
+        <ul class="next">
+          <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" /> </svg> Our team will call to confirm. It takes two minutes.</li>
+          <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z" /> <path d="M3 7l9 6l9 -6" /> </svg> Before your call, we'll email you a few notes.</li>
+          <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M9 7m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" /> <path d="M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" /> <path d="M16 3.13a4 4 0 0 1 0 7.75" /> <path d="M21 21v-2a4 4 0 0 0 -3 -3.85" /> </svg> Deciding with your partner? They're welcome on the call.</li>
+        </ul>
+      </div>
+
+      <div class="step" data-step="notready">
+        <div class="state-ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z" /> <path d="M3 7l9 6l9 -6" /> </svg></div>
+        <h3>Thanks for being straight with us</h3>
+        <p class="help">No call needed right now. Over the next few weeks, John will send you a few short notes on how he thinks about long-term health. If your timing changes, just reply to any of them.</p>
+        <p class="help">In the meantime, follow along on Instagram or watch the full episodes on <a class="inl" href="https://www.youtube.com/@rebelhealthalliance" target="_blank" rel="noopener">YouTube</a>.</p>
+        <a class="btn btn-ghost" href="https://www.instagram.com/rebelhealth_/" target="_blank" rel="noopener" data-cta="instagram">Follow us on Instagram <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec faq" aria-labelledby="faq-h">
+  <div class="wrap faq-grid">
+    <div><h2 id="faq-h" class="h2">Questions we hear a lot</h2><p class="lede" style="margin-top:16px">Still have a question? Ask it on the call. That's what it's for.</p></div>
+    <div>
+      <details><summary>I already have a coach. Why would I need Rebel?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M6 9l6 6l6 -6" /> </svg></summary><p>A coach reads your performance. Your Rebel team looks at your body too: your labs, your recovery and your history, alongside your training. Your physician leads the plan and works with your coach, so you both work from the same data.</p></details>
+      <details><summary>What happens when my training or race schedule changes?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M6 9l6 6l6 -6" /> </svg></summary><p>Tell your team when your race calendar or training block shifts. Your physician, dietitian and strength coach work through what needs to change with you.</p></details>
+      <details><summary>Can I keep my health plan?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M6 9l6 6l6 -6" /> </svg></summary><p>Yes. Many members keep a health plan for hospital and emergency care. Rebel is the physician-led team that runs your health with you, alongside it.</p></details>
+      <details><summary>What's included in the $7,970?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M6 9l6 6l6 -6" /> </svg></summary><p>Your coordinated team (physicians, dietitians, strength coaches and genetic counseling), on-demand physician access, timely virtual visits, the 10-Tier Longevity Protocol and one plan for the year. Labs and specialty tests are cash pay and billed separately.</p></details>
+      <details><summary>What is the Longevity Protocol?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M6 9l6 6l6 -6" /> </svg></summary><p>Our own 10-tier program, built by our physicians. It runs from Foundation through Maintenance. Your physician decides which tiers fit you and when, so you move through it at your own pace.</p></details>
+      <details><summary>Am I signing up for life?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M6 9l6 6l6 -6" /> </svg></summary><p>No. Membership is annual. The first year builds the foundation: your baseline, your team and your plan. Then you decide.</p></details>
+      <details><summary>Can I decide with my partner?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M6 9l6 6l6 -6" /> </svg></summary><p>Yes. Many members decide together. Send them this page, or bring them on the call.</p><button class="btn btn-ghost btn-sm" id="share" type="button"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M6 12m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" /> <path d="M18 6m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" /> <path d="M18 18m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" /> <path d="M8.7 10.7l6.6 -3.4" /> <path d="M8.7 13.3l6.6 3.4" /> </svg> Share this page</button><span class="copied" id="copied">Link copied</span></details>
+      <details><summary>Do I have to leave my doctor or trainer?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M6 9l6 6l6 -6" /> </svg></summary><p>No. Keep the people who are working for you. Your Rebel physician leads your plan, and the team coordinates with everyone else so you all work from the same one.</p></details>
+      <details><summary>Is it really all virtual?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M6 9l6 6l6 -6" /> </svg></summary><p>Yes. 100% virtual, in all 50 states. No waiting rooms or two-hour visits, and your team comes with you when you travel.</p></details>
+      <details><summary>What happens on the call?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M6 9l6 6l6 -6" /> </svg></summary><p>A conversation about what you've tried, what's not working and where you want to go. If Rebel is a fit, we explain how membership would work for you. If it isn't, we'll tell you. There's no pressure to decide on the call.</p></details>
+      <details><summary>Will you try to sell me supplements?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M6 9l6 6l6 -6" /> </svg></summary><p>No. We don't sell supplements and we don't sell products. If something in your cabinet isn't earning its place, your team will tell you.</p></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span class="logo"><svg viewBox="0 0 431 40" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rebel Health Alliance"> <path d="M81.3141 31.7481H77.0748V39.4533H73.0625V19.8037H82.7004C84.0779 19.8304 85.1374 19.9993 85.8798 20.3102C86.6218 20.6216 87.2507 21.0789 87.7661 21.6834C88.1928 22.1811 88.5305 22.7321 88.7791 23.3366C89.0278 23.9411 89.1525 24.6297 89.1525 25.4026C89.1525 26.3359 88.917 27.2533 88.4457 28.1552C87.9748 29.0575 87.1972 29.6949 86.1129 30.0682C87.0195 30.4326 87.6615 30.9504 88.0391 31.6211C88.4167 32.2922 88.6057 33.3165 88.6057 34.694V36.0137C88.6057 36.9114 88.6413 37.5201 88.7121 37.84C88.8186 38.3465 89.0676 38.7194 89.4588 38.9599V39.4529H84.9399C84.8152 39.0176 84.7265 38.6664 84.6735 38.3996C84.567 37.8489 84.5089 37.2847 84.5 36.7065L84.4737 34.8802C84.4559 33.6275 84.227 32.7918 83.7871 32.3739C83.3472 31.9565 82.5227 31.7474 81.3141 31.7474V31.7481ZM83.8068 28.1757C84.6243 27.8024 85.0332 27.0647 85.0332 25.963C85.0332 24.7722 84.6379 23.9721 83.8471 23.5635C83.4025 23.3324 82.7361 23.217 81.8473 23.217H77.0748V28.496H81.7273C82.6516 28.496 83.3448 28.3891 83.8068 28.1757Z" fill="white"/> <path d="M106.362 30.8683H96.8174V35.9208H107.695V39.4533H92.8047V19.8037H107.215V23.2832H96.817V27.4554H106.362V30.8679L106.362 30.8683Z" fill="white"/> <path d="M119.866 39.4533H110.961V19.8037H120.506C122.914 19.8393 124.62 20.5368 125.625 21.8968C126.229 22.7321 126.531 23.732 126.531 24.8961C126.531 26.0958 126.229 27.06 125.625 27.7889C125.287 28.1978 124.789 28.5711 124.132 28.9088C125.136 29.2732 125.894 29.851 126.405 30.6421C126.916 31.4329 127.171 32.3929 127.171 33.5217C127.171 34.6858 126.878 35.7302 126.292 36.6542C125.919 37.2673 125.452 37.7831 124.892 38.2005C124.261 38.6803 123.516 39.0091 122.659 39.1869C121.801 39.3646 120.87 39.4533 119.866 39.4533ZM121.813 27.0558C122.346 26.7359 122.612 26.1628 122.612 25.336C122.612 24.4209 122.257 23.8164 121.546 23.5229C120.932 23.3188 120.15 23.2162 119.199 23.2162H114.88V27.5488H119.706C120.568 27.5488 121.27 27.3842 121.812 27.0554L121.813 27.0558ZM119.773 30.8021H114.881V36.0408H119.706C120.568 36.0408 121.239 35.9254 121.719 35.6942C122.59 35.2675 123.026 34.45 123.026 33.2414C123.026 32.2194 122.604 31.5173 121.759 31.1351C121.288 30.9217 120.626 30.811 119.773 30.8021H119.773Z" fill="white"/> <path d="M144.292 30.8683H134.747V35.9208H145.625V39.4533H130.734V19.8037H145.145V23.2832H134.747V27.4554H144.292V30.8683Z" fill="white"/> <path d="M148.82 19.8047H152.926V35.9218H162.658V39.4543H148.821V19.8047H148.82Z" fill="white"/> <path d="M187.682 39.4533V30.6816H180.004V39.4533H175.938V19.8037H180.004V27.2955H187.682V19.8037H191.761V39.4533H187.682Z" fill="white"/> <path d="M209.354 30.8683H199.809V35.9208H210.687V39.4533H195.797V19.8037H210.208V23.2832H199.809V27.4554H209.354V30.8683Z" fill="white"/> <path d="M225.391 35.4148H218.152L216.793 39.4543H212.5L219.512 19.8047H224.151L231.109 39.4543H226.657L225.391 35.4148ZM224.244 32.0291L221.791 24.2972L219.259 32.0291H224.244Z" fill="white"/> <path d="M233.609 19.8047H237.715V35.9218H247.447V39.4543H233.61L233.609 19.8047Z" fill="white"/> <path d="M262.542 19.8037V23.2832H256.663V39.4533H252.531V23.2832H246.625V19.8037H262.542Z" fill="white"/> <path d="M276.666 39.4533V30.6816H268.988V39.4533H264.922V19.8037H268.988V27.2955H276.666V19.8037H280.745V39.4533H276.666Z" fill="white"/> <path d="M307.016 35.4139H299.777L298.418 39.4533H294.125L301.137 19.8037H305.776L312.734 39.4533H308.282L307.016 35.4139ZM305.869 32.0281L303.416 24.2962L300.884 32.0281H305.869Z" fill="white"/> <path d="M315.234 19.8047H319.34V35.9218H329.072V39.4543H315.235L315.234 19.8047Z" fill="white"/> <path d="M331.906 19.8047H336.012V35.9218H345.744V39.4543H331.907L331.906 19.8047Z" fill="white"/> <path d="M348.266 19.8037H352.345V39.4533H348.266V19.8037Z" fill="white"/> <path d="M367.672 35.4148H360.434L359.074 39.4543H354.781L361.793 19.8047H366.432L373.391 39.4543H368.938L367.672 35.4148H367.672ZM366.525 32.0291L364.073 24.2972L361.54 32.0291H366.525Z" fill="white"/> <path d="M391.777 39.4533H387.671L379.646 25.4959V39.4533H375.82V19.8037H380.126L387.951 33.521V19.8037H391.777L391.777 39.4533Z" fill="white"/> <path d="M409.467 37.9866C408.001 39.3285 406.126 39.9996 403.842 39.9996C401.015 39.9996 398.794 39.093 397.176 37.2803C395.559 35.4587 394.75 32.9613 394.75 29.7885C394.75 26.3582 395.67 23.7141 397.51 21.8568C399.109 20.2392 401.144 19.4307 403.615 19.4307C406.921 19.4307 409.338 20.515 410.867 22.6832C411.712 23.9011 412.165 25.1225 412.227 26.3489H408.121C407.855 25.4071 407.512 24.6958 407.094 24.2159C406.348 23.3628 405.242 22.9361 403.775 22.9361C402.282 22.9361 401.105 23.5383 400.243 24.7426C399.38 25.947 398.95 27.6509 398.95 29.8551C398.95 32.0594 399.405 33.7102 400.316 34.8077C401.227 35.9052 402.384 36.4539 403.788 36.4539C405.229 36.4539 406.326 35.983 407.081 35.0408C407.499 34.5343 407.846 33.7745 408.121 32.7614H412.187C411.832 34.9033 410.925 36.6452 409.468 37.987L409.467 37.9866Z" fill="white"/> <path d="M428.995 30.8683H419.45V35.9208H430.328V39.4533H415.438V19.8037H429.848V23.2832H419.45V27.4554H428.995V30.8683Z" fill="white"/> <path d="M35.6648 0.054893C35.7105 -0.0182977 35.817 -0.0182977 35.8627 0.054893L58.8988 37.1355C59.592 38.1981 58.9465 39.4214 57.7185 39.569C57.7135 39.5698 57.708 39.5698 57.703 39.5701C49.4371 39.6627 41.17 39.557 32.9037 39.5473C32.8635 39.5473 32.8263 39.5264 32.805 39.4923L20.0109 18.928C19.9652 18.8548 19.8587 18.8548 19.813 18.928L11.2358 32.6561L11.2946 32.7154L15.2593 32.6554C15.2988 32.6546 15.3356 32.6341 15.3565 32.6004L20.0102 25.126L20.0946 25.1198L24.024 31.5501C24.0469 31.5873 24.0469 31.6342 24.024 31.6714L19.3054 39.4718C19.2844 39.5066 19.2465 39.5279 19.2058 39.5279L1.48128 39.5698C1.47586 39.5698 1.47044 39.5698 1.46502 39.569C0.266858 39.4292 -0.400765 38.2407 0.26105 37.1912L19.8816 5.71498C19.9029 5.6809 19.9404 5.65999 19.9803 5.65999H19.9854C20.026 5.65999 20.0636 5.68128 20.0849 5.71575L36.554 32.6654C36.5753 32.6999 36.6136 32.7212 36.6539 32.7212C47.7498 32.7212 36.7488 32.7212 47.7789 32.7154C47.8703 32.7154 47.9264 32.6147 47.878 32.5372L35.8426 13.1963C35.7973 13.1235 35.6912 13.1227 35.6455 13.1951L31.9956 18.9338C31.9495 19.0063 31.8442 19.0059 31.7985 18.9331L27.8745 12.6727C27.8509 12.6348 27.8509 12.5872 27.8745 12.5492L35.6648 0.054893Z" fill="white"/> </svg> </span>
+    <p>Rebel Health Alliance does not provide emergency or in-person care. If you have a medical emergency, call 911.</p>
+    <p>Beyond our base panel of bloodwork, DEXA scans, VO2 max, and CAC, all diagnostics, tests, hormone protocols, peptides and other treatments each member receives are dependent on clinical circumstances, physician's discretion, and medical indications. Our testing and protocols are precision and determined on a case-by-case basis. Ask your doctor to learn more.</p>
+    <p>Member and athlete stories are shared with permission. Individual experiences vary.</p>
+    <p>&copy; 2026 RHA Systems A Incorporated. rebelhealthalliance.io &middot; <a href="https://rebelhealthalliance.io/policies/privacy-policy">Privacy</a> &middot; <a href="https://rebelhealthalliance.io/pages/terms-of-service">Terms</a></p>
+  </div>
+</footer>
+
+<div class="mcta" id="mcta"><a class="btn" href="#form" data-cta="sticky">Book a free call <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"> <path d="M5 12l14 0" /> <path d="M13 18l6 -6" /> <path d="M13 6l6 6" /> </svg></a><p>Free call. Times in the next 3 business days.</p></div>
+
+<script>
+(function(){
+  var params=new URLSearchParams(location.search);
+  var CAPTURE=params.has('capture')&&!/(^|\.)rebelhealthalliance\.io$/.test(location.hostname.replace(/\.$/,''));
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  window.dataLayer=window.dataLayer||[];
+  function track(ev,data){var o={event:ev,page_variant:'athlete-v3'};for(var k in data)o[k]=data[k];window.dataLayer.push(o);}
+
+  var phoneMq=window.matchMedia('(max-width:720px)');
+  /* run fn at most once per frame (resize and scroll handlers) */
+  var rafOnce=function(fn){var busy=false;return function(){if(busy)return;busy=true;requestAnimationFrame(function(){busy=false;fn();});};};
+
+  /* ---------- video: plays in place; new tab and window clicks open YouTube as normal ---------- */
+  var VIDS={intro:{id:'4DVWC0T-9l0',title:'Ed Latimore introduction'},full:{id:'8CU0gHNsB8Q',title:'The Comeback: Ed Latimore documentary'}};
+  function playVideo(box,which){
+    var v=VIDS[which],f=document.createElement('iframe');
+    f.src='https://www.youtube-nocookie.com/embed/'+v.id+'?autoplay=1&rel=0&playsinline=1';
+    f.title=v.title;
+    f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+    f.referrerPolicy='strict-origin-when-cross-origin';
+    f.allowFullscreen=true;
+    f.tabIndex=0;
+    var fr=box.querySelector('.vid-frame');
+    fr.innerHTML='';fr.appendChild(f);box.classList.add('playing');
+    f.focus();
+    track('video_play',{video:which,position:box.getAttribute('data-pos')});
+  }
+  document.querySelectorAll('[data-play]').forEach(function(b){
+    b.addEventListener('click',function(e){
+      if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||(e.button&&e.button!==0))return;
+      e.preventDefault();playVideo(b.closest('.vid'),b.getAttribute('data-play'));
+    });
+    if(b.classList.contains('vid-play'))b.addEventListener('keydown',function(e){
+      if(e.key===' '||e.key==='Spacebar'){e.preventDefault();playVideo(b.closest('.vid'),b.getAttribute('data-play'));}
+    });
+  });
+
+  /* proof: "Watch his film" plays the hero's player, so the page has one player */
+  var filmLink=document.querySelector('[data-film-link]'),heroVid=document.querySelector('.ms .vid');
+  if(filmLink&&heroVid)filmLink.addEventListener('click',function(e){
+    if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||(e.button&&e.button!==0))return;
+    e.preventDefault();
+    heroVid.scrollIntoView({block:'center',behavior:'auto'});
+    if(heroVid.classList.contains('playing')){var fr=heroVid.querySelector('iframe');if(fr)fr.focus();}
+    else playVideo(heroVid,'intro');
+  });
+
+  /* ---------- motion: no library. Three moments: the hero words, the glory wipe, the coach lens.
+     Reduced motion, ?capture and no JavaScript all show the finished state. ---------- */
+  var motionOn=!CAPTURE&&!reduce,rootEl=document.documentElement;
+  var hdrEl=document.querySelector('.hdr'),ms=document.querySelector('.ms'),msWords=ms.querySelector('.ms-words'),bookEl=document.getElementById('book');
+  var run=document.getElementById('gl-run'),stage=run.querySelector('.gl-stage'),night=run.querySelector('.gl-night'),nightIn=run.querySelector('.gl-night-in');
+  if(motionOn){
+    rootEl.classList.add('js');
+    var prog=document.createElement('i');prog.className='hdr-prog';prog.setAttribute('aria-hidden','true');hdrEl.appendChild(prog);
+    /* the held scroll is added only if the visitor has not reached the stage, so it can never push content they are reading */
+    if(run.getBoundingClientRect().top>=innerHeight)run.classList.add('hold');
+    var M={},ticking=false,holding=run.classList.contains('hold');
+    var measure=function(){
+      M.hdr=hdrEl.offsetHeight;M.msH=ms.offsetHeight;M.stageH=stage.offsetHeight;
+      M.runTop=run.getBoundingClientRect().top+window.pageYOffset;M.hold=Math.max(1,run.offsetHeight-M.stageH);
+      M.bookTop=bookEl.getBoundingClientRect().top+window.pageYOffset;
+    };
+    var frame=function(){
+      ticking=false;
+      var y=window.pageYOffset;
+      /* hero: the words sink a little slower than the hill as the page moves */
+      if(y<=M.msH)msWords.style.transform='translate3d(0,'+Math.round(y*.18)+'px,0)';
+      prog.style.transform='scaleX('+Math.max(0,Math.min(1,y/Math.max(1,M.bookTop-M.hdr)))+')';
+      /* glory: while the stage is held, the night layer lifts like a blind. Outer goes up, inner goes down by the same
+         whole pixels, so the letters stay still and only the edge moves (transform only, nothing repaints) */
+      if(holding){
+        /* on phones the blind starts a third of the way up, so the photo is already in view under the headline */
+        var q=(y-(M.runTop-M.hdr))/M.hold,p0=phoneMq.matches?.34:0,p=p0+(1-p0)*Math.max(0,Math.min(1,(q-.05)/.72)),py=Math.round(p*M.stageH);
+        night.style.transform='translate3d(0,'+(-py)+'px,0)';nightIn.style.transform='translate3d(0,'+py+'px,0)';
+      }
+    };
+    var onScroll=function(){if(!ticking){ticking=true;requestAnimationFrame(frame);}};
+    measure();frame();
+    window.addEventListener('scroll',onScroll,{passive:true});
+    window.addEventListener('resize',rafOnce(function(){measure();frame();}));
+    window.addEventListener('load',function(){measure();frame();});
+    /* what starts below the screen arrives as it is reached: .rv fades up; .dr rows draw their lane rule (benefits),
+       the word wall lights up word by word, and the climber on the closing hill walks a short way. Each runs once. */
+    if(!location.hash&&'IntersectionObserver' in window){
+      var late=[].filter.call(document.querySelectorAll('.rv,.dr'),function(el){return el.getBoundingClientRect().top>=innerHeight;});
+      late.forEach(function(el){el.classList.add(el.classList.contains('dr')?'wait':'rv-wait');});
+      var arrive=function(el){
+        if(el.classList.contains('wall')){
+          var ws=el.children,i=0,next=function(){if(i<ws.length){ws[i++].classList.add('on');setTimeout(next,70);}else el.classList.remove('wait');};
+          next();
+        }else el.classList.remove('wait','rv-wait');
+      };
+      var lateObs=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){lateObs.unobserve(e.target);arrive(e.target);}});},{rootMargin:'0px 0px -14% 0px'});
+      late.forEach(function(el){lateObs.observe(el);});
+    }
+  }
+
+  /* ---------- benefits rail (phones): a quiet counter follows the swipe. The rail itself is plain overflow scrolling ---------- */
+  var rail=document.querySelector('[data-rail]'),railCount=document.querySelector('[data-rail-count]');
+  if(rail&&railCount){
+    var panels=rail.querySelectorAll('li');
+    var count=function(){
+      if(!/auto|scroll/.test(getComputedStyle(rail).overflowX)){railCount.textContent='';return;}   /* only where the panels are a swipe rail */
+      var w=panels[1].offsetLeft-panels[0].offsetLeft,i=Math.max(1,Math.min(panels.length,Math.round(rail.scrollLeft/w)+1));
+      if(rail.scrollLeft+rail.clientWidth>=rail.scrollWidth-4)i=panels.length;
+      railCount.textContent=i+' / '+panels.length;
+    };
+    count();
+    rail.addEventListener('scroll',rafOnce(count),{passive:true});
+    window.addEventListener('resize',rafOnce(count));
+  }
+
+  /* ---------- coach lens: drag the divider. Works with a finger (sideways drags only, so the page still scrolls),
+     a mouse, and the keyboard (a hidden range input). Labels show on the side of the divider they belong to. ---------- */
+  var lens=document.querySelector('[data-lens]');
+  if(lens){
+    var wrapEl=lens.parentNode,legend=wrapEl.querySelector('.lens-legend'),below=false;
+    var rng=lens.querySelector('input'),tags=[].slice.call(wrapEl.querySelectorAll('[data-side]')),lx=50,rest=50,edges=[],raf=0,touched=false;
+    /* legend under the photo (phones): a readout is lit while its side has at least this share of the photo */
+    var SHARE={a:[10,22,34,46],b:[8,13,18,23,28,33,38,43]},nth=tags.map(function(t){return t.tagName==='LI'?[].indexOf.call(t.parentNode.children,t):-1;});
+    var edgeCalc=function(){
+      var r=lens.getBoundingClientRect(),a=0,b=100;
+      below=getComputedStyle(legend).position!=='absolute';
+      tags.forEach(function(t){t.classList.remove('off');});
+      edges=tags.map(function(t){var q=t.getBoundingClientRect(),e=[(q.left-r.left)/r.width*100,(q.right-r.left)/r.width*100];if(t.tagName==='LI'&&!below){if(t.getAttribute('data-side')==='a')a=Math.max(a,e[1]);else b=Math.min(b,e[0]);}return e;});
+      /* rest where every readout shows and the line stays off his face: the middle on wide screens, just right of his head
+         on phones (his head ends at 54% of this crop). If readouts on the photo leave no room there, rest between the two groups */
+      rest=phoneMq.matches?56:50;if(!(a<=rest-2&&b>=rest+2))rest=(a+b)/2;
+    };
+    var setX=function(v,fromInput){
+      lx=Math.max(4,Math.min(96,v));lens.style.setProperty('--x',lx+'%');
+      if(!fromInput)rng.value=Math.round(lx);
+      rng.setAttribute('aria-valuetext',Math.round(lx)+' percent coach view, '+(100-Math.round(lx))+' percent team view');
+      tags.forEach(function(t,i){
+        var side=t.getAttribute('data-side'),on;
+        if(below&&nth[i]>-1)on=(side==='a'?lx:100-lx)>=SHARE[side][nth[i]];           /* in the legend: by share */
+        else on=side==='a'?lx>=edges[i][1]:lx<=edges[i][0];                              /* on the photo: by which side it stands on */
+        t.classList.toggle('off',!on);
+      });
+    };
+    var stopSweep=function(){touched=true;if(raf){cancelAnimationFrame(raf);raf=0;}};
+    edgeCalc();setX(rest);
+    var relay=function(){var was=rest;edgeCalc();setX(touched||lx!==was?lx:rest);};
+    window.addEventListener('resize',rafOnce(relay));
+    window.addEventListener('load',relay);
+    rng.addEventListener('input',function(){stopSweep();setX(+rng.value,true);});
+    var d=null;
+    lens.addEventListener('pointerdown',function(e){
+      if(e.button)return;
+      var r=lens.getBoundingClientRect(),px=(e.clientX-r.left)/r.width*100;
+      d={x:e.clientX,y:e.clientY,from:lx,w:r.width,left:r.left,abs:e.pointerType==='mouse'||Math.abs(px-lx)<8,on:e.pointerType==='mouse'};
+      if(d.on){stopSweep();setX(px);}
+      try{lens.setPointerCapture(e.pointerId);}catch(err){}
+    });
+    lens.addEventListener('pointermove',function(e){
+      if(!d)return;
+      var dx=e.clientX-d.x,dy=e.clientY-d.y;
+      if(!d.on){if(Math.abs(dx)<6||Math.abs(dx)<Math.abs(dy))return;d.on=true;stopSweep();}
+      setX(d.abs?(e.clientX-d.left)/d.w*100:d.from+dx/d.w*100);
+    });
+    ['pointerup','pointercancel','lostpointercapture'].forEach(function(n){lens.addEventListener(n,function(){if(d&&d.on)track('lens_move',{position:Math.round(lx)});d=null;});});
+    /* the hint: one sweep when the lens comes into view, unless the visitor got there first */
+    if(motionOn&&'IntersectionObserver' in window&&lens.getBoundingClientRect().top>=innerHeight){
+      setX(90);lx=90;
+      var keys=[[0,90],[.55,14],[1,50]],dur=1900;
+      var ease=function(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;};
+      var lensObs=new IntersectionObserver(function(es){
+        if(!es[0].isIntersecting||touched)return;
+        lensObs.disconnect();
+        var t0=performance.now();keys[2][1]=rest;keys[1][1]=Math.max(6,Math.min(24,rest-18));
+        var step=function(now){
+          var t=Math.min(1,(now-t0)/dur),k=t<keys[1][0]?0:1,a=keys[k],b=keys[k+1],u=ease((t-a[0])/(b[0]-a[0]));
+          setX(a[1]+(b[1]-a[1])*u);
+          raf=t<1&&!touched?requestAnimationFrame(step):0;
+        };
+        raf=requestAnimationFrame(step);
+      },{threshold:.6});
+      lensObs.observe(lens);
+    }
+  }
+
+  function share(){
+    var data={title:'Rebel Health Alliance',text:'Have a look at this. One physician-led team running the whole health picture.',url:location.href.split('?')[0]};
+    if(navigator.share){navigator.share(data).then(function(){track('share_page',{});}).catch(function(){});}
+    else if(navigator.clipboard){navigator.clipboard.writeText(data.url).then(function(){var c=document.getElementById('copied');c.classList.add('on');setTimeout(function(){c.classList.remove('on');},2200);track('share_page',{});}).catch(function(){});}
+  }
+  document.getElementById('share').addEventListener('click',share);
+
+  var mcta=document.getElementById('mcta'),hero=document.querySelector('.hero'),book=document.getElementById('book');
+  var heroOut=false,bookIn=false,ctaIn=[],zoneIn=[];
+  var dupIn=[];
+  function upd(){var on=heroOut&&!bookIn&&!ctaIn.length&&!zoneIn.length;mcta.classList.toggle('on',on);document.body.classList.toggle('bar-on',on);document.body.classList.toggle('hdr-dup',on||dupIn.length>0);}
+  function seen(list){return function(es){es.forEach(function(e){var i=list.indexOf(e.target);if(e.isIntersecting&&i<0)list.push(e.target);else if(!e.isIntersecting&&i>-1)list.splice(i,1);});upd();};}
+  /* a section's own button half on screen */
+  var ctaObs=new IntersectionObserver(seen(ctaIn),{threshold:.5});
+  [].forEach.call(document.querySelectorAll('main a[data-cta]'),function(el){ctaObs.observe(el);});
+  /* anything the bar must never cover */
+  var zoneObs=new IntersectionObserver(seen(zoneIn),{threshold:0});
+  [].forEach.call(document.querySelectorAll('.gl-stage, [data-lens]'),function(el){zoneObs.observe(el);});
+  /* the hero's own button: while it is on screen the header button steps aside on phones */
+  var dupObs=new IntersectionObserver(seen(dupIn),{threshold:0});
+  [].forEach.call(document.querySelectorAll('.hero a[data-cta]'),function(el){dupObs.observe(el);});
+  new IntersectionObserver(function(e){heroOut=!e[0].isIntersecting;upd();}).observe(hero);
+  new IntersectionObserver(function(e){bookIn=e[0].isIntersecting;upd();},{threshold:0}).observe(book);
+
+  document.querySelectorAll('[data-cta]').forEach(function(a){a.addEventListener('click',function(){track('cta_click',{location:a.dataset.cta});});});
+
+  document.querySelectorAll('a[href="#form"]').forEach(function(a){
+    a.addEventListener('click',function(){
+      window.dataLayer.push({event:'schedule_call_click',content_name:'Book a Call',content_category:'booking'});
+      if(typeof gtag==='function'){gtag('event','schedule_call_click',{event_category:'conversion',event_label:'Book a Call'});}
+    });
+  });
+  /* Form view event: fires once, when the form section comes into view or the full screen form opens. */
+  var formSeen=false;
+  function formViewed(){
+    if(formSeen) return;
+    formSeen=true;
+    window.dataLayer.push({event:'booking_form_view',content_name:'Book a Call'});
+    if(typeof gtag==='function'){gtag('event','view_booking_form',{event_category:'engagement',event_label:'Book a Call'});}
+  }
+  if(typeof IntersectionObserver!=='undefined'){
+    var bookingObserver=new IntersectionObserver(function(entries){
+      if(entries[0].isIntersecting){formViewed();bookingObserver.disconnect();}
+    },{threshold:0.3});
+    bookingObserver.observe(document.getElementById('form'));
+  }
+
+  /* ===== Booking flow: three questions on the page, then the calendar in the same card. =====
+     No outside form tool and no separate waitlist page. This block must stay inside this script:
+     it uses `params`, `CAPTURE`, `track`, `formViewed` and `book` from above. */
+  (function(){
+    var ON_LIVE_SITE=/(^|\.)rebelhealthalliance\.io$/.test(location.hostname.replace(/\.$/,''));
+    /* Where leads are sent. Empty = nothing is sent. Previews and local files never send. */
+    var LEAD_ENDPOINT='';      /* new Zap: every form submit, with stage = form_filler or not_ready */
+    var WAITLIST_ENDPOINT=ON_LIVE_SITE?'https://hooks.zapier.com/hooks/catch/29520005/4rwu6x8/':''; /* the waitlist Zap */
+    var AVAILABILITY_URL='';   /* optional server function that answers {"open":true} or {"open":false}. Empty = always show the calendar. */
+    var CALENDLY_URL='https://calendly.com/go-rebel-health/rebel-free-call';
+    var SMS_CONSENT_VERSION='SMS consent v1, Dec 2026';
+    var PAGE_VARIANT='athlete-v3';
+    var UTM=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','gclid'];
+
+    var form=document.getElementById('form'),contact=document.getElementById('contact');
+    var fn=document.getElementById('fn'),em=document.getElementById('em'),ph=document.getElementById('ph'),st=document.getElementById('st'),sms=document.getElementById('sms'),hp=document.getElementById('rha-hp');
+    var cBtn=document.getElementById('contact-btn'),cBtnT=document.getElementById('contact-btn-t'),cErr=document.getElementById('contact-err');
+    var moreBtn=document.getElementById('moretimes'),moreErr=document.getElementById('more-err');
+    var liveBox=document.getElementById('cal-live'),demoBox=document.getElementById('cal-demo');
+    var answers={},hist=[],order={q1:1,q2:2,q3:3},busy=false,started=false;
+    var leadId=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():(Date.now()+'-'+Math.random().toString(16).slice(2));
+    var demoOpen=params.get('slots')!=='0';
+
+    /* ---------- steps ---------- */
+    function go(step,push){
+      if(push!=='init'&&step===form.dataset.state)return; /* a double tap must not queue the same step twice */
+      if(push!==false&&push!=='init'&&form.dataset.state) hist.push(form.dataset.state);
+      form.dataset.state=step;
+      form.querySelectorAll('.step').forEach(function(s){s.classList.toggle('on',s.dataset.step===step);});
+      var showProg=!!order[step];
+      document.getElementById('progwrap').style.display=showProg?'':'none';
+      if(showProg){document.getElementById('steplabel').textContent='Question '+order[step]+' of 3';document.getElementById('bar').style.width=(order[step]*33.4)+'%';}
+      document.getElementById('back').hidden=!(order[step]>1);
+      if(push!=='init'){
+        var h=form.querySelector('.step.on h3');if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true});}
+        if(sheetOn){form.scrollTop=0;}
+        else{var r=form.getBoundingClientRect();if(r.top<80){window.scrollTo({top:window.scrollY+r.top-96,behavior:'instant'});}}
+      }
+      track('booking_step',{step:step});
+    }
+    function mark(b){b.parentNode.querySelectorAll('.opt').forEach(function(o){o.classList.remove('sel');o.setAttribute('aria-pressed','false');});b.classList.add('sel');b.setAttribute('aria-pressed','true');}
+    document.getElementById('back').addEventListener('click',function(){var p=hist.pop();if(p)go(p,false);});
+    form.querySelectorAll('[data-step="q1"] .opt').forEach(function(b){b.addEventListener('click',function(){
+      if(!started){started=true;track('booking_form_start',{});}
+      answers.goal=b.textContent.trim();mark(b);setTimeout(function(){go('q2');},160);});});
+    form.querySelectorAll('[data-step="q2"] .opt').forEach(function(b){b.addEventListener('click',function(){
+      answers.ready=b.dataset.a;answers.price=b.textContent.trim();mark(b);
+      cBtnT.textContent=answers.ready==='not-now'?'Continue':'See open times';
+      track('price_answer',{answer:b.dataset.a});setTimeout(function(){go('q3');},160);});});
+    form.querySelectorAll('[data-goto]').forEach(function(b){b.addEventListener('click',function(){
+      /* "Edit it" goes back to the contact step with a clean Back trail. */
+      if(b.dataset.goto==='q3'){hist=['q1','q2'];go('q3',false);}else{go(b.dataset.goto);}
+    });});
+
+    /* ---------- contact step ---------- */
+    function digits(v){var d=v.replace(/\D/g,'');if(d.length===11&&d.charAt(0)==='1')d=d.slice(1);return d;}
+    var checks=[
+      [fn,function(v){return v.trim().length>0;}],
+      [em,function(v){return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim());}],
+      [ph,function(v){return /^[\d\s().+\-]*$/.test(v)&&/^[2-9]\d{9}$/.test(digits(v));}],
+      [st,function(v){return v!=='';}]
+    ];
+    function setState(el,good){
+      var fd=el.closest('.field'),hint=fd.querySelector('.hint');
+      fd.classList.toggle('bad',!good);
+      if(good){el.removeAttribute('aria-invalid');if(hint)el.setAttribute('aria-describedby',hint.id);else el.removeAttribute('aria-describedby');}
+      else{el.setAttribute('aria-invalid','true');el.setAttribute('aria-describedby',el.id+'-err');}
+    }
+    function valid(){
+      var first=null;
+      checks.forEach(function(c){var good=c[1](c[0].value);setState(c[0],good);if(!good&&!first)first=c[0];});
+      if(first){first.focus({preventScroll:true});first.closest('.field').scrollIntoView({block:'center',behavior:'instant'});}
+      return !first;
+    }
+    checks.forEach(function(c){
+      c[0].addEventListener('blur',function(){if(c[0].closest('.field').classList.contains('bad'))setState(c[0],c[1](c[0].value));});
+      c[0].addEventListener('change',function(){if(c[0].closest('.field').classList.contains('bad'))setState(c[0],c[1](c[0].value));});
+    });
+    function showErr(el){el.textContent=navigator.onLine===false?'You seem to be offline. Check your connection and try again.':'Something went wrong. Please try again.';el.classList.add('on');}
+    function setBusy(on,label){
+      busy=on;cBtn.disabled=on;document.getElementById('back').disabled=on;
+      if(on){cBtn.setAttribute('aria-busy','true');cBtn.dataset.label=cBtnT.textContent;cBtnT.textContent=label;}
+      else{cBtn.removeAttribute('aria-busy');if(cBtn.dataset.label)cBtnT.textContent=cBtn.dataset.label;}
+    }
+
+    /* ---------- sending ---------- */
+    function payload(extra){
+      var p={lead_id:leadId,first_name:fn.value.trim(),email:em.value.trim(),phone:'+1'+digits(ph.value),state:st.value,
+        goal:answers.goal||'',price_answer:answers.price||'',
+        sms_consent:sms.checked,page_variant:PAGE_VARIANT,lp:'athlete',website:hp.value};
+      if(sms.checked){p.sms_consent_version=SMS_CONSENT_VERSION;p.consent_timestamp=new Date().toISOString();} /* consent details only when the box is ticked */
+      UTM.forEach(function(k){p[k]=params.get(k)||'';});
+      for(var k in extra)p[k]=extra[k];
+      return p;
+    }
+    function post(url,data,cb){
+      if(!url){if(cb)cb(true);return;}
+      var body=new URLSearchParams();Object.keys(data).forEach(function(k){body.append(k,data[k]);});
+      var ctl=window.AbortController?new AbortController():null,timer=setTimeout(function(){if(ctl)ctl.abort();},20000);
+      fetch(url,{method:'POST',body:body,keepalive:true,signal:ctl?ctl.signal:undefined})
+        .then(function(r){clearTimeout(timer);if(cb)cb(r.ok);})
+        .catch(function(){clearTimeout(timer);if(cb)cb(false);});
+    }
+    function joinWaitlist(reason,cb){
+      post(WAITLIST_ENDPOINT,payload({stage:'waitlist',waitlist_reason:reason}),function(ok){
+        if(ok)track('waitlist_join',{reason:reason});
+        cb(ok);
+      });
+    }
+    /* Is there any open time? Fails open: if the check is missing, slow or broken, the calendar is shown. */
+    function checkOpen(cb){
+      if(!ON_LIVE_SITE)return cb(demoOpen);
+      if(!AVAILABILITY_URL)return cb(true);
+      var done=false,t=setTimeout(function(){if(!done){done=true;cb(true);}},2500);
+      fetch(AVAILABILITY_URL,{cache:'no-store'}).then(function(r){return r.json();})
+        .then(function(j){if(done)return;done=true;clearTimeout(t);cb(!(j&&j.open===false));})
+        .catch(function(){if(done)return;done=true;clearTimeout(t);cb(true);});
+    }
+    function showPhone(){var d=digits(ph.value),f=d.length===10?'('+d.slice(0,3)+') '+d.slice(3,6)+'-'+d.slice(6):ph.value.trim();form.querySelectorAll('.js-phone').forEach(function(b){b.textContent=f;});}
+
+    contact.addEventListener('submit',function(e){
+      e.preventDefault();cErr.classList.remove('on');
+      if(busy||!valid())return;
+      showPhone();
+      if(answers.ready==='not-now'){
+        post(LEAD_ENDPOINT,payload({stage:'not_ready'}));
+        track('lead_route',{route:'not-ready'});
+        return go('notready');
+      }
+      post(LEAD_ENDPOINT,payload({stage:'form_filler'}));
+      track('lead_route',{route:'form-filler'});
+      setBusy(true,'Checking the calendar...');
+      checkOpen(function(open){
+        if(form.dataset.state!=='q3'){setBusy(false);return;}
+        if(open){setBusy(false);startCalendar();return go('cal');}
+        joinWaitlist('calendar_full',function(ok){
+          setBusy(false);
+          if(form.dataset.state!=='q3')return;
+          if(ok){track('lead_route',{route:'waitlist'});go('full');}
+          /* Could not save the waitlist request: show the calendar, whose own link lets them ask again. */
+          else{startCalendar();go('cal');}
+        });
+      });
+    });
+
+    moreBtn.addEventListener('click',function(){
+      if(moreBtn.disabled)return;
+      moreErr.classList.remove('on');moreBtn.disabled=true;moreBtn.setAttribute('aria-busy','true');
+      joinWaitlist('no_time_fits',function(ok){
+        moreBtn.disabled=false;moreBtn.removeAttribute('aria-busy');
+        if(ok){
+          /* asked once: swap the link for a note so a second tap cannot add them twice */
+          document.getElementById('more-ask').hidden=true;document.getElementById('more-done').hidden=false;
+          track('lead_route',{route:'waitlist'});go('more');
+        }else{showErr(moreErr);}
+      });
+    });
+
+    /* ---------- calendar ---------- */
+    function calendlyLink(){
+      var q=new URLSearchParams({first_name:fn.value.trim(),email:em.value.trim(),a1:'+1'+digits(ph.value)});
+      UTM.slice(0,5).forEach(function(k){if(params.get(k))q.set(k,params.get(k));});
+      return CALENDLY_URL+'?'+q.toString();
+    }
+    var calOpts=null,calLoading=false,calAlive=false,calTimer=null,iframeNav=false;
+    /* Shown if Calendly cannot load. A button, not a link, so the lead's details never sit in a link address that tags can read. */
+    function calendarFallback(hideWidget){
+      if(hideWidget)liveBox.hidden=true;
+      if(document.getElementById('cal-fb'))return;
+      var b=document.createElement('button');b.type='button';b.id='cal-fb';b.className='btn cal-fb';b.textContent='Open the calendar';
+      b.addEventListener('click',function(){window.location.href=calendlyLink();});
+      liveBox.insertAdjacentElement('afterend',b);
+    }
+    function startCalendar(){
+      if(!ON_LIVE_SITE){demoBox.hidden=false;return;}
+      var old=document.getElementById('cal-fb');if(old)old.parentNode.removeChild(old);
+      liveBox.hidden=false;liveBox.innerHTML='';liveBox.style.height='700px';
+      var u=params.get('utm_source')?{utmSource:params.get('utm_source')||'',utmMedium:params.get('utm_medium')||'',utmCampaign:params.get('utm_campaign')||'',utmContent:params.get('utm_content')||'',utmTerm:params.get('utm_term')||''}:{};
+      calOpts={url:CALENDLY_URL+'?hide_gdpr_banner=1&hide_event_type_details=1&primary_color=2161ff',parentElement:liveBox,
+        prefill:{name:fn.value.trim(),firstName:fn.value.trim(),email:em.value.trim(),customAnswers:{a1:'+1'+digits(ph.value)}},utm:u};
+      /* If nothing is heard from Calendly in 8 seconds (slow network, blocked frame), offer the plain link as well. */
+      calAlive=false;clearTimeout(calTimer);calTimer=setTimeout(function(){if(!calAlive)calendarFallback(false);},8000);
+      function run(){calLoading=false;try{liveBox.innerHTML='';window.Calendly.initInlineWidget(calOpts);}catch(err){calendarFallback(true);}}
+      if(window.Calendly&&window.Calendly.initInlineWidget)return run();
+      if(calLoading)return; /* the script is already on its way and will use the latest details */
+      calLoading=true;
+      var l=document.createElement('link');l.rel='stylesheet';l.href='https://assets.calendly.com/assets/external/widget.css';document.head.appendChild(l);
+      var s=document.createElement('script');s.src='https://assets.calendly.com/assets/external/widget.js';s.async=true;s.onload=run;s.onerror=function(){calLoading=false;calendarFallback(true);};document.head.appendChild(s);
+    }
+    /* Calendly tells the page what happens inside the calendar. */
+    window.addEventListener('message',function(e){
+      if(!/^https:\/\/([a-z0-9-]+\.)?calendly\.com$/.test(e.origin))return;
+      var d=e.data||{};
+      if(typeof d.event==='string'&&d.event.indexOf('calendly.')===0)calAlive=true;
+      if(d.event==='calendly.date_and_time_selected'){iframeNav=true;track('booking_time_selected',{});}
+      else if(d.event==='calendly.event_scheduled'){
+        track('booking_complete',{route:'booked'});
+        /* Calendly sends the lead on to the booked page. If it does not, show the booked screen here. */
+        setTimeout(function(){go('booked');},2500);
+      }
+      else if(d.event==='calendly.page_height'&&d.payload&&d.payload.height){
+        var h=parseInt(d.payload.height,10);if(h>0)liveBox.style.height=Math.max(520,h)+'px';
+      }
+    });
+
+    /* Preview stand-in for the calendar (never shown on the live site). */
+    var DAYS=[],TIMES=[['11:00 am','1:30 pm','4:00 pm'],['9:30 am','11:00 am','2:00 pm','3:30 pm','5:00 pm'],['10:00 am','12:30 pm','3:00 pm','4:30 pm']],cur=0,picked=null;
+    (function(){var d=new Date(),n=0;while(DAYS.length<3&&n<10){d=new Date(d.getTime()+864e5);n++;if(d.getDay()===0||d.getDay()===6)continue;DAYS.push(d);}})();
+    var daysBox=document.getElementById('days'),slotsBox=document.getElementById('slots'),confirmBtn=document.getElementById('confirm');
+    function renderSlots(){
+      slotsBox.innerHTML='';picked=null;confirmBtn.disabled=true;
+      TIMES[cur].forEach(function(t){
+        var b=document.createElement('button');b.type='button';b.className='slotb';b.textContent=t;b.setAttribute('aria-pressed','false');
+        b.addEventListener('click',function(){
+          slotsBox.querySelectorAll('.slotb').forEach(function(x){x.classList.remove('sel');x.setAttribute('aria-pressed','false');});
+          b.classList.add('sel');b.setAttribute('aria-pressed','true');
+          picked=DAYS[cur].toLocaleDateString('en-US',{weekday:'long',month:'short',day:'numeric'})+', '+t+' ET';confirmBtn.disabled=false;
+        });
+        slotsBox.appendChild(b);
+      });
+    }
+    DAYS.forEach(function(d,i){
+      var b=document.createElement('button');b.type='button';b.className='day'+(i===0?' on':'');b.setAttribute('aria-pressed',i===0?'true':'false');
+      b.innerHTML='<b>'+d.toLocaleDateString('en-US',{weekday:'short'})+'</b><span>'+d.toLocaleDateString('en-US',{month:'short',day:'numeric'})+'</span>';
+      b.addEventListener('click',function(){
+        daysBox.querySelectorAll('.day').forEach(function(x){x.classList.remove('on');x.setAttribute('aria-pressed','false');});
+        b.classList.add('on');b.setAttribute('aria-pressed','true');cur=i;renderSlots();
+      });
+      daysBox.appendChild(b);
+    });
+    renderSlots();
+    confirmBtn.addEventListener('click',function(){
+      if(!picked)return;
+      document.getElementById('bookedtime').textContent=picked;
+      track('booking_complete',{route:'booked'});go('booked');
+    });
+
+    /* ---------- phones (720px and under): "Book a free call" opens the form full screen ---------- */
+    /* The card is made full screen where it sits. It is NOT moved in the page, so a calendar inside it never reloads. */
+    var phone=window.matchMedia('(max-width:720px)'),sheetOn=false,sheetTrigger=null,grid=form.parentNode;
+    var sheetX=document.getElementById('sheet-x'),pv=null;
+    function setInert(on){
+      if(!on){document.querySelectorAll('[data-sheet-inert]').forEach(function(el){el.removeAttribute('inert');el.removeAttribute('data-sheet-inert');});return;}
+      for(var n=form;n&&n!==document.body;n=n.parentNode){
+        [].forEach.call(n.parentNode.children,function(el){
+          if(el===n||el===pv||/^(SCRIPT|STYLE|LINK)$/.test(el.tagName)||el.hasAttribute('inert'))return;
+          el.setAttribute('inert','');el.setAttribute('data-sheet-inert','');
+        });
+      }
+    }
+    function focusStep(){var h=form.querySelector('.step.on h3');if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true});}}
+    function openSheet(trigger){
+      if(sheetOn)return;
+      sheetOn=true;sheetTrigger=trigger||null;
+      grid.style.minHeight=grid.offsetHeight+'px'; /* hold the page's height while the card is lifted out */
+      form.classList.add('sheet-on');form.setAttribute('role','dialog');form.setAttribute('aria-modal','true');form.setAttribute('aria-label','Book a free call');
+      sheetX.hidden=false;
+      document.body.classList.add('sheet-open');
+      setInert(true);
+      document.documentElement.style.overflow='hidden';
+      try{history.pushState({rhaForm:1},'');}catch(err){}
+      form.scrollTop=0;focusStep();
+      guardUntil=Date.now()+450;
+      formViewed();
+      window.dataLayer.push({event:'booking_form_fullscreen_open',content_name:'Book a Call'});
+    }
+    function closeSheet(fromHistory,resized){
+      if(!sheetOn)return;
+      sheetOn=false;
+      form.classList.remove('sheet-on');form.removeAttribute('role');form.removeAttribute('aria-modal');form.removeAttribute('aria-label');
+      sheetX.hidden=true;
+      document.body.classList.remove('sheet-open');
+      grid.style.minHeight='';
+      setInert(false);
+      document.documentElement.style.overflow='';
+      /* Remove the history entry added on open, unless the calendar has added its own entries since. */
+      if(!fromHistory&&!iframeNav&&history.state&&history.state.rhaForm){history.back();}
+      var t=sheetTrigger;
+      if(!resized&&t&&t.offsetParent!==null&&t.focus){t.focus({preventScroll:true});}
+      else{
+        /* e.g. phone turned sideways: stay with the form. The page's scroll animation re-measures itself for about a
+           second after a turn and moves the scroll, so this repeats until then, and stops at the visitor's first touch. */
+        var live=true,stay=function(){if(live&&!sheetOn)form.scrollIntoView({block:'start',behavior:'instant'});};
+        var stop=function(){live=false;};
+        stay();focusStep();
+        [450,900,1400].forEach(function(ms){setTimeout(stay,ms);});
+        setTimeout(stop,1500);
+        ['touchstart','wheel','keydown'].forEach(function(ev){window.addEventListener(ev,stop,{once:true,passive:true});});
+      }
+    }
+    sheetX.addEventListener('click',function(){closeSheet(false);});
+    /* Back button or back swipe closes the form and keeps the visitor on the page. */
+    window.addEventListener('popstate',function(){closeSheet(true);});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape')closeSheet(false);});
+    if(phone.addEventListener)phone.addEventListener('change',function(e){if(!e.matches)closeSheet(false,true);});
+    document.querySelectorAll('a[href="#form"]').forEach(function(a){
+      a.addEventListener('click',function(e){
+        if(!phone.matches)return;
+        e.preventDefault();openSheet(a);
+      });
+    });
+
+    var guardUntil=0;
+    form.addEventListener('click',function(e){if(e.detail>0&&Date.now()<guardUntil){e.preventDefault();e.stopPropagation();}},true);
+
+    /* ---------- preview switch: shows both calendar states. Never on the live site. ---------- */
+    if(!ON_LIVE_SITE&&!CAPTURE){
+      pv=document.createElement('div');pv.className='pv';pv.setAttribute('role','group');pv.setAttribute('aria-label','Preview: calendar state');
+      pv.innerHTML='<b>Preview</b><button type="button" data-o="1">Times open</button><button type="button" data-o="0">Fully booked</button>';
+      document.body.appendChild(pv);
+      var setPv=function(){pv.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',(b.dataset.o==='1')===demoOpen?'true':'false');});};
+      setPv();
+      pv.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){
+        demoOpen=b.dataset.o==='1';setPv();
+        if(form.dataset.state==='cal'&&!demoOpen){go('full',false);}
+        else if(form.dataset.state==='full'&&demoOpen){startCalendar();go('cal',false);}
+      });});
+    }
+
+    /* ---------- capture helper: ?capture&state=q2 (screenshots only) ---------- */
+    var s=params.get('state');
+    if(s&&!ON_LIVE_SITE&&(s==='q3err'||form.querySelector('.step[data-step="'+s.replace(/[^a-z0-9]/g,'')+'"]'))){
+      fn.value='Michael';em.value='michael@example.com';ph.value='(703) 555-0142';st.value='Virginia';showPhone();
+      if(s==='q3err'){em.value='michael@';ph.value='';go('q3','init');valid();}
+      else{if(s==='cal')startCalendar();go(s,'init');}
+      if(params.has('sheet'))openSheet(null);
+      else if(params.has('scrollbook'))book.scrollIntoView();
+    }
+  })();
+
+})();
+</script>
+</body>
+</html>
